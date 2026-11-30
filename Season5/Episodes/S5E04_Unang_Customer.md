@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S5 Ep. 4*) | 2 taps + *"da-da"* sting |
 | 0:03–0:08 | Bruno, mesa, deadpan | *"Unang customer ng branch: si Nanay. Tanong niya, 'Ano'ng sine-serve ninyo?'"* | **"CUSTOMER #1: NANAY 👵"** | Light sting |
-| 0:08–0:18 | Bruno, kape; Nanay, baon | *"Sabi ko, 'Kape, Nanay.' Sabi niya, 'At ulam?' Sabi ko, 'Nanay, branch 'to, hindi kantina.'"* | **"BRANCH, HINDI KANTINA 🍱"** | Rimshot 🥁 |
+| 0:08–0:18 | Bruno, kape; Nanay, baon | *"Sabi ko, 'Kape, Nanay.' Sabi niya, 'At ulam?' Sabi ko, 'Nanay, branch 'to, hindi kantina.' 'Pero kumain ka na?' — 'Oo, Nanay.' Utos pa rin siya."* | **"BRANCH, HINDI KANTINA 🍱"** | Rimshot 🥁 |
 | 0:18–0:26 | Ms. Leng, serves coffee + note | *"Ms. Leng served kape. May note. Nanay: 'Sino 'to?' Sabi ko, 'Assistant, Nanay.' Sabi niya, 'Ah. Mas mabuti 'yan.'"* | **"ASSISTANT + NOTE 💌👵"** | Sparkle + 1 heart 💗 |
 | 0:26–0:34 | Nanay, approve | *"Nanay: 'Mas maganda 'to sa opisina mo.' Sabi ko, 'Pwede na, Nanay.' Sabi niya, 'Kumain ka pa.'"* | **"KUMAIN KA PA 🍱😌"** | Soft music |
 | 0:34–0:43 | Kevin, "customer #2" | *"Kevin: 'Bruno, ako ang customer #2.' Sabi ko, 'Kevin, ikaw ang staff.' Sabi niya, 'Pwede pareho.'"* | **"STAFF + CUSTOMER ♻️📎"** | Rimshot 🥁 |

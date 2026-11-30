@@ -15,7 +15,7 @@
 | 0:18–0:26 | Ms. Leng, note, ngiti | *"Ms. Leng: 'Pwede na talaga?' Sabi ko, 'Oo. Pero may note pa rin?' Sabi niya, 'Laging may note.'"* | **"LAGING MAY NOTE 💌☕"** | Sparkle + 1 heart 💗 |
 | 0:26–0:34 | Sir Ramos, folder | *"Sir Ramos: 'May bagong employee.' Sabi ko, 'Sino?' Sabi niya, 'Siya ang boss.'"* | **"BAGONG BOSS 👀😳"** | Record scratch |
 | 0:34–0:43 | Bruno, ballpen, hindi kiniclick | *"Hindi ko na kiniclick ang ballpen. Hindi na ako nag-aalala. May sagot na ako sa lahat."* | **"MAY SAGOT NA 🖊️😌"** | Soft music |
-| 0:43–0:50 | Bruno to camera | *"Hindi ako nag-grow ng branch. Nag-grow lang ako ng pasensya."* | **"NAG-GROW ANG PASENSYA 🌱💗"** | Music swell |
+| 0:43–0:50 | Bruno to camera | *"Hindi ako nag-grow ng branch. Nag-grow lang ako ng pasensya. At ng kape — laging may note."* | **"NAG-GROW ANG PASENSYA 🌱💗"** | Music swell |
 | 0:50–0:55 | Fixed outro: cup raised, shrug | *"If you know, you know."* | **"IF YOU KNOW, YOU KNOW ☕"** → **"Ano'ng gusto ninyong makita sa Season 6? 👇 COMMENT"** | Cup tap + outro sting 🎵 |
 
 ---
