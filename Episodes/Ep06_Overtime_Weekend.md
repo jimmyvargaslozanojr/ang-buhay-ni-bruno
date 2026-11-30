@@ -13,7 +13,7 @@
 | 0:03–0:08 | Bruno, sabado, nasa opisina | *"Sabi ni Sir Ramos, 'one more thing lang.' Yung 'lang' niya… limang oras."* | **"ONE MORE THING LANG ⏳"** | Light sting |
 | 0:08–0:18 | Sir Ramos (voice), Bruno at desk | *"Sabado. Sabi niya, 'Due Monday.' Sabi ko, 'Sir, Sabado na.' Sabi niya, 'Monday pa.'"* | **"SABADO → MONDAY 🔁"** | Record scratch |
 | 0:18–0:26 | Kevin may hawak na stapler, nakaupo rin | *"Kevin: 'Bruno, bakit nandito ka?' Sabi ko, 'Same reason. One more thing lang din.'"* | **"ONE MORE THING LANG DIN 📎"** | Rimshot 🥁 |
-| 0:26–0:34 | Phone buzz — Nanay | *"May text si Nanay: 'Anak, weekend na. Umuwi ka na.' Sabi ko, 'Hintay, Nanay. One more thing lang.' Sabi niya, 'Yung "lang" mo, apat na beses na.'"* | **"'LANG' ×4 📱💀"** | Notification ping |
+| 0:26–0:34 | Phone buzz — Nanay | *"May text si Nanay: 'Anak, weekend na. Umuwi ka na.' Sabi ko, 'Hintay, Nanay. One more thing lang.' Sabi niya, 'Yung "lang" mo, apat na beses na. At kahit umuwi ka, may ulam pa sa ref.'"* | **"'LANG' ×4 📱💀"** | Notification ping |
 | 0:34–0:43 | Sir Ramos, Bruno pagod na pagod | *"After limang oras, sabi ni Sir, 'Salamat! Pwede ka nang umuwi.' Sabi ko, 'May O.T. pay po?' Sabi niya, 'May recognition.'"* | **"O.T. PAY → RECOGNITION 💿"** | Sad trombone 🎺 |
 | 0:43–0:50 | Bruno to camera, deadpan | *"Sabi nga ni Nanay, pinakamahabang salita sa Pilipino ang 'lang.' Totoo. 'Lang' = limang oras."* | **"'LANG' = 5 ORAS ⏰😩"** | Music swell |
 | 0:50–0:55 | Bruno itinaas ang cup, shrug | *"If you know, you know."* | **"IF YOU KNOW, YOU KNOW ☕"** → **"Ilang oras ang pinakamahabang O.T. ninyo? 👇 COMMENT"** | Cup tap + outro sting 🎵 |

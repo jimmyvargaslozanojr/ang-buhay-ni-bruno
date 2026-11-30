@@ -10,7 +10,7 @@
 | Time | Visual | Dialogue (Tagalog) | On-screen text | SFX / Music |
 |---|---|---|---|---|
 | 0:00–0:03 | Close-up: Bruno inaayos lanyard, **tap-tap** sa coffee cup, tingin sa camera | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *Ep. 3*) | 2 taps sa cup + *"da-da"* sting |
-| 0:03–0:08 | Bruno, coffee + sticky note, deadpan | *"May kape sa desk ko na hindi ko in-order. May note pa: 'For Bruno. You looked tired today. — L.' Sino si L? Si Kevin ba 'yan, o si Steve 'yung halaman?"* | **"FOR BRUNO. — L 💌☕"** | Soft sparkle ✨ |
+| 0:03–0:08 | Bruno, coffee + sticky note, deadpan | *"May kape sa desk ko na hindi ko in-order. May note pa: 'For Bruno. You looked tired today. — L.' Sino si L? Si Kevin ba 'yan, o si Steve 'yung halaman? Note 'yon, nasa likod ng resibo ng sari-sari store — mas mahal pa sa kape."* | **"FOR BRUNO. — L 💌☕"** | Soft sparkle ✨ |
 | 0:08–0:18 | Bruno sa salamin, inaayos kwelyo; quick brush ng teeth | *"Tinignan ko sarili sa salamin. Inayos ko ang kwelyo. Nag-brush ng teeth sa comfort room. Para lang… hindi maamoy ang pagod."* | **"HINDI MAAMOY ANG PAGOD 😷"** | Toothbrush SFX |
 | 0:18–0:28 | Ms. Leng lumabas, ngiti; slow-mo | *"Dumating si Ms. Leng, 'yung bagong staff. 'Ikaw pala si Bruno! Dinalhan kita ng coffee. Akala ko ikaw 'yung laging nasa meeting.' Sabi ko, 'Ah. Ako nga. Yung may ID.'"* | **"YUNG MAY ID 🪪😅"** | Sparkle sting ✨ + 1 heart 💗 |
 | 0:28–0:35 | Kevin, from behind, nakangiti | *"Kevin: 'Bruno, you're blushing!' Sabi ko, 'Hindi. Mainit lang ang kape.' Kevin: 'Mainit din ang feelings mo.' Sabi ko, 'Kevin, ang init na nga ng ulo mo, idagdag mo pa 'yan.'"* | **"MAINIT LANG ANG KAPE ☕😳"** | Rimshot 🥁 |
