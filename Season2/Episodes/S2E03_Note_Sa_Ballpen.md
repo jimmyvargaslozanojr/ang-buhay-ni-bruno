@@ -10,7 +10,7 @@
 | Time | Visual | Dialogue (Tagalog) | On-screen text | SFX / Music |
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S2 Ep. 3*) | 2 taps + *"da-da"* sting |
-| 0:03–0:08 | Bruno binasa ang note, deadpan | *"May note sa ilalim ng mug: 'Huwag ka nang mag-click. Sumabi ka na lang.'"* | **"HUWAG MAG-CLICK. SUMABI KA. 💌"** | Sparkle ✨ |
+| 0:03–0:08 | Bruno binasa ang note, deadpan | *"May note sa ilalim ng mug: 'Huwag ka nang mag-click. Sumabi ka na lang.' Sticky note 'yon, galing sa notebook niyang binili sa Divisoria."* | **"HUWAG MAG-CLICK. SUMABI KA. 💌"** | Sparkle ✨ |
 | 0:08–0:18 | Kevin nakatitig; walang kape sa mug | *"Kevin: 'Bruno, ang init ng mukha mo!' Sabi ko, 'Mainit lang ang kape.' Kevin: 'Pero walang kape sa mug. Bigay 'yon ni Ms. Leng.'"* | **"WALANG KAPE SA MUG ☕😳"** | Rimshot 🥁 |
 | 0:18–0:26 | Ms. Leng, ngiti, bahagyang hiya | *"Ms. Leng: 'Sorry. Kinuha ko ballpen mo para may dahilan kang magtingin sa desk ko.' Sabi ko, 'Pwede ba 'yon araw-araw?' Sabi niya, 'Pwede.'"* | **"PWDE BA ARAW-ARAW? 🥺"** | 1 heart 💗 |
 | 0:26–0:34 | Sir Ramos, bagong assignment | *"Sir Ramos: 'Bruno, may bagong role ka — Head of Clicking.' Sabi ko, 'Sir, hindi na ako nag-click.' Sabi niya, 'Eh di Head of Everything pa rin.'"* | **"HEAD OF EVERYTHING ♻️💀"** | Sad trombone 🎺 |

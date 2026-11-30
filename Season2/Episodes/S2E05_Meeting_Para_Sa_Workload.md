@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S2 Ep. 5*) | 2 taps + *"da-da"* sting |
 | 0:03–0:08 | Bruno, meeting invite, deadpan | *"May meeting para bawasan ang workload. Sabi ni Sir, 'Let's lighten the load.' Tapos nag-add ng tatlong slides."* | **"LIGHTEN THE LOAD +3 SLIDES 📊"** | Light sting |
-| 0:08–0:18 | Slide title: "Workload Optimization" | *"Agenda: 'Workload Optimization.' Translation: mas maraming trabaho, mas magandang salita."* | **"OPTIMIZATION = DAGDAG 😩"** | Record scratch |
+| 0:08–0:18 | Slide title: "Workload Optimization" | *"Agenda: 'Workload Optimization.' Translation: mas maraming trabaho, mas magandang salita. Parang teleserye — magandang pamagat, nakakapagod na eksena."* | **"OPTIMIZATION = DAGDAG 😩"** | Record scratch |
 | 0:18–0:26 | Kevin, nakaupo, pagod | *"Kevin: 'Bruno, anong o-optimize mo?' Sabi ko, 'Yung oras ko, Kevin. Wala na.'"* | **"ORAS KO: WALA NA ⏳"** | Sad trombone 🎺 |
 | 0:26–0:34 | Ms. Leng, Sir Ramos | *"Ms. Leng: 'Pwede bang mag-day off si Bruno?' Sabi ni Sir, 'Pwede. Pero may transition document.'"* | **"DAY OFF = +DOC 📄"** | Rimshot 🥁 |
 | 0:34–0:43 | Sir Ramos, Steve sa tabi | *"Sabi ni Sir, 'I-delegate mo kay Steve.' Sabi ko, 'Sir, si Steve may budget pa sa tubig. Ako, wala.'"* | **"STEVE: MAY BUDGET 💧 / AKO: WALA"** | Watering can SFX |
