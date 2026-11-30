@@ -12,7 +12,7 @@
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S2 Ep. 1*) | 2 taps + *"da-da"* sting |
 | 0:03–0:08 | Bruno, invite sa phone, deadpan | *"Team building daw. Sabi ni Sir Ramos, 'walang work.' Eh may agenda pa rin."* | **"WALANG WORK 📋"** | Light sting |
 | 0:08–0:18 | Function room, 3rd floor; Bruno may ID pa rin | *"Destination: function room sa 3rd floor. Dress code: 'smart casual, pero may ID pa rin.' May videoke pa rin after — si Sir ang unang kumanta."* | **"SMART CASUAL + ID 🪪"** | Camera click |
-| 0:18–0:26 | Kevin, trust fall; Sir Ramos ang nahulog | *"May 'trust fall.' Kay Sir Ramos. At siya ang nahulog."* | **"TRUST FALL → SIR 😬"** | Rimshot 🥁 |
+| 0:18–0:26 | Kevin, trust fall; Sir Ramos ang nahulog; **stapler ang hawak ni Kevin, hindi nakahawak** | *"May 'trust fall.' Kay Sir Ramos. At siya ang nahulog. Si Kevin, hindi nakahawak — stapler ang hawak niya. Sabi ni Sir, 'Kevin, bakit stapler?' 'Eh di po para ma-staple ang tiwala.'"* | **"TRUST FALL → SIR 😬"** → **"STAPLED ANG TIWALA 📎😬"** | Rimshot + KA-CHUNK 🥁📎 |
 | 0:26–0:34 | Ms. Leng beside Bruno, ngiti | *"Ms. Leng: 'Bruno, mag-partner tayo.' Sabi ko… 'Mainit lang ang kape.'"* | **"MAINIT LANG ANG KAPE ☕😳"** | Sparkle + 1 heart 💗 |
 | 0:34–0:43 | Sir Ramos, PowerPoint, lahat pagod | *"After games, sabi ni Sir, 'Quick recap lang.' Recap = dalawang oras. May PowerPoint pa rin."* | **"QUICK RECAP = 2 HRS ⏰"** | Sad trombone 🎺 |
 | 0:43–0:50 | Bruno to camera | *"Hindi ako nag-team build. Nag-team build-up lang ako ng workload."* | **"TEAM BUILD-UP 📈😩"** | Music swell |
