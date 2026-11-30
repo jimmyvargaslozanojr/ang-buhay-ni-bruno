@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S4 Ep. 5*) | 2 taps + *"da-da"* sting |
 | 0:03–0:08 | Kevin, clipboard, serious | *"Si Kevin ang nagre-rate sa akin ngayon. Head of Staplers. Ako, Operations Manager."* | **"KEVIN → BRUNO 📎📋"** | Light sting |
-| 0:08–0:18 | Kevin binsa ang form | *"Sabi ni Kevin, 'Bruno, self-rating mo?' Sabi ko, 'Exceeds expectations.' Sarili kong expectations. Sabi niya, 'Alam ko. Nakita ko sa Ep. 10.'"* | **"EXCEEDS (SARILI) 📈😅"** | Rimshot 🥁 |
+| 0:08–0:18 | Kevin binsa ang form | *"Sabi ni Kevin, 'Bruno, self-rating mo?' Sabi ko, 'Exceeds expectations.' Sarili kong expectations. Sabi niya, 'Alam ko. Nakita ko sa Ep. 10.' May copy pala siya ng report card ko."* | **"EXCEEDS (SARILI) 📈😅"** | Rimshot 🥁 |
 | 0:18–0:26 | Ms. Leng, nanonood lang | *"Ms. Leng: 'Bruno, hindi ka na nag-click.' Sabi ko, 'Hindi na. May rating na ako.'"* | **"HINDI NA NAG-CLICK 🖊️😌"** | Sparkle + 1 heart 💗 |
 | 0:26–0:34 | Kevin, stapler, proud | *"Kevin: 'Rating mo: **Approved.**' Sabi ko, 'Kevin, approved ka na rin pala.' Sabi niya, 'Oo. Ikaw pa rin ang Everything.'"* | **"APPROVED ✅ / EVERYTHING ♻️"** | Record scratch |
 | 0:34–0:43 | Sir Ramos, sign | *"Sir Ramos nag-sign. 'Final na.' Sabi ko, 'Sir, final na talaga?' Sabi niya, 'May note pa ni Ms. Leng.'"* | **"MAY NOTE PA 💌"** | Soft music |

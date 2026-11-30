@@ -14,7 +14,7 @@
 | 0:08–0:18 | Other managers, notebooks; Bruno, coffee | *"May spreadsheet. May dashboard. May 'ownership.' Ako, may coffee."* | **"SILA: DASHBOARD / AKO: ☕"** | Camera click |
 | 0:18–0:26 | Kevin, sumilip sa door | *"Kevin: 'Bruno, manager ka na, bakit nandito pa rin kita?' Sabi ko, 'Kevin, manager ako ng parehong trabaho.'"* | **"MANAGER NG PAREHONG TRABAHO ♻️"** | Rimshot 🥁 |
 | 0:26–0:34 | Ms. Leng, note sa folder | *"Ms. Leng: 'Bruno, may note sa folder mo.' Sabi ko, 'Laging may note.'"* | **"LAGING MAY NOTE 💌"** | Sparkle + 1 heart 💗 |
-| 0:34–0:43 | Sir Ramos: "Own the outcome" | *"Sir Ramos: 'Bruno, own the outcome.' Sabi ko, 'Sir, output ko, output ko pa rin. Pero ang outcome, sa inyo.'"* | **"OUTPUT AKO, OUTCOME SIYA 😩"** | Record scratch |
+| 0:34–0:43 | Sir Ramos: "Own the outcome" | *"Sir Ramos: 'Bruno, own the outcome.' Sabi ko, 'Sir, output ko, output ko pa rin. Pero ang outcome, sa inyo.' Parang utang na loob — ako ang may utang, siya ang may credit."* | **"OUTPUT AKO, OUTCOME SIYA 😩"** | Record scratch |
 | 0:43–0:50 | Bruno to camera | *"Hindi ako nagbago ng trabaho. Nagbago lang ng pangalan ng pagod."* | **"BAGONG PANGALAN NG PAGOD 🏷️"** | Music swell |
 | 0:50–0:55 | Fixed outro: cup raised, shrug | *"If you know, you know."* | **"IF YOU KNOW, YOU KNOW ☕"** → **"May meeting ba kayo na ikaw lang ang walang budget? 👇 COMMENT"** | Cup tap + outro sting 🎵 |
 

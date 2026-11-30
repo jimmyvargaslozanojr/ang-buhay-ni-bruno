@@ -13,7 +13,7 @@
 | 0:03–0:08 | Bruno, wall of memories, deadpan | *"Isang taon na pala. Head of Everything. Assistant ng Morale. Plant Caretaker. Operations Manager."* | **"4 TITLES, 1 TAON 📋"** | Light sting |
 | 0:08–0:18 | Quick flash cuts: meeting, ballpen, mug, baon | *"May meeting na pwede namang email. May ballpen na nawala. May mug na may note. May baon mula kay Nanay."* | **"FLASHBACK ♻️📎💌🍱"** | Rapid whoosh SFX |
 | 0:18–0:26 | Kevin, Steve, Chloe | *"Si Kevin, Head of Staplers na. Si Steve at Chloe, may tubig na. Ako… may kape pa."* | **"LAHAT MAY TITLES ☕🌱📎"** | Rimshot 🥁 |
-| 0:26–0:34 | Nanay + Ms. Leng, magkatabi | *"Nanay: 'Kumain ka.' Ms. Leng: 'Laging may note.' Sabi ko, 'Pwede na.'"* | **"KUMAIN + NOTE = PWDE NA 💌🍱"** | Sparkle + 1 heart 💗 |
+| 0:26–0:34 | Nanay + Ms. Leng, magkatabi | *"Nanay: 'Kumain ka.' Ms. Leng: 'Laging may note.' Sabi ko, 'Pwede na.' Dalawang utos, iisang 'po' — iba ang pag-aalaga, iisang Bruno."* | **"KUMAIN + NOTE = PWDE NA 💌🍱"** | Sparkle + 1 heart 💗 |
 | 0:34–0:43 | Sir Ramos, folder | *"Sir Ramos: 'Bruno, may bagong branch.' Sabi ko, 'Sir… pwede na.' Sabi niya, 'Alam ko. Kaya ikaw ang mag-a-open.'"* | **"BAGONG BRANCH 🏢👀"** | Record scratch |
 | 0:43–0:50 | Bruno to camera, tipid na ngiti | *"Hindi ako nagbago ng buhay. Nagbago lang ang dami ng kape ko."* | **"ISANG TAON, ISANG CUP ☕😌"** | Music swell |
 | 0:50–0:55 | Fixed outro: cup raised, shrug | *"If you know, you know."* | **"IF YOU KNOW, YOU KNOW ☕"** → **"Ano'ng gusto ninyong makita sa Season 5? 👇 COMMENT"** | Cup tap + outro sting 🎵 |
