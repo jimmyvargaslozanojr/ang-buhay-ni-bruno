@@ -14,7 +14,7 @@
 | 0:08–0:18 | Bruno, kape; Nanay, baon | *"Sabi ko, 'Kape, Nanay.' Sabi niya, 'At ulam?' Sabi ko, 'Nanay, branch 'to, hindi kantina.' 'Pero kumain ka na?' — 'Oo, Nanay.' Utos pa rin siya."* | **"BRANCH, HINDI KANTINA 🍱"** | Rimshot 🥁 |
 | 0:18–0:26 | Ms. Leng, serves coffee + note | *"Ms. Leng served kape. May note. Nanay: 'Sino 'to?' Sabi ko, 'Assistant, Nanay.' Sabi niya, 'Ah. Mas mabuti 'yan.'"* | **"ASSISTANT + NOTE 💌👵"** | Sparkle + 1 heart 💗 |
 | 0:26–0:34 | Nanay, approve | *"Nanay: 'Mas maganda 'to sa opisina mo.' Sabi ko, 'Pwede na, Nanay.' Sabi niya, 'Kumain ka pa.'"* | **"KUMAIN KA PA 🍱😌"** | Soft music |
-| 0:34–0:43 | Kevin, "customer #2" | *"Kevin: 'Bruno, ako ang customer #2.' Sabi ko, 'Kevin, ikaw ang staff.' Sabi niya, 'Pwede pareho.'"* | **"STAFF + CUSTOMER ♻️📎"** | Rimshot 🥁 |
+| 0:34–0:43 | Kevin, "customer #2"; **nag-serve sa sarili, may note sa cup** | *"Kevin: 'Bruno, ako ang customer #2.' Sabi ko, 'Kevin, ikaw ang staff.' Sabi niya, 'Pwede pareho.' Sabi ko, 'Kevin, mag-order ka.' 'Kape.' 'Sino ang mag-serve?' 'Ako rin.' Kevin nag-serve sa sarili, may note pa. 'Bruno, may note pala ako.' 'Kevin, 'yon ang promotion mo.'"* | **"STAFF + CUSTOMER ♻️📎"** → **"SELF-SERVE + NOTE 💌😂"** | Rimshot + sparkle 🥁✨ |
 | 0:43–0:50 | Bruno to camera | *"Hindi ako nagka-customer. Nagka-Nanay lang ako."* | **"NAGKA-NANAY LANG 👵💗"** | Music swell |
 | 0:50–0:55 | Fixed outro: cup raised, shrug | *"If you know, you know."* | **"IF YOU KNOW, YOU KNOW ☕"** → **"Sino ang unang 'customer' ninyo sa trabaho? 👇 COMMENT"** | Cup tap + outro sting 🎵 |
 

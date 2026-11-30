@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S5 Ep. 3*) | 2 taps + *"da-da"* sting |
 | 0:03–0:08 | Bruno, ribbon, deadpan | *"Grand opening daw. May ribbon. May tape. Wala akong gunting. May tarpaulin naman — may typo ulit: 'GRAND OPINING.'"* | **"RIBBON ✅ GUNTING ❌"** | Light sting |
-| 0:08–0:18 | Kevin, stapler, cut ang ribbon | *"Kevin: 'Bruno, gamitin ang stapler.' Sabi ko, 'Kevin, pang-cut 'yan?' Sabi niya, 'Pwede. Gunting ang peg, stapler ang gamit.'"* | **"STAPLER BILANG GUNTING 📎✂️"** | Stapler KA-CHUNK |
+| 0:08–0:18 | Kevin, stapler, cut ang ribbon; **hindi naputol — tinahi ang ribbon** | *"Kevin: 'Bruno, gamitin ang stapler.' Sabi ko, 'Kevin, pang-cut 'yan?' Sabi niya, 'Pwede. Gunting ang peg, stapler ang gamit.' Nag KA-CHUNK. Hindi naputol. Kevin: 'Bruno, tinahi niya ang ribbon.' Sabi ko, 'Kevin, may bagong ribbon tayo.'"* | **"STAPLER BILANG GUNTING 📎✂️"** → **"TINAHI ANG RIBBON 🧵😩"** | KA-CHUNK + fabric tear + rimshot 📎🥁 |
 | 0:18–0:26 | Ms. Leng, note, ngiti | *"Ms. Leng: 'Congrats. May ikalawang note para sa bukas.' Sabi ko, 'Laging may note.'"* | **"NOTE PARA SA BUKAS 💌"** | Sparkle + 1 heart 💗 |
 | 0:26–0:34 | Steve, tubig, "cut" sa ribbon | *"Si Steve, may tubig. Pwede pala siyang mag-cut gamit ang… tubig. Hindi na nga lang namin pinilit."* | **"STEVE: MAY TUBIG 💧"** | Watering can SFX |
 | 0:34–0:43 | Sir Ramos, speech | *"Sir Ramos: 'Opening lang 'yan. Bukas, full operations.' Sabi ko, 'Pwede na.' Sabi niya, 'Alam ko. Sabi mo na.'"* | **"BUKAS, FULL OPS 😩"** | Record scratch |
