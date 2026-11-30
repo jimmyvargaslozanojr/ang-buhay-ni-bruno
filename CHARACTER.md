@@ -202,7 +202,28 @@ Ang **[question]** sa outro ay palitan per episode.
 
 ---
 
-## 13. Writing Checklist (bago i-post)
+## 13. Filipino Relatability Anchors
+
+Bawat episode ay dapat may **hindi bababa sa isang konkretong Pinoy detail** — hindi lang "opisina," kundi *nararamdaman* na Pinoy araw-araw.
+
+**Ginamit na anchors (iwakas ang pag-uulit, pwede i-rotate):**
+- **Sari-sari store** — resibo, ballpen na P10, "ikalawang kape may dagdag"
+- **Divisoria** — nameplate, t-shirt, halaman, sticky note notebook
+- **Pandesal / 3-in-1 coffee / adobo + sachet ng sinigang** — baon at merienda
+- **GCash · Meralco · load** — sweldo 5:01 PM, utang 5:02 PM
+- **Jeepney / tarpaulin na may typo** — branch at grand opening
+- **Videoke / parol na gawa sa papel** — team building at Pasko
+- **"Mamaya" time / EOD = End of Other Day** — Pinoy deadlines
+- **"Po," "Ate," "Kuya," utang na loob** — respeto at pamilya
+- **Balikbayan-style baon / "Kumain ka"** — si Nanay
+- **Report card self-rating** — "Exceeds expectations" (sarili lang)
+- **"Recognition ang pambayad sa dagdag-trabaho"** — ang core joke ni Bruno
+
+**Rule:** kapag may bagong episode, pumili ng **isa o dalawa** sa listahan at isingit sa dialogue — huwag gawing "generic office comedy."
+
+---
+
+## 14. Writing Checklist (bago i-post)
 
 - [ ] Na-update ba ang **[question]** sa outro?
 - [ ] May hook ba sa unang **3 seconds**?
