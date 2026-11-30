@@ -1,0 +1,213 @@
+# ANG BUHAY NI BRUNO — Character & Continuity Bible
+
+> Single source of truth for the series. Bago magsulat ng bagong episode, basahin ito.
+> **Format:** 9:16 vertical · 30–60 sec · Tagalog-first · comedic, wholesome, relatable.
+> **Individual dossiers:** [`Characters/`](Characters/README.md) — Bruno, Nanay, Sir Ramos, Kevin, Ms. Leng, Steve, Chloe.
+
+---
+
+## 1. Logline
+
+Si **Bruno**, 32, isang ordinaryong Pinoy 9-to-5 employee na paulit-ulit na "promoted" nang walang increase. Sa opisina, harap niya ang boss, ang mga absurdong meeting, at si Ms. Leng — ang bagong colleague na nagbibigay ng *harmless kilig*. Sa bahay, si Nanay ang nagpapaalala na kape lang hindi sufficient ang buhay.
+
+**Tone:** Lighthearted, dry wit, "if you know, you know." Hindi melodrama. Hindi creepy.
+
+---
+
+## 2. Pangunahing Tauhan
+
+### Bruno
+| Field | Value |
+|---|---|
+| **Pangalan** | Bruno |
+| **Edad** | **32** |
+| **Status** | **Single** (walang asawa / walang misis) |
+| **Trabaho** | 9-to-5 employee; may titulong *"Head of Everything"* (walang budget) |
+| **Itsura** | Polo shirt (minsan may coffee stain), lanyard + office ID, worn-out leather shoes |
+| **Signature prop** | **Coffee cup** — laging nasa kamay; ginagamit sa intro at outro |
+| **Kilos kapag kinikilig** | Hinihila ang kwelyo, tapos nagsasabing *"Mainit lang ang kape."* |
+| **Pananaw** | Pagod pero hopeful. Hindi nagre-reklamo nang diretso — nagpapatawa na lang. |
+
+**Boses ni Bruno:** deadpan, tipid sa salita, may dry one-liner. Hindi siya " energetic generator" — mas *tired-but-dignified*.
+
+---
+
+## 3. Catchphrases (gamitin ulit-ulit)
+
+| Phrase | Gamit |
+|---|---|
+| **"Mainit lang ang kape."** | Tuving kinikilig si Bruno → running gag |
+| **"Walang increase, pero may recognition."** | Kapag "promoted" siya sa wala |
+| **"Hindi ko pa nga naabot ang midlife, pero O.T. na ako."** | Punchline ng Ep. 1; pwedeng i-reuse |
+| **"If you know, you know."** | **Fixed outro sign-off** |
+| **"Yung may ID."** | Self-intro joke ni Bruno kay Ms. Leng |
+
+---
+
+## 4. Recurring Cast
+
+| Tauhan | Papel | Detalye |
+|---|---|---|
+| **Nanay** | Anchor sa bahay | Text / phone call. Blunt, practical, Pinoy-mother humor. *"Anak, kumain ka na? Hindi lang kape ang merienda."* **Hindi siya misis — si Bruno ay single.** |
+| **Sir Ramos** | Boss | Laging may "quick meeting" na walang agenda. Mahilig mag-*"circle back"* at mag-promote nang walang budget. |
+| **Kevin** | Coworker | Ang laging **nagpa-panic at kumukuha ng random object** (stapler, notes, "nods"). Wingman ni Bruno sa kilig. |
+| **Ms. Leng** | love interest / kilig | Bagong staff, early 30s. Witty, mahiyain pero diretso. Laging may coffee at sticky note. Tinatawag si Bruno na **"Bruno."** lang. |
+| **Steve** | Office plant | Binibigyan ng tubig araw-araw at "promoted" pa — mas recognised kaysa kay Bruno. Hindi sinasabi, pero pinapakita. |
+
+---
+
+## 5. Running Gags
+
+1. **"Mainit lang ang kape."** → sinasabi ni Bruno tuwing kinikilig; may 1-sec sparkle + heart sting sa edit.
+2. **Steve ang halaman** → may recognition, si Bruno wala.
+3. **Kevin at ang random object** → stapler, notes, kahit "mga nods" ang ie-email.
+4. **Promotion na walang dala** → "Head of Everything," "Plant Caretaker," atbp.
+5. **Nanay vs. kape** → Nanay: "Hindi lang kape ang merienda." Bruno: "Oo, pero may note."
+6. **Force intermission number** → pinasayaw si Bruno sa Christmas party (Ep. 9); coffee cup ang dance prop, lanyard ang "galaw." Kevin ang recorder, Ms. Leng pumapalakpak.
+
+---
+
+## 6. Fixed Intro & Outro (template)
+
+### INTRO — 0:00–0:03 (pare-pareho sa lahat ng episode)
+| Time | Visual | Audio | On-screen text | SFX |
+|---|---|---|---|---|
+| 0:00 | Close-up: Bruno inaayos lanyard, **tap-tap** sa coffee cup, tingin sa camera | Bruno (deadpan): *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *Ep. __*) | Dalawang tap sa cup + light *"da-da"* sting |
+
+### OUTRO — huling 5 sec (pare-pareho sa lahat ng episode)
+| Time | Visual | Audio | On-screen text | SFX |
+|---|---|---|---|---|
+| -0:05 | Bruno itinaas ang coffee cup sa camera, tipid na ngiti, **shrug** | Bruno: *"If you know, you know."* | **IF YOU KNOW, YOU KNOW ☕** → **"Ano'ng [question]? 👇 COMMENT"** | Cup tap + music swell, then cut |
+
+**Assembly order:**
+```
+[INTRO 0:00–0:03] → [HOOK 0:03–0:08] → [STORY 0:08–0:45]
+→ [TWIST + PUNCHLINE 0:45–0:50] → [OUTRO 0:50–0:55]
+```
+Ang **[question]** sa outro ay palitan per episode.
+
+---
+
+## 7. Episode Bible
+
+| Ep | Title | Arc / Hook |
+|---|---|---|
+| 1 | Ang Promotion | "Head of Everything" — walang budget, may recognition |
+| 2 | Ang Meeting na Pwede Namang Email | 1-oras na "alignment" para sa 1-line update |
+| 3 | Ang Kape na Hindi Ko In-order | Kilig debut — sticky note mula kay Ms. Leng |
+| 4 | Si Steve ang Bagong Manager | Halaman ang promoted, si Bruno hindi |
+| 5 | Ang Baon | Ms. Leng nagbigay ng extra ulam; Nanay nag-text |
+| 6 | O.T. Weekend | "One more thing lang" → 5 oras na pala |
+| 7 | Boss Day Off | Sir Ramos wala, pero may "urgent" pa rin |
+| 8 | Salary Day vs. Bills | Sweldo 5:00 PM, utang 5:01 PM |
+| 9 | Ang Christmas Party | Secret Santa ni Leng — P50, note, + **force intermission number** (sayaw ni Bruno) |
+| 10 | Ang Evaluation | Self-rating: "Exceeds expectations" (sarili niya) |
+
+**Bonus format:** *"Bruno reacts to your comments"* — gamitin ang comments bilang next episode ideas.
+
+---
+
+## 8. Continuity / Retcon Log
+
+| # | Pagbabago | Status |
+|---|---|---|
+| 1 | **Single si Bruno** — walang misis. Ang domestic anchor ay si **Nanay** (text/call). | ✅ Locked |
+| 2 | **Edad: 32** — hindi middle-aged. Punchline: *"Hindi ko pa nga naabot ang midlife, pero O.T. na ako."* | ✅ Locked |
+| 3 | **Ms. Leng** — love interest; wholesome, hindi affair energy. | ✅ Locked |
+| 4 | Tagalog-first, 30–60 sec, 9:16. | ✅ Locked |
+
+**Huwag ulitin:** "misis," "asawa," "middle-aged," "early 40s," o anumang malalim na love-triangle drama.
+
+---
+
+## 9. Season 2 Continuity (locked)
+
+**Theme:** *"Pwede na."* — natutong humindi si Bruno nang hindi nagagalit.
+
+**Bagong arcs:** Team Building · Nawawalang Ballpen · Too Much Workload.
+
+**Bagong prop:** **Ballpen** (pangalawa sa coffee cup). Kiniklick ni Bruno tuwing kinikilig o kinabahan. Humihinto sa S2E03 — hindi na kiniclick hanggang finale.
+**Bagong running gags:**
+- *"Dagdag lang"* → apat na role, walang increase
+- *"Workload Optimization"* = dagdag-trabaho
+- Si Steve may budget sa tubig; si Bruno wala
+
+**Boundary arc:** *"Huwag ka nang mag-click. Sumabi ka na lang."* (note ni Ms. Leng, S2E03) → *"Pwede na."* (S2E06). Hindi resign, hindi galit — pagod lang.
+
+**Season 2 episodes:** S2E01 Team Building · S2E02 Missing Ballpen · S2E03 Note sa Ballpen · S2E04 Too Much Workload · S2E05 Meeting Para sa Workload · S2E06 Pwede Na.
+
+**Huwag kalimutan:** 32, single, Nanay lang sa bahay, wholesome kilig, fixed intro/outro.
+
+---
+
+## 10. Season 3 Continuity (locked)
+
+**Theme:** *"May bagong project pala si Sir…"* — sinusubukan ang "pwede na" ni Bruno.
+
+**Bagong arcs:** Project Synergy · Kevin = Head of Staplers · Chloe ang bagong halaman · Nanay sa opisina · EOD = "End of Other Day" · Tunay na increase.
+
+**State ngayon (finale):**
+- **May title na si Bruno: Operations Manager.**
+- **May increase na siya.** Hindi na "recognition" lang.
+- Ballpen **hindi na kiniclick** mula S2E03 — panatilihin kahit may increase na.
+- Ms. Leng's new catchphrase: **"Laging may note."**
+- Si Nanay **lumalabas na sa opisina** (S3E04) — hindi na text lang.
+- Steve at Chloe parehong may tubig na.
+
+**Rule:** kahit may increase na, **"If you know, you know"** pa rin ang fixed outro. Huwag gawing "rich guy" si Bruno — pagod pa rin siya, pero **pwede na**.
+
+**Season 3 episodes:** S3E01 Bagong Project · S3E02 Si Kevin · S3E03 Bagong Halaman · S3E04 Nanay sa Opisina · S3E05 Ang Deadline · S3E06 Pwede Na, Talaga.
+
+**Huwag kalimutan:** 32, single, Nanay + Ms. Leng ang anchors, wholesome kilig, fixed intro/outro.
+
+---
+
+## 11. Season 4 Continuity (locked)
+
+**Theme:** *"Manager na ako… pero."* — tunay na title na, pero hindi tunay na easy.
+
+**Bagong arcs:** Manager meeting · Weekly report · Coffee budget · Nanay vs. Ms. Leng · Review ni Kevin · Ang Unang Taon.
+
+**State ngayon (finale):**
+- Bruno = **32, single, Operations Manager, may increase** — pagod pa rin.
+- Ballpen **hindi na kiniclick**. Ms. Leng: **"Laging may note."**
+- Nanay **lumalabas na sa opisina**, may baon araw-araw.
+- Kevin = **Head of Staplers**, may business card, at nagre-rate na kay Bruno.
+- Steve at Chloe parehong may tubig.
+- **May bagong branch** — si Bruno ang mag-a-open (Season 5 tease).
+
+**Rule:** kahit manager na, "Pwede na" pa rin ang sagot, at **"If you know, you know"** pa rin ang outro. Huwag gawing "corporate big shot" si Bruno — pagod pa rin siya.
+
+**Season 4 episodes:** S4E01 Manager Meeting · S4E02 Weekly Report · S4E03 Coffee Budget · S4E04 Nanay vs. Ms. Leng · S4E05 Review ni Kevin · S4E06 Ang Unang Taon.
+
+---
+
+## 12. Season 5 Continuity (locked)
+
+**Theme:** *"May bagong branch."* — si Bruno ang mag-a-open, pero ang branch ay **isang mesa** lang.
+
+**Bagong arcs:** Isang-mesa branch · Bagong team · Grand opening · Unang customer (Nanay) · Audit · "Pwede na, branch."
+
+**State ngayon (finale):**
+- Bruno = **32, single, Operations Manager + Branch Manager, may increase** — pagod pa rin.
+- Ballpen **hindi na kiniclick**. Ms. Leng: **"Laging may note."** → ngayon **Assistant ng branch**.
+- Nanay lumalabas sa opisina; Kevin = Head of Staplers (part-time branch staff **at** customer).
+- Steve at Chloe full-time may tubig; Steve ang "Best Performing Asset."
+- **Branch hindi pinalawak** — "Pwede na" ang desisyon ni Bruno.
+- **Tease:** may bagong employee, at **siya ang boss** (Season 6).
+
+**Rule:** kahit branch manager na, "Pwede na" pa rin ang sagot, at **"If you know, you know"** pa rin ang outro.
+
+**Season 5 episodes:** S5E01 Bagong Branch · S5E02 Ang Team · S5E03 Grand Opening · S5E04 Unang Customer · S5E05 Ang Audit · S5E06 Pwede Na, Branch.
+
+---
+
+## 13. Writing Checklist (bago i-post)
+
+- [ ] Na-update ba ang **[question]** sa outro?
+- [ ] May hook ba sa unang **3 seconds**?
+- [ ] Tagalog-first ba ang dialogue?
+- [ ] May on-screen text ba para sa mga nanonood na naka-mute?
+- [ ] Wholesome ba ang kilig — walang creepy undertones?
+- [ ] Natugunan ba ang running gags (kape / Steve / Kevin / Nanay)?
+- [ ] Tapus ba sa **"If you know, you know."**?
