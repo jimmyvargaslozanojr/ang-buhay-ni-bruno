@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S3 Ep. 2*) | 2 taps + *"da-da"* sting |
 | 0:03–0:08 | Kevin, business card, nakangiti | *"Na-promote si Kevin. Head of Staplers. May business card pa. May typo pa: 'Head of Staplrs.' Ipina-frame niya."* | **"HEAD OF STAPLERS 📎💳"** | Light sting |
-| 0:08–0:18 | Kevin ipinapakita ang card | *"Sabi ni Kevin, 'Bruno, pwedeng i-staple ka?' Sabi ko, 'Kevin, ako nga Head of Everything.' Sabi niya, 'Eh di okay lang.'"* | **"PWEDENG I-STAPLE KA? 📎😅"** | Rimshot 🥁 |
+| 0:08–0:18 | Kevin ipinapakita ang card; **ni-staple ang lanyard ni Bruno** | *"Sabi ni Kevin, 'Bruno, pwedeng i-staple ka?' Sabi ko, 'Kevin, ako nga Head of Everything.' Sabi niya, 'Eh di okay lang.' Ni-staple niya ang lanyard ko. 'Kevin, na-staple ako.' 'Congrats, Bruno. Permanent na.'"* | **"PWEDENG I-STAPLE KA? 📎😅"** → **"PERMANENT NA SI BRUNO 🪪📎"** | KA-CHUNK + rimshot 📎🥁 |
 | 0:18–0:26 | Ms. Leng, congratulates Kevin | *"Ms. Leng: 'Congrats, Kevin!' Kevin, first time na hindi nagpanic. Sabi niya, 'Salamat. May note ba 'ko?'"* | **"MAY NOTE BA 'KO? 💌"** | Sparkle + 1 heart 💗 |
 | 0:26–0:34 | Sir Ramos, photo op | *"Sir Ramos: 'Team photo!' May t-shirt pa rin si Kevin. Ako, may lanyard."* | **"TEAM PHOTO 📸🪪"** | Camera shutter |
 | 0:34–0:43 | Kevin, first decision | *"First decision ni Kevin: 'I-delegate ko sa'yo ang stapling, Bruno.' Sabi ko, 'Kevin, ikaw ang Head.' Sabi niya, 'Oo, pero ikaw ang Everything.'"* | **"IKAW ANG EVERYTHING ♻️💀"** | Sad trombone 🎺 |
