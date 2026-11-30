@@ -10,7 +10,7 @@
 | Time | Visual | Dialogue (Tagalog) | On-screen text | SFX / Music |
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S3 Ep. 4*) | 2 taps + *"da-da"* sting |
-| 0:03–0:08 | Nanay pumasok, bitbit baon | *"Pumunta si Nanay sa opisina. Bitbit ang baon. At ang tanong niya: 'Sino ang naglalagay ng kape sa'yo?'"* | **"NANAY SA OPISINA 🍱👵"** | Light sting |
+| 0:03–0:08 | Nanay pumasok, bitbit baon | *"Pumunta si Nanay sa opisina. Bitbit ang baon. At ang tanong niya: 'Sino ang naglalagay ng kape sa'yo?' May adobo, kanin, at tsaa — parang balikbayan box, pero sa loob ng opisina."* | **"NANAY SA OPISINA 🍱👵"** | Light sting |
 | 0:08–0:18 | Bruno, kwelyo, kape | *"Sabi ko, 'Mainit lang ang…' Sabi ni Nanay, 'Hindi kape 'yan, anak. Kilig 'yan.'"* | **"HINDI KAPE. KILIG. 💌😳"** | Rimshot 🥁 |
 | 0:18–0:26 | Ms. Leng, ngiti, package | *"Nakilala niya si Ms. Leng. Sabi ni Nanay, 'Salamat sa pag-aalaga sa kanya.' Sabi ni Ms. Leng, 'Ako po ang ina-alaga niya.'"* | **"AKO ANG INA-ALAGA 💗"** | Sparkle + 1 heart 💗 |
 | 0:26–0:34 | Kevin, thumbs up | *"Kevin: 'Bruno, approved na si Nanay!' Sabi ko, 'Kevin, hindi ako nagpapa-approve.' Sabi niya, 'Eh di approved ka na.'"* | **"APPROVED NA ✅😅"** | Rimshot 🥁 |

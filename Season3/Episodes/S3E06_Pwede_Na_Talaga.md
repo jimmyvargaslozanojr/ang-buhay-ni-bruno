@@ -10,7 +10,7 @@
 | Time | Visual | Dialogue (Tagalog) | On-screen text | SFX / Music |
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S3 Ep. 6*) | 2 taps + *"da-da"* sting |
-| 0:03–0:08 | Sir Ramos, folder, serious | *"Tinawag ako ni Sir Ramos. 'Bruno, may increase ka. At title — Operations Manager.' Sabi ko, 'Pwede na.'"* | **"INCREASE + TITLE 🎉 / PWDE NA 😌"** | Sparkle ✨ |
+| 0:03–0:08 | Sir Ramos, folder, serious | *"Tinawag ako ni Sir Ramos. 'Bruno, may increase ka. At title — Operations Manager.' Sabi ko, 'Pwede na.' May GCash notification na hindi lang 'recognition.'"* | **"INCREASE + TITLE 🎉 / PWDE NA 😌"** | Sparkle ✨ |
 | 0:08–0:18 | Kevin, excited | *"Kevin: 'Bruno, may increase ka na!' Sabi ko, 'Oo, Kevin. May increase na ako. At may note.'"* | **"MAY INCREASE. MAY NOTE. 💌"** | Rimshot 🥁 |
 | 0:18–0:26 | Ms. Leng, coffee + note, ngiti | *"Ms. Leng: 'Pwede na talaga?' Sabi ko, 'Oo. Pero… may note pa rin?' Sabi niya, 'Laging may note.'"* | **"LAGING MAY NOTE 💌☕"** | 1 heart 💗 |
 | 0:26–0:34 | Steve at Chloe, may tubig | *"Pwede na rin kay Steve. At kay Chloe. Kahit si Chloe, binigyan na ng tubig."* | **"PWDE NA RIN KAY CHLOE 🌿💧"** | Watering can SFX |

@@ -10,7 +10,7 @@
 | Time | Visual | Dialogue (Tagalog) | On-screen text | SFX / Music |
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S3 Ep. 3*) | 2 taps + *"da-da"* sting |
-| 0:03–0:08 | Bruno, bagong halaman sa tabi ni Steve | *"May bagong halaman sa opisina. Chloe. Manager daw. Si Steve, nagselos."* | **"CHLOE: MANAGER 🌿 / STEVE: 😒"** | Light sting |
+| 0:03–0:08 | Bruno, bagong halaman sa tabi ni Steve | *"May bagong halaman sa opisina. Chloe. Manager daw. Si Steve, nagselos. Chloe, binili sa Divisoria, P50; si Steve, galing sa office giveaway."* | **"CHLOE: MANAGER 🌿 / STEVE: 😒"** | Light sting |
 | 0:08–0:18 | Sir Ramos, watering can | *"Sabi ni Sir Ramos, 'Dalawang halaman na. Doubled ang budget.' Sabi ko, 'Sir, may increase na pala?' Sabi niya, 'Sa tubig.'"* | **"INCREASE SA TUBIG LANG 💧"** | Watering can SFX |
 | 0:18–0:26 | Ms. Leng, ngiti | *"Ms. Leng: 'Bruno, alin ang mas gusto mo?' Sabi ko, 'Yung may note.' Laging may note."* | **"YUNG MAY NOTE 💌🌿"** | Sparkle + 1 heart 💗 |
 | 0:26–0:34 | Chloe nalalaylay; Steve maganda pa rin | *"Isang linggo, nalalaylay si Chloe. Si Steve, tuloy ang ganda. Low-maintenance daw siya."* | **"LOW-MAINTENANCE = STEVE 🌱"** | Rimshot 🥁 |

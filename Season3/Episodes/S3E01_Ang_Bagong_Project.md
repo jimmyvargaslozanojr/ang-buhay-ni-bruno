@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | 0:00–0:03 | Fixed intro: Bruno inaayos lanyard, tap-tap sa cup | *"Ako si Bruno. 9-to-5… at may kape pa ako."* | **ANG BUHAY NI BRUNO ☕** (subtext: *S3 Ep. 1*) | 2 taps + *"da-da"* sting |
 | 0:03–0:08 | Bruno, ballpen sa kamay (hindi kiniclick) | *"May bagong project. Sabi ni Sir Ramos, 'Pwede na tayong mag-relax.' Tapos sinabi niya ang P-word."* | **"P-WORD: SYNERGY 🅿️"** | Light sting |
-| 0:08–0:18 | Kickoff, logo, t-shirt | *"Project Synergy. May kickoff. May logo. May t-shirt. Wala akong idea."* | **"PROJECT SYNERGY 👕❓"** | Camera click |
+| 0:08–0:18 | Kickoff, logo, t-shirt | *"Project Synergy. May kickoff. May logo. May t-shirt. Wala akong idea. Yung t-shirt, hindi kasya sa akin; kay Kevin, masyadong masikip."* | **"PROJECT SYNERGY 👕❓"** | Camera click |
 | 0:18–0:26 | Kevin, confused | *"Kevin: 'Bruno, anong synergy?' Sabi ko, 'Kapag sinabi nilang synergy… sila ang magsasabi, tayo ang magtatrabaho.'"* | **"SILA ANG MAGPAPASABI 😩"** | Rimshot 🥁 |
 | 0:26–0:34 | Ms. Leng, t-shirt, ngiti | *"Ms. Leng: 'Bruno, may note sa t-shirt?' Sabi ko, 'Laging may note.'"* | **"LAGING MAY NOTE 💌"** | Sparkle + 1 heart 💗 |
 | 0:34–0:43 | Sir Ramos, assignment | *"Sir: 'Bruno, ikaw ang Project Lead.' Sabi ko, 'Sir, pwede na po ba ako mag-relax?' Sabi niya, 'After the project.'"* | **"AFTER THE PROJECT ♻️"** | Sad trombone 🎺 |
