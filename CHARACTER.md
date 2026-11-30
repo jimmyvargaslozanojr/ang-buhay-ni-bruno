@@ -231,4 +231,22 @@ Bawat episode ay dapat may **hindi bababa sa isang konkretong Pinoy detail** —
 - [ ] May on-screen text ba para sa mga nanonood na naka-mute?
 - [ ] Wholesome ba ang kilig — walang creepy undertones?
 - [ ] Natugunan ba ang running gags (kape / Steve / Kevin / Nanay)?
+- [ ] May **funny moment** ba — isang physical/visual gag na may sariling SFX at punchline text?
 - [ ] Tapus ba sa **"If you know, you know."**?
+
+---
+
+## 15. Funny Moment Bank
+
+Bawat episode ay may **isang dedicated comic beat** — hindi lang "magandang punchline," kundi *may aksyon sa frame*: isang bagay na nangyari, nakita, at may tunog. Kapag may bagong episode, pumili ng isang **gag type** sa ibaba at i-rotate.
+
+**Mga gag type na ginamit na:**
+- **Prop malfunction** — basag na frame (Ep. 1), stapler na walang laman (Ep. 6), stapler na "nag-cut" ngunit **tinahi** ang ribbon (S5E3), lanyard na nalikot sa leeg (Ep. 9)
+- **Kevin & ang random object** — staple remover + "reserve" (S2E2), stapler bilang upuan (S5E1), stapler sa lanyard ni Bruno (S3E2), self-serve + note (S5E4)
+- **Kevin jobs-creep** — "Head of Synergy Staplers" (S3E1), "Head of Exceeds" (Ep. 10), "Everything of Staplers" (S4E5), "KPI pala" (S5E5), "hindi pa qualified" (S5E6)
+- **Physical reaction** — foam sa labi (Ep. 3), tubig sa mukha ni Kevin (Ep. 4), sachet na lumabas (Ep. 5), hiccup sa stress (S3E5), Kevin natuyuan ng ulam (S5E6)
+- **Deadpan escalation** — "5:03 na, iisang minuto ang pag-asa" (Ep. 8), "i-mute mo ang sarili mo" (Ep. 7), "maganda pakinggan = on track" (S4E2), "mainit pa ang pag-asa" (S4E3)
+- **Wholesome misinterpretation** — "amoy katotohanan" (S2E3), "pati si Kevin pinag-aalagaan" (S4E4), "hinalikan ang kamay → aprubahin ang ulam" (S3E4)
+- **Self-rating joke** — "Head of Exceeds," "self-rate," "report card ng elementary" — laging **sarili** ang nagbibigay ng grade, hindi si Sir.
+
+**Rule:** ang joke ay dapat **makita** (visual gag), **marinig** (SFX), at **mabasa** (on-screen text) — kahit naka-mute ang manonood. Huwag ulitin ang eksaktong gag; i-rotate ang type at ang prop.
