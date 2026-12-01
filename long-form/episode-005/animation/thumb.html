@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Kapihan ni Bruno Ep. 5 · thumbnail</title>
+<style>
+  /* Variant E, "airport": sunset sky, a plane, a phone with a too-good job offer and a red stamp. Phone left, title right, cast bottom-right. */
+  html, body { margin: 0; background: #000; }
+  #t { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif;
+       background: linear-gradient(180deg, #FF9A4D 0%, #F0624D 45%, #7B2D5C 100%); }
+  .sun { position: absolute; left: 820px; top: 330px; width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(#FFE08A, #FFB04D 70%, transparent 71%); opacity: .8; }
+  .plane { position: absolute; left: 560px; top: 210px; width: 230px; transform: rotate(-12deg); opacity: .9; }
+  .ground { position: absolute; left: 0; bottom: 0; width: 1280px; height: 120px; background: #3A1838; }
+  #cast { position: absolute; inset: 0; }
+  .phone { position: absolute; left: 50px; top: 90px; width: 400px; height: 600px; background: #1A1210; border-radius: 46px; padding: 18px; box-sizing: border-box; transform: rotate(-6deg);
+           box-shadow: 14px 16px 0 rgba(0,0,0,.35); }
+  .scr { width: 100%; height: 100%; background: #ECE5DD; border-radius: 30px; overflow: hidden; }
+  .bar { background: #1F8A70; color: #fff; padding: 18px 20px; font-size: 28px; display: flex; gap: 12px; align-items: center; }
+  .bar .av { width: 46px; height: 46px; border-radius: 50%; background: #FFD66B; color: #1A1210; display: grid; place-items: center; font-size: 26px; }
+  .bar small { display: block; font: 700 16px "Segoe UI", Arial; opacity: .85; }
+  .m { margin: 16px 16px 0; background: #fff; border-radius: 18px 18px 18px 6px; padding: 12px 16px; font: 800 26px/1.2 "Segoe UI", Arial; color: #1A1210; box-shadow: 0 3px 0 #0002; }
+  .m b { color: #1F8A70; }
+  .stamp { position: absolute; left: 70px; top: 360px; padding: 6px 22px 10px; border: 10px solid #D7261E; color: #D7261E; font-size: 70px; border-radius: 14px;
+           transform: rotate(-16deg); background: rgba(255,255,255,.78); letter-spacing: 2px; }
+  .h1 { position: absolute; right: 36px; top: 40px; width: 720px; text-align: right; font-size: 100px; line-height: .95; color: #FFF8EC;
+        -webkit-text-stroke: 15px #1A1210; paint-order: stroke fill; transform: rotate(2deg); }
+  .h1 em { font-style: normal; color: #FFD66B; }
+  .show { position: absolute; left: 36px; top: 22px; background: #FFD66B; color: #1A1210; font-size: 24px; padding: 4px 12px; border: 5px solid #1A1210; border-radius: 10px; transform: rotate(-2deg); z-index: 2; }
+  .ep { position: absolute; right: 30px; bottom: 20px; color: #FFF8EC; font-size: 28px; -webkit-text-stroke: 6px #1A1210; paint-order: stroke fill; }
+</style></head>
+<body>
+<div id="t"><div class="sun"></div>
+  <svg class="plane" viewBox="0 0 200 100"><path d="M10 52 L150 46 Q190 44 192 50 Q190 56 150 56 L10 58 Z M80 50 L120 10 L136 10 L112 50 Z M84 56 L118 92 L134 92 L108 56 Z M14 52 L4 30 L18 30 L34 52 Z" fill="#3A1838"/></svg>
+  <div class="ground"></div><div id="cast"></div>
+  <div class="phone"><div class="scr">
+    <div class="bar"><div class="av">H</div><div>Hiring Abroad PH<small>online</small></div></div>
+    <div class="m">Driver sa abroad! <b>Malaki sweldo</b>, libre ticket!</div>
+    <div class="m">Bayad muna for processing. GCash po.</div>
+    <div class="m">Tourist visa lang, kami na bahala.</div>
+  </div></div>
+  <div class="stamp">RED FLAG</div>
+  <div class="h1">TRABAHO BA…<br>O <em>BITAG?</em></div>
+  <div class="show">KAPIHAN NI BRUNO · PODCAST</div>
+  <div class="ep">EP. 5 · MAY FACT-CHECK</div>
+</div>
+<script type="module">
+import { actor } from '/studio/engine.js';
+const cast = document.getElementById('cast');
+const oscar = await actor(cast, 'oscar', { anchor: [0, 500] });
+const vince = await actor(cast, 'vince', { anchor: [0, 500] });
+oscar.place(700, 1090, 1.0); oscar.p.apply({ expression: 'excited', pose: 'phone', look: [0.4, 0] });
+vince.place(1060, 1060, 1.08); vince.p.apply({ expression: 'surprised', pose: 'panic', mouth: 'O', look: [-0.6, 0] });
+window.__ep = { duration: 1, fps: 30, seek() { return true; } };
+document.title = 'ready';
+</script>
+</body>
+</html>

@@ -7,6 +7,8 @@ SAY maps how the Filipino neural voice should read numbers and symbols (audio on
 import json, pathlib, re
 
 SAY = [
+    ("Episode 5", "Episode five"), ("hotline, 1348", "hotline, one-three-four-eight"), ("1348.", "one-three-four-eight."), ("sa 1348", "sa one-three-four-eight"),
+    ("36 na", "thirty-six na"), ("ng 36", "ng thirty-six"), ("bababa sa 51", "bababa sa fifty-one"), ("86 na", "eighty-six na"),
     ("May 11, 2026", "May eleven, twenty twenty-six"), ("November 30", "November thirty"), ("July 6", "July six"),
     ("November 2011", "November twenty eleven"), ("2019", "twenty nineteen"), ("257 na", "dalawang daan at limampu't pitong"),
     ("Episode 4", "Episode four"), ("Episode 3", "Episode three"),

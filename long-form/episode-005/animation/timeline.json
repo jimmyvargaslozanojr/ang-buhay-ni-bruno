@@ -1,0 +1,676 @@
+{
+  "code": "bp05",
+  "music_gain": 0.26,
+  "duration": 362.45399999999984,
+  "intro": 0,
+  "outro_start": 359.254,
+  "cues": [
+    {
+      "id": "bp05_scene01_line01",
+      "character": "bruno",
+      "start": 0.4,
+      "end": 3.964,
+      "wav": "audio/dialogue/temp/bp05_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "bp05_scene01_line02",
+      "character": "bruno",
+      "start": 5.144,
+      "end": 12.902,
+      "wav": "audio/dialogue/temp/bp05_scene01_line02_bruno.wav",
+      "text": "Ito ang Kapihan ni Bruno, Episode 5. Ngayon, para sa lahat ng may kapamilya o kaibigan na gustong magtrabaho sa abroad."
+    },
+    {
+      "id": "bp05_scene01_line03",
+      "character": "kevin",
+      "start": 13.282,
+      "end": 19.193,
+      "wav": "audio/dialogue/temp/bp05_scene01_line03_kevin.wav",
+      "text": "Kevin here! Head of Staplers. Hindi pa nag-a-abroad. Pero nag-a-apply sa isip."
+    },
+    {
+      "id": "bp05_scene01_line04",
+      "character": "oscar",
+      "start": 19.573,
+      "end": 27.401,
+      "wav": "audio/dialogue/temp/bp05_scene01_line04_oscar.wav",
+      "text": "Oscar. Pare, may offer sa akin kahapon. Driver daw sa abroad. Malaki ang sweldo. Libre pa ang ticket!"
+    },
+    {
+      "id": "bp05_scene01_line05",
+      "character": "vince",
+      "start": 28.181,
+      "end": 34.528,
+      "wav": "audio/dialogue/temp/bp05_scene01_line05_vince.wav",
+      "text": "Vince. Oscar, huwag mo munang i-accept. Pakinggan mo muna ang episode na ito."
+    },
+    {
+      "id": "bp05_scene01_line06",
+      "character": "bruno",
+      "start": 34.908,
+      "end": 42.938,
+      "wav": "audio/dialogue/temp/bp05_scene01_line06_bruno.wav",
+      "text": "Ang topic natin: mga trabaho sa abroad na pangako ay sibilyan. Pero ayon sa mga ulat, nauwi sa military training sa Russia."
+    },
+    {
+      "id": "bp05_scene01_line07",
+      "character": "oscar",
+      "start": 43.318,
+      "end": 47.167,
+      "wav": "audio/dialogue/temp/bp05_scene01_line07_oscar.wav",
+      "text": "Teka. Military? Driver lang ang in-apply-an ko!"
+    },
+    {
+      "id": "bp05_scene01_line08",
+      "character": "bruno",
+      "start": 48.047,
+      "end": 49.844,
+      "wav": "audio/dialogue/temp/bp05_scene01_line08_bruno.wav",
+      "text": "'Yan mismo ang pag-uusapan natin."
+    },
+    {
+      "id": "bp05_scene02_line01",
+      "character": "kevin",
+      "start": 52.124,
+      "end": 53.688,
+      "wav": "audio/dialogue/temp/bp05_scene02_line01_kevin.wav",
+      "text": "Vince, ano ba talaga ang nangyari?"
+    },
+    {
+      "id": "bp05_scene02_line02",
+      "character": "vince",
+      "start": 54.068,
+      "end": 63.488,
+      "wav": "audio/dialogue/temp/bp05_scene02_line02_vince.wav",
+      "text": "Ayon sa DMW, may mga Pilipinong pinangakuan ng trabahong sibilyan sa Russia. Construction, cleaning, driver, security, o sa warehouse."
+    },
+    {
+      "id": "bp05_scene02_line03",
+      "character": "vince",
+      "start": 63.868,
+      "end": 69.896,
+      "wav": "audio/dialogue/temp/bp05_scene02_line03_vince.wav",
+      "text": "Pero pagdating doon, ayon sa kanila, isinama sila sa military training. Para sa giyera."
+    },
+    {
+      "id": "bp05_scene02_line04",
+      "character": "oscar",
+      "start": 70.276,
+      "end": 73.988,
+      "wav": "audio/dialogue/temp/bp05_scene02_line04_oscar.wav",
+      "text": "Grabe. Akala nila trabaho. Giyera pala."
+    },
+    {
+      "id": "bp05_scene02_line05",
+      "character": "vince",
+      "start": 74.868,
+      "end": 85.43,
+      "wav": "audio/dialogue/temp/bp05_scene02_line05_vince.wav",
+      "text": "Ngayong linggo, sabi ng DMW, 36 na ang natukoy nila. Labing-isa raw ang nasa training pa. At sinisiyasat pa nila ang hindi bababa sa 51."
+    },
+    {
+      "id": "bp05_scene02_line06",
+      "character": "vince",
+      "start": 85.81,
+      "end": 95.432,
+      "wav": "audio/dialogue/temp/bp05_scene02_line06_vince.wav",
+      "text": "Ayon sa DMW, buhay ang lahat ng 36 na natukoy, at kinakausap na nila ang mga pamilya. Kumikilos din ang DFA at ang embahada sa Moscow."
+    },
+    {
+      "id": "bp05_scene02_line07",
+      "character": "bruno",
+      "start": 95.812,
+      "end": 100.127,
+      "wav": "audio/dialogue/temp/bp05_scene02_line07_bruno.wav",
+      "text": "Hindi ito biro. Kaya ngayon, wala munang biruan sa part na 'to."
+    },
+    {
+      "id": "bp05_scene02_line08",
+      "character": "kevin",
+      "start": 101.107,
+      "end": 101.694,
+      "wav": "audio/dialogue/temp/bp05_scene02_line08_kevin.wav",
+      "text": "Sang-ayon."
+    },
+    {
+      "id": "bp05_scene03_line01",
+      "character": "kevin",
+      "start": 103.974,
+      "end": 107.713,
+      "wav": "audio/dialogue/temp/bp05_scene03_line01_kevin.wav",
+      "text": "Pero paano sila napunta roon? Hindi ba dumaan sa tamang proseso?"
+    },
+    {
+      "id": "bp05_scene03_line02",
+      "character": "vince",
+      "start": 108.093,
+      "end": 120.385,
+      "wav": "audio/dialogue/temp/bp05_scene03_line02_vince.wav",
+      "text": "'Yan ang punto. Ayon sa DMW, may recruiter na nag-o-operate daw mula sa isang agency sa Dubai. May kaso na ito ng illegal recruitment at estafa, at itinuturing nang pugante."
+    },
+    {
+      "id": "bp05_scene03_line03",
+      "character": "vince",
+      "start": 120.765,
+      "end": 131.158,
+      "wav": "audio/dialogue/temp/bp05_scene03_line03_vince.wav",
+      "text": "Sabi ni DMW Secretary Hans Leo Cacdac, kapag ang job offer sa abroad ay hindi dumaan sa DMW, ituring itong illegal recruitment. Kahit ano pa ang posisyon."
+    },
+    {
+      "id": "bp05_scene03_line04",
+      "character": "oscar",
+      "start": 131.538,
+      "end": 132.104,
+      "wav": "audio/dialogue/temp/bp05_scene03_line04_oscar.wav",
+      "text": "Kahit driver?"
+    },
+    {
+      "id": "bp05_scene03_line05",
+      "character": "vince",
+      "start": 132.484,
+      "end": 137.243,
+      "wav": "audio/dialogue/temp/bp05_scene03_line05_vince.wav",
+      "text": "Kahit driver. Kahit cleaner. Kahit Head of Staplers."
+    },
+    {
+      "id": "bp05_scene03_line06",
+      "character": "kevin",
+      "start": 137.623,
+      "end": 137.927,
+      "wav": "audio/dialogue/temp/bp05_scene03_line06_kevin.wav",
+      "text": "Hoy."
+    },
+    {
+      "id": "bp05_scene03_line07",
+      "character": "vince",
+      "start": 138.707,
+      "end": 147.855,
+      "wav": "audio/dialogue/temp/bp05_scene03_line07_vince.wav",
+      "text": "Ayon naman sa Bureau of Immigration, 86 na Pilipino ang napigilan nilang umalis dahil sa mga pekeng job offer na papunta sa mga lugar na may giyera."
+    },
+    {
+      "id": "bp05_scene03_line08",
+      "character": "bruno",
+      "start": 148.235,
+      "end": 154.59,
+      "wav": "audio/dialogue/temp/bp05_scene03_line08_bruno.wav",
+      "text": "Kaya kapag pinigilan ka sa airport, minsan, hindi 'yon kontrabida. Baka sila pa ang nagligtas sa 'yo."
+    },
+    {
+      "id": "bp05_scene04_line01",
+      "character": "kevin",
+      "start": 157.47,
+      "end": 160.605,
+      "wav": "audio/dialogue/temp/bp05_scene04_line01_kevin.wav",
+      "text": "Okay, Vince. Paano malalaman kung bitag ang offer?"
+    },
+    {
+      "id": "bp05_scene04_line02",
+      "character": "vince",
+      "start": 160.985,
+      "end": 168.753,
+      "wav": "audio/dialogue/temp/bp05_scene04_line02_vince.wav",
+      "text": "Red flag number one. Hindi dumaan sa DMW. Walang lisensyadong agency, walang approved na job order."
+    },
+    {
+      "id": "bp05_scene04_line03",
+      "character": "vince",
+      "start": 169.133,
+      "end": 176.905,
+      "wav": "audio/dialogue/temp/bp05_scene04_line03_vince.wav",
+      "text": "Number two. Sa chat o social media lang ang usapan. Walang opisina, walang interview, walang requirements."
+    },
+    {
+      "id": "bp05_scene04_line04",
+      "character": "vince",
+      "start": 177.285,
+      "end": 184.093,
+      "wav": "audio/dialogue/temp/bp05_scene04_line04_vince.wav",
+      "text": "Number three. Pinapabayad ka agad, sa personal na account o e-wallet, para raw ma-reserve ang slot mo."
+    },
+    {
+      "id": "bp05_scene04_line05",
+      "character": "oscar",
+      "start": 184.473,
+      "end": 188.443,
+      "wav": "audio/dialogue/temp/bp05_scene04_line05_oscar.wav",
+      "text": "Uy, ganyan nga. Sabi sa akin, bayad muna para sa processing."
+    },
+    {
+      "id": "bp05_scene04_line06",
+      "character": "vince",
+      "start": 189.223,
+      "end": 196.489,
+      "wav": "audio/dialogue/temp/bp05_scene04_line06_vince.wav",
+      "text": "Number four. Sobrang taas ng sweldo, at sigurado ka na agad. Walang tanong, walang rejection."
+    },
+    {
+      "id": "bp05_scene04_line07",
+      "character": "vince",
+      "start": 196.869,
+      "end": 202.154,
+      "wav": "audio/dialogue/temp/bp05_scene04_line07_vince.wav",
+      "text": "Number five. Pinapadala ka gamit ang tourist visa, pero para magtrabaho."
+    },
+    {
+      "id": "bp05_scene04_line08",
+      "character": "vince",
+      "start": 202.534,
+      "end": 208.317,
+      "wav": "audio/dialogue/temp/bp05_scene04_line08_vince.wav",
+      "text": "At number six. Sinasabihan kang magdala pa ng kasama para mas mabilis ang alis mo."
+    },
+    {
+      "id": "bp05_scene04_line09",
+      "character": "bruno",
+      "start": 208.697,
+      "end": 216.579,
+      "wav": "audio/dialogue/temp/bp05_scene04_line09_bruno.wav",
+      "text": "Sa madaling salita. Kung masyadong maganda para maging totoo… parang increase na walang evaluation. Duda ka na."
+    },
+    {
+      "id": "bp05_scene04_line10",
+      "character": "oscar",
+      "start": 217.559,
+      "end": 222.99,
+      "wav": "audio/dialogue/temp/bp05_scene04_line10_oscar.wav",
+      "text": "Okay. Ide-decline ko na. Pero sasabihin ko muna kay Vince ang pangalan ng nag-offer."
+    },
+    {
+      "id": "bp05_scene05_line01",
+      "character": "kevin",
+      "start": 225.77,
+      "end": 228.075,
+      "wav": "audio/dialogue/temp/bp05_scene05_line01_kevin.wav",
+      "text": "So paano natin ive-verify ang isang job offer?"
+    },
+    {
+      "id": "bp05_scene05_line02",
+      "character": "vince",
+      "start": 228.455,
+      "end": 234.84,
+      "wav": "audio/dialogue/temp/bp05_scene05_line02_vince.wav",
+      "text": "Una, hanapin ang buong pangalan ng agency sa listahan ng mga lisensyadong agency sa website ng DMW."
+    },
+    {
+      "id": "bp05_scene05_line03",
+      "character": "vince",
+      "start": 235.22,
+      "end": 243.789,
+      "wav": "audio/dialogue/temp/bp05_scene05_line03_vince.wav",
+      "text": "Pangalawa, i-check din kung may approved na job order ang mismong trabaho. Kasi minsan, totoo ang agency, pero peke ang trabaho."
+    },
+    {
+      "id": "bp05_scene05_line04",
+      "character": "vince",
+      "start": 244.169,
+      "end": 252.591,
+      "wav": "audio/dialogue/temp/bp05_scene05_line04_vince.wav",
+      "text": "Pangatlo, makipag-usap lang sa awtorisadong tao ng agency, sa rehistradong opisina nila. Hindi sa kung sinong nag-message sa 'yo."
+    },
+    {
+      "id": "bp05_scene05_line05",
+      "character": "vince",
+      "start": 252.971,
+      "end": 256.641,
+      "wav": "audio/dialogue/temp/bp05_scene05_line05_vince.wav",
+      "text": "At kung may duda, tumawag sa DMW hotline, 1348."
+    },
+    {
+      "id": "bp05_scene05_line06",
+      "character": "kevin",
+      "start": 257.021,
+      "end": 261.403,
+      "wav": "audio/dialogue/temp/bp05_scene05_line06_kevin.wav",
+      "text": "1348. Isusulat ko 'yan. Gamit ang stapler."
+    },
+    {
+      "id": "bp05_scene05_line07",
+      "character": "bruno",
+      "start": 262.083,
+      "end": 264.338,
+      "wav": "audio/dialogue/temp/bp05_scene05_line07_bruno.wav",
+      "text": "Hindi ganyan gumagana ang stapler, Kevin."
+    },
+    {
+      "id": "bp05_scene06_line01",
+      "character": "oscar",
+      "start": 267.218,
+      "end": 270.084,
+      "wav": "audio/dialogue/temp/bp05_scene06_line01_oscar.wav",
+      "text": "Paano kung may kamag-anak na nasa abroad na, at mukhang naloko?"
+    },
+    {
+      "id": "bp05_scene06_line02",
+      "character": "vince",
+      "start": 270.464,
+      "end": 279.865,
+      "wav": "audio/dialogue/temp/bp05_scene06_line02_vince.wav",
+      "text": "Makipag-ugnayan agad sa DMW, at sa embahada ng Pilipinas sa bansang iyon, sa pamamagitan ng DFA. Ibigay ang pangalan, lugar, at huling contact."
+    },
+    {
+      "id": "bp05_scene06_line03",
+      "character": "vince",
+      "start": 280.245,
+      "end": 287.178,
+      "wav": "audio/dialogue/temp/bp05_scene06_line03_vince.wav",
+      "text": "At kung may nag-recruit dito sa Pilipinas, i-report din sa DMW. Para hindi na madagdagan ang mabibiktima."
+    },
+    {
+      "id": "bp05_scene06_line04",
+      "character": "bruno",
+      "start": 287.558,
+      "end": 294.937,
+      "wav": "audio/dialogue/temp/bp05_scene06_line04_bruno.wav",
+      "text": "Marami sa atin, may kapamilya sa abroad. Ang pangarap nila, simple lang. Makapagpadala, makauwi."
+    },
+    {
+      "id": "bp05_scene06_line05",
+      "character": "bruno",
+      "start": 295.317,
+      "end": 303.995,
+      "wav": "audio/dialogue/temp/bp05_scene06_line05_bruno.wav",
+      "text": "Kaya bago umalis, isang tawag muna. Isang check muna. Mas mabuti nang mahuli ng isang linggo, kaysa mapunta sa maling lugar."
+    },
+    {
+      "id": "bp05_scene06_line06",
+      "character": "kevin",
+      "start": 305.075,
+      "end": 305.858,
+      "wav": "audio/dialogue/temp/bp05_scene06_line06_kevin.wav",
+      "text": "Lalim, Bruno."
+    },
+    {
+      "id": "bp05_scene07_line01",
+      "character": "bruno",
+      "start": 308.138,
+      "end": 311.224,
+      "wav": "audio/dialogue/temp/bp05_scene07_line01_bruno.wav",
+      "text": "Okay, recap. Ano'ng natutunan natin?"
+    },
+    {
+      "id": "bp05_scene07_line02",
+      "character": "kevin",
+      "start": 311.604,
+      "end": 316.871,
+      "wav": "audio/dialogue/temp/bp05_scene07_line02_kevin.wav",
+      "text": "Isa! Kapag hindi dumaan sa DMW ang job offer sa abroad, ituring itong illegal recruitment."
+    },
+    {
+      "id": "bp05_scene07_line03",
+      "character": "oscar",
+      "start": 317.251,
+      "end": 322.016,
+      "wav": "audio/dialogue/temp/bp05_scene07_line03_oscar.wav",
+      "text": "Dalawa! Kapag bayad muna sa personal na account, at sa chat lang ang usapan… red flag."
+    },
+    {
+      "id": "bp05_scene07_line04",
+      "character": "vince",
+      "start": 322.396,
+      "end": 329.469,
+      "wav": "audio/dialogue/temp/bp05_scene07_line04_vince.wav",
+      "text": "Tatlo. I-check ang agency at ang job order sa DMW. O tumawag sa 1348."
+    },
+    {
+      "id": "bp05_scene07_line05",
+      "character": "bruno",
+      "start": 329.849,
+      "end": 335.142,
+      "wav": "audio/dialogue/temp/bp05_scene07_line05_bruno.wav",
+      "text": "At apat. Kapag masyadong maganda para maging totoo… kape muna, bago pirma."
+    },
+    {
+      "id": "bp05_scene07_line06",
+      "character": "vince",
+      "start": 335.522,
+      "end": 341.416,
+      "wav": "audio/dialogue/temp/bp05_scene07_line06_vince.wav",
+      "text": "Patuloy pang bine-verify ng DMW ang mga numero. Basahin ang mga source sa description."
+    },
+    {
+      "id": "bp05_scene07_line07",
+      "character": "bruno",
+      "start": 341.796,
+      "end": 348.14,
+      "wav": "audio/dialogue/temp/bp05_scene07_line07_bruno.wav",
+      "text": "Ikaw, may natanggap ka na bang kahina-hinalang job offer? I-share mo sa comments, para may matuto ang iba."
+    },
+    {
+      "id": "bp05_scene07_line08",
+      "character": "kevin",
+      "start": 348.52,
+      "end": 351.679,
+      "wav": "audio/dialogue/temp/bp05_scene07_line08_kevin.wav",
+      "text": "Salamat sa pakikinig! Hanggang sa susunod na kwentuhan!"
+    },
+    {
+      "id": "bp05_scene07_line09",
+      "character": "bruno",
+      "start": 352.059,
+      "end": 357.174,
+      "wav": "audio/dialogue/temp/bp05_scene07_line09_bruno.wav",
+      "text": "Ako si Bruno. Ito ang Kapihan ni Bruno. If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 50.624,
+      "name": "whoosh"
+    },
+    {
+      "t": 102.474,
+      "name": "whoosh"
+    },
+    {
+      "t": 155.97,
+      "name": "whoosh"
+    },
+    {
+      "t": 224.27,
+      "name": "whoosh"
+    },
+    {
+      "t": 265.718,
+      "name": "whoosh"
+    },
+    {
+      "t": 306.638,
+      "name": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "name": "tap"
+    },
+    {
+      "t": 19.873,
+      "name": "ping"
+    },
+    {
+      "t": 43.518,
+      "name": "alarm"
+    },
+    {
+      "t": 137.723,
+      "name": "boing"
+    },
+    {
+      "t": 139.107,
+      "name": "hit"
+    },
+    {
+      "t": 160.985,
+      "name": "buzz"
+    },
+    {
+      "t": 184.773,
+      "name": "ping"
+    },
+    {
+      "t": 210.897,
+      "name": "rimshot"
+    },
+    {
+      "t": 253.271,
+      "name": "sparkle"
+    },
+    {
+      "t": 263.083,
+      "name": "rimshot"
+    },
+    {
+      "t": 354.459,
+      "name": "sparkle"
+    },
+    {
+      "t": 35.058,
+      "name": "pop"
+    },
+    {
+      "t": 54.218,
+      "name": "pop"
+    },
+    {
+      "t": 75.018,
+      "name": "pop"
+    },
+    {
+      "t": 85.96,
+      "name": "pop"
+    },
+    {
+      "t": 108.243,
+      "name": "pop"
+    },
+    {
+      "t": 120.915,
+      "name": "pop"
+    },
+    {
+      "t": 138.857,
+      "name": "pop"
+    },
+    {
+      "t": 161.135,
+      "name": "pop"
+    },
+    {
+      "t": 169.283,
+      "name": "pop"
+    },
+    {
+      "t": 177.435,
+      "name": "pop"
+    },
+    {
+      "t": 189.373,
+      "name": "pop"
+    },
+    {
+      "t": 197.019,
+      "name": "pop"
+    },
+    {
+      "t": 202.684,
+      "name": "pop"
+    },
+    {
+      "t": 228.605,
+      "name": "pop"
+    },
+    {
+      "t": 235.37,
+      "name": "pop"
+    },
+    {
+      "t": 244.319,
+      "name": "pop"
+    },
+    {
+      "t": 253.121,
+      "name": "pop"
+    },
+    {
+      "t": 270.614,
+      "name": "pop"
+    },
+    {
+      "t": 280.395,
+      "name": "pop"
+    },
+    {
+      "t": 341.946,
+      "name": "pop"
+    },
+    {
+      "t": 311.704,
+      "name": "ping"
+    },
+    {
+      "t": 317.351,
+      "name": "ping"
+    },
+    {
+      "t": 322.496,
+      "name": "ping"
+    },
+    {
+      "t": 329.949,
+      "name": "ping"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "warm"
+    },
+    {
+      "t": 50.524,
+      "mood": "dip"
+    },
+    {
+      "t": 102.374,
+      "mood": "tense"
+    },
+    {
+      "t": 155.87,
+      "mood": "playful"
+    },
+    {
+      "t": 224.17,
+      "mood": "warm"
+    },
+    {
+      "t": 265.618,
+      "mood": "dip"
+    },
+    {
+      "t": 306.538,
+      "mood": "playful"
+    },
+    {
+      "t": 359.254,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 359.254,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {
+    "NGAYONG EPISODE · Trabaho Ba o Bitag?": 0,
+    "ANG BALITA · Ang nangyari": 50.52,
+    "ANG BALITA · Paano sila napunta roon?": 102.37,
+    "RED FLAGS · Mga red flag": 155.87,
+    "PAANO · Paano mag-verify?": 224.17,
+    "PAMILYA · Para sa pamilya": 265.62,
+    "RECAP · Ang natutunan natin": 306.54
+  }
+}

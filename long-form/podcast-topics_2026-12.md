@@ -158,7 +158,7 @@ Relatable for OFW families, helpful, and not political.
 
 ## Episode idea
 
-**Produced:** topics 1–2 are [Episode 1](episode-001/title-and-description.md), "Kape, Utang, at ₱170K" (Dec 1, 2026). Topics 3–4 are [Episode 2](episode-002/title-and-description.md), "Sweldo vs. Grocery", and topic 5 is [Episode 3](episode-003/title-and-description.md), "Saan Napunta ang Buwis?" (both Dec 1, 2026). Topic 6 is [Episode 4](episode-004/title-and-description.md), "Dalawang Paglilitis" (Dec 1, 2026). Topic 7 is still open.
+**Produced:** topics 1–2 are [Episode 1](episode-001/title-and-description.md), "Kape, Utang, at ₱170K" (Dec 1, 2026). Topics 3–4 are [Episode 2](episode-002/title-and-description.md), "Sweldo vs. Grocery", and topic 5 is [Episode 3](episode-003/title-and-description.md), "Saan Napunta ang Buwis?" (both Dec 1, 2026). Topic 6 is [Episode 4](episode-004/title-and-description.md), "Dalawang Paglilitis" (Dec 1, 2026). Topic 7 is [Episode 5](episode-005/title-and-description.md), "Trabaho Ba o Bitag?" (Dec 1, 2026). All seven topics are produced.
 
 **"Kape, Utang, at Sweldo"** combines topics 1–3: taxes, debt, and prices, all tied to the friends' wallets.
 

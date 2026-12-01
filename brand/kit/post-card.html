@@ -124,6 +124,8 @@ const CARDS = {
     bubble: 'If you know, you know.', question: 'May flood control project ba sa lugar ninyo?' },
   bp04: { n: 4, label: 'Kapihan ni Bruno Ep.', title: 'Dalawang Paglilitis', kicker: 'FACT-CHECK NG BARKADA', head: 'May hatol na sa GC…<em>pero nasa korte pa.</em>',
     bubble: 'If you know, you know.', question: 'Paano kayo nag-uusap tungkol sa balita?' },
+  bp05: { n: 5, label: 'Kapihan ni Bruno Ep.', title: 'Trabaho Ba o Bitag?', kicker: 'FACT-CHECK NG BARKADA', head: 'Trabaho sa abroad…<em>o bitag?</em>',
+    bubble: 'If you know, you know.', question: 'May natanggap ka bang kahina-hinalang offer?' },
 };
 
 // Ep. 3 onward: each card picks a style and colour theme so the feed doesn't repeat (Ep. 1-2 keep the memo).
@@ -158,6 +160,8 @@ const STYLES = {
   bp04: { style: 'chat', theme: { bg: 'linear-gradient(160deg,#E6DDF5,#9C86C9)', accent: '#4B2E83' }, bruno: { pose: 'phone', expression: 'deadpan' },
     chat: { name: 'Pamilya (GC)', sub: '12 members · online', av: 'P', color: '#4B2E83', msgs: [["GUILTY NA 'YAN!!", 0, 'Tito Boy'], ["INOSENTE 'YAN! FAKE NEWS!", 0, 'Tita Nena'],
       ["Nasa korte pa po. Inosente hangga't hindi napapatunayan. Kape muna tayo.", 1, 'Bruno']] } },
+  bp05: { style: 'poll', theme: { bg: 'linear-gradient(170deg,#FF9A4D,#E0503F 60%,#7B2D5C)', ink: '#FFF8EC', accent: '#FFE08A', sub: '#FFE1DC' }, bruno: { pose: 'cup', expression: 'worried' },
+    poll: { title: 'QUICK QUIZ · JOB OFFER SA ABROAD', q: 'Alin ang red flag?', opts: ['Hindi dumaan sa DMW', 'Bayad muna sa GCash ng recruiter', 'Tourist visa, pero para magtrabaho', 'Lahat ng nasa itaas'], pick: 3, fill: [0, 0, 0, 100], tag: 'TAMA' } },
 };
 const KEY = new URLSearchParams(location.search).get('ep') || 's01e01';
 const C = { style: 'memo', ...CARDS[KEY], ...(STYLES[KEY] || {}) };
