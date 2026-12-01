@@ -1,0 +1,817 @@
+{
+  "code": "bp03",
+  "music_gain": 0.26,
+  "duration": 441.52599999999995,
+  "intro": 0,
+  "outro_start": 438.326,
+  "cues": [
+    {
+      "id": "bp03_scene01_line01",
+      "character": "bruno",
+      "start": 0.4,
+      "end": 3.964,
+      "wav": "audio/dialogue/temp/bp03_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "bp03_scene01_line02",
+      "character": "bruno",
+      "start": 5.144,
+      "end": 10.522,
+      "wav": "audio/dialogue/temp/bp03_scene01_line02_bruno.wav",
+      "text": "Ito ang Kapihan ni Bruno, Episode 3. At ngayon, medyo seryosong usapan."
+    },
+    {
+      "id": "bp03_scene01_line03",
+      "character": "kevin",
+      "start": 10.902,
+      "end": 15.188,
+      "wav": "audio/dialogue/temp/bp03_scene01_line03_kevin.wav",
+      "text": "Kevin here! Head of Staplers. Ngayon, naka-seryoso mode."
+    },
+    {
+      "id": "bp03_scene01_line04",
+      "character": "oscar",
+      "start": 15.568,
+      "end": 19.364,
+      "wav": "audio/dialogue/temp/bp03_scene01_line04_oscar.wav",
+      "text": "Oscar. Wala akong chichirya ngayon. Seryoso nga."
+    },
+    {
+      "id": "bp03_scene01_line05",
+      "character": "vince",
+      "start": 19.744,
+      "end": 24.148,
+      "wav": "audio/dialogue/temp/bp03_scene01_line05_vince.wav",
+      "text": "Vince. At dahil may mga kasong nasa korte, paalala muna."
+    },
+    {
+      "id": "bp03_scene01_line06",
+      "character": "vince",
+      "start": 24.528,
+      "end": 32.92,
+      "wav": "audio/dialogue/temp/bp03_scene01_line06_vince.wav",
+      "text": "Lahat ng babanggitin namin ay inaakusahan pa lang. Hindi pa napapatunayan. May karapatan ang lahat na ipagtanggol ang sarili."
+    },
+    {
+      "id": "bp03_scene01_line07",
+      "character": "bruno",
+      "start": 33.3,
+      "end": 39.798,
+      "wav": "audio/dialogue/temp/bp03_scene01_line07_bruno.wav",
+      "text": "Wala kaming kinakampihan. Ang kinakampihan lang namin, ang katotohanan. At ang kape."
+    },
+    {
+      "id": "bp03_scene01_line08",
+      "character": "kevin",
+      "start": 40.678,
+      "end": 41.194,
+      "wav": "audio/dialogue/temp/bp03_scene01_line08_kevin.wav",
+      "text": "Ano'ng topic?"
+    },
+    {
+      "id": "bp03_scene01_line09",
+      "character": "bruno",
+      "start": 41.574,
+      "end": 45.668,
+      "wav": "audio/dialogue/temp/bp03_scene01_line09_bruno.wav",
+      "text": "Ang flood control. Ang buwis natin… at kung saan ito napunta."
+    },
+    {
+      "id": "bp03_scene02_line01",
+      "character": "oscar",
+      "start": 48.548,
+      "end": 54.498,
+      "wav": "audio/dialogue/temp/bp03_scene02_line01_oscar.wav",
+      "text": "Pare, ang alam ko lang, binaha kami. Tapos may flood control project pala sa amin. Nasaan 'yon?"
+    },
+    {
+      "id": "bp03_scene02_line02",
+      "character": "vince",
+      "start": 54.878,
+      "end": 64.629,
+      "wav": "audio/dialogue/temp/bp03_scene02_line02_vince.wav",
+      "text": "'Yan mismo ang tanong ng marami. Sa SONA ng Pangulo noong July 2025, sinabi niya na maraming flood control project ang palpak, o gumuho."
+    },
+    {
+      "id": "bp03_scene02_line03",
+      "character": "vince",
+      "start": 65.009,
+      "end": 73.918,
+      "wav": "audio/dialogue/temp/bp03_scene02_line03_vince.wav",
+      "text": "Noong August 2025, inilunsad ang Sumbong sa Pangulo website, para mag-report ang publiko ng mga sira o kahina-hinalang proyekto."
+    },
+    {
+      "id": "bp03_scene02_line04",
+      "character": "vince",
+      "start": 74.298,
+      "end": 78.481,
+      "wav": "audio/dialogue/temp/bp03_scene02_line04_vince.wav",
+      "text": "Sa wala pang isang buwan, mahigit labing-anim na libong reklamo ang dumating."
+    },
+    {
+      "id": "bp03_scene02_line05",
+      "character": "kevin",
+      "start": 78.861,
+      "end": 82.022,
+      "wav": "audio/dialogue/temp/bp03_scene02_line05_kevin.wav",
+      "text": "Labing-anim na libo! Ang daming nabaha… at nainis."
+    },
+    {
+      "id": "bp03_scene02_line06",
+      "character": "vince",
+      "start": 82.702,
+      "end": 88.264,
+      "wav": "audio/dialogue/temp/bp03_scene02_line06_vince.wav",
+      "text": "Lumabas din na labinlimang contractor ang nakakuha ng malaking bahagi ng mga flood control project."
+    },
+    {
+      "id": "bp03_scene02_line07",
+      "character": "bruno",
+      "start": 88.644,
+      "end": 96.958,
+      "wav": "audio/dialogue/temp/bp03_scene02_line07_bruno.wav",
+      "text": "Labinlima. Parang raffle sa Christmas party. Labinlima ang may premyo. Lahat ng iba, consolation."
+    },
+    {
+      "id": "bp03_scene02_line08",
+      "character": "vince",
+      "start": 97.938,
+      "end": 105.91,
+      "wav": "audio/dialogue/temp/bp03_scene02_line08_vince.wav",
+      "text": "Tapos ang mga ghost project. Mga proyektong binayaran, pero ayon sa mga reklamo at imbestigasyon, hindi naman talaga ginawa."
+    },
+    {
+      "id": "bp03_scene02_line09",
+      "character": "oscar",
+      "start": 106.29,
+      "end": 110.687,
+      "wav": "audio/dialogue/temp/bp03_scene02_line09_oscar.wav",
+      "text": "Ghost project. Parang ghosting. Binayaran mo, tapos naglaho."
+    },
+    {
+      "id": "bp03_scene03_line01",
+      "character": "kevin",
+      "start": 113.567,
+      "end": 115.066,
+      "wav": "audio/dialogue/temp/bp03_scene03_line01_kevin.wav",
+      "text": "Magkano ba ang pinag-uusapan dito?"
+    },
+    {
+      "id": "bp03_scene03_line02",
+      "character": "vince",
+      "start": 115.446,
+      "end": 127.168,
+      "wav": "audio/dialogue/temp/bp03_scene03_line02_vince.wav",
+      "text": "Ayon kay Senator Ping Lacson, na nanguna sa imbestigasyon ng Senado, mga ₱180 bilyon para sa flood control ang posibleng nawala sa ghost projects mula 2016."
+    },
+    {
+      "id": "bp03_scene03_line03",
+      "character": "bruno",
+      "start": 127.548,
+      "end": 131.368,
+      "wav": "audio/dialogue/temp/bp03_scene03_line03_bruno.wav",
+      "text": "₱180 bilyon. Ilang kape 'yan?"
+    },
+    {
+      "id": "bp03_scene03_line04",
+      "character": "vince",
+      "start": 132.048,
+      "end": 135.44,
+      "wav": "audio/dialogue/temp/bp03_scene03_line04_vince.wav",
+      "text": "Kung ₱20 ang isang tasa… siyam na bilyong tasa ng kape."
+    },
+    {
+      "id": "bp03_scene03_line05",
+      "character": "oscar",
+      "start": 135.82,
+      "end": 139.103,
+      "wav": "audio/dialogue/temp/bp03_scene03_line05_oscar.wav",
+      "text": "Siyam na bilyon! Hindi nga ako makatulog sa isang tasa lang!"
+    },
+    {
+      "id": "bp03_scene03_line06",
+      "character": "kevin",
+      "start": 140.083,
+      "end": 141.863,
+      "wav": "audio/dialogue/temp/bp03_scene03_line06_kevin.wav",
+      "text": "At may malaking protesta pa noon, 'di ba?"
+    },
+    {
+      "id": "bp03_scene03_line07",
+      "character": "vince",
+      "start": 142.243,
+      "end": 149.043,
+      "wav": "audio/dialogue/temp/bp03_scene03_line07_vince.wav",
+      "text": "Oo. Noong September 2025, nagkaroon ng malaking protesta laban sa korapsyon, ang Trillion Peso March."
+    },
+    {
+      "id": "bp03_scene03_line08",
+      "character": "bruno",
+      "start": 149.423,
+      "end": 157.614,
+      "wav": "audio/dialogue/temp/bp03_scene03_line08_bruno.wav",
+      "text": "Galit ang tao. At naiintindihan ko. Kasi sa sweldo ko, kaltas agad ang buwis. Walang palusot."
+    },
+    {
+      "id": "bp03_scene04_line01",
+      "character": "kevin",
+      "start": 160.494,
+      "end": 163.737,
+      "wav": "audio/dialogue/temp/bp03_scene04_line01_kevin.wav",
+      "text": "Okay, Vince. Ang tanong ng bayan: may nakulong na ba?"
+    },
+    {
+      "id": "bp03_scene04_line02",
+      "character": "vince",
+      "start": 164.117,
+      "end": 175.103,
+      "wav": "audio/dialogue/temp/bp03_scene04_line02_vince.wav",
+      "text": "Ayon kay Ombudsman Jesus Crispin Remulla, ngayong November, 79 na kaso na ang naisampa. 75 sa Sandiganbayan, at 4 sa mga Regional Trial Court."
+    },
+    {
+      "id": "bp03_scene04_line03",
+      "character": "oscar",
+      "start": 175.483,
+      "end": 178.347,
+      "wav": "audio/dialogue/temp/bp03_scene04_line03_oscar.wav",
+      "text": "Ano ang Sandiganbayan? Parang pangalan ng bayan."
+    },
+    {
+      "id": "bp03_scene04_line04",
+      "character": "vince",
+      "start": 179.027,
+      "end": 184.648,
+      "wav": "audio/dialogue/temp/bp03_scene04_line04_vince.wav",
+      "text": "Ang Sandiganbayan ang espesyal na korte para sa mga kaso ng korapsyon ng mga opisyal ng gobyerno."
+    },
+    {
+      "id": "bp03_scene04_line05",
+      "character": "vince",
+      "start": 185.028,
+      "end": 193.809,
+      "wav": "audio/dialogue/temp/bp03_scene04_line05_vince.wav",
+      "text": "Noong June 2026, sumuko si Senator Jinggoy Estrada, matapos maglabas ng warrant ang Sandiganbayan sa kasong plunder na walang piyansa."
+    },
+    {
+      "id": "bp03_scene04_line06",
+      "character": "vince",
+      "start": 194.189,
+      "end": 201.315,
+      "wav": "audio/dialogue/temp/bp03_scene04_line06_vince.wav",
+      "text": "Si dating House Speaker Martin Romualdez, may kasong plunder din. Humihingi siya ng piyansa, at may hearing pa sa December 4."
+    },
+    {
+      "id": "bp03_scene04_line07",
+      "character": "vince",
+      "start": 201.695,
+      "end": 213.249,
+      "wav": "audio/dialogue/temp/bp03_scene04_line07_vince.wav",
+      "text": "At si dating Senator Bong Revilla, pinayagang magpiyansa ng Sandiganbayan noong July, sa malversation case tungkol sa ₱92.8 milyong proyekto sa Pandi, Bulacan."
+    },
+    {
+      "id": "bp03_scene04_line08",
+      "character": "vince",
+      "start": 213.629,
+      "end": 220.697,
+      "wav": "audio/dialogue/temp/bp03_scene04_line08_vince.wav",
+      "text": "Noong huling linggo ng November, pinagtibay ng korte ang piyansa niya. Itinatanggi ni Revilla ang mga paratang."
+    },
+    {
+      "id": "bp03_scene04_line09",
+      "character": "kevin",
+      "start": 221.077,
+      "end": 225.346,
+      "wav": "audio/dialogue/temp/bp03_scene04_line09_kevin.wav",
+      "text": "Teka! Nakapagpiyansa? Ibig sabihin, inosente na siya?"
+    },
+    {
+      "id": "bp03_scene05_line01",
+      "character": "vince",
+      "start": 228.126,
+      "end": 235.992,
+      "wav": "audio/dialogue/temp/bp03_scene05_line01_vince.wav",
+      "text": "Hindi. Ang piyansa, pansamantalang paglaya habang tuloy ang kaso. Hindi ito desisyon kung guilty o hindi."
+    },
+    {
+      "id": "bp03_scene05_line02",
+      "character": "vince",
+      "start": 236.372,
+      "end": 243.488,
+      "wav": "audio/dialogue/temp/bp03_scene05_line02_vince.wav",
+      "text": "Sa kaso ni Revilla, sinabi mismo ng korte na tungkol lang sa piyansa ang desisyon. Tuloy pa rin ang paglilitis."
+    },
+    {
+      "id": "bp03_scene05_line03",
+      "character": "vince",
+      "start": 243.868,
+      "end": 252.871,
+      "wav": "audio/dialogue/temp/bp03_scene05_line03_vince.wav",
+      "text": "Kahit sa mabigat na kaso, puwedeng payagan ang piyansa kung hindi napatunayan ng prosekusyon na malakas ang ebidensya. 'Yan ang naging basehan sa kanya."
+    },
+    {
+      "id": "bp03_scene05_line04",
+      "character": "oscar",
+      "start": 253.251,
+      "end": 254.166,
+      "wav": "audio/dialogue/temp/bp03_scene05_line04_oscar.wav",
+      "text": "So hindi pa tapos."
+    },
+    {
+      "id": "bp03_scene05_line05",
+      "character": "vince",
+      "start": 254.546,
+      "end": 261.783,
+      "wav": "audio/dialogue/temp/bp03_scene05_line05_vince.wav",
+      "text": "Malayo pa. At hindi rin ibig sabihin na guilty ang lahat ng kinasuhan. Ang korte ang magpapasya."
+    },
+    {
+      "id": "bp03_scene05_line06",
+      "character": "bruno",
+      "start": 262.163,
+      "end": 270.384,
+      "wav": "audio/dialogue/temp/bp03_scene05_line06_bruno.wav",
+      "text": "Parang performance review. Hindi pa tapos ang evaluation. Huwag munang mag-celebrate. At huwag munang umiyak."
+    },
+    {
+      "id": "bp03_scene05_line07",
+      "character": "kevin",
+      "start": 271.364,
+      "end": 275.436,
+      "wav": "audio/dialogue/temp/bp03_scene05_line07_kevin.wav",
+      "text": "Ano ba ang pagkakaiba ng plunder, malversation, at graft? Ang dami!"
+    },
+    {
+      "id": "bp03_scene05_line08",
+      "character": "vince",
+      "start": 275.816,
+      "end": 282.898,
+      "wav": "audio/dialogue/temp/bp03_scene05_line08_vince.wav",
+      "text": "Sa simpleng paliwanag. Ang malversation, maling paggamit ng pondo ng gobyerno ng opisyal na may hawak nito."
+    },
+    {
+      "id": "bp03_scene05_line09",
+      "character": "vince",
+      "start": 283.278,
+      "end": 292.589,
+      "wav": "audio/dialogue/temp/bp03_scene05_line09_vince.wav",
+      "text": "Ang plunder, pagkamal ng ₱50 milyon pataas sa pamamagitan ng sunod-sunod na krimen. Ang graft, korapsyon sa mga transaksyon ng gobyerno."
+    },
+    {
+      "id": "bp03_scene05_line10",
+      "character": "oscar",
+      "start": 292.969,
+      "end": 296.503,
+      "wav": "audio/dialogue/temp/bp03_scene05_line10_oscar.wav",
+      "text": "Ang naintindihan ko lang, ₱50 milyon. Malaki 'yon."
+    },
+    {
+      "id": "bp03_scene05_line11",
+      "character": "bruno",
+      "start": 297.183,
+      "end": 297.753,
+      "wav": "audio/dialogue/temp/bp03_scene05_line11_bruno.wav",
+      "text": "Pwede na."
+    },
+    {
+      "id": "bp03_scene06_line01",
+      "character": "kevin",
+      "start": 300.733,
+      "end": 303.217,
+      "wav": "audio/dialogue/temp/bp03_scene06_line01_kevin.wav",
+      "text": "Pero bakit ang tagal? Isang taon na!"
+    },
+    {
+      "id": "bp03_scene06_line02",
+      "character": "vince",
+      "start": 303.597,
+      "end": 313.524,
+      "wav": "audio/dialogue/temp/bp03_scene06_line02_vince.wav",
+      "text": "Matagal talaga ang mga kaso ng korapsyon. Kailangan ng ebidensya, testigo, at dokumento. Ayon sa Ombudsman, ilang buwan binuo ang mga kaso."
+    },
+    {
+      "id": "bp03_scene06_line03",
+      "character": "oscar",
+      "start": 313.904,
+      "end": 316.312,
+      "wav": "audio/dialogue/temp/bp03_scene06_line03_oscar.wav",
+      "text": "May nagsasabi raw, maliliit na isda lang ang hinuhuli."
+    },
+    {
+      "id": "bp03_scene06_line04",
+      "character": "vince",
+      "start": 316.692,
+      "end": 326.108,
+      "wav": "audio/dialogue/temp/bp03_scene06_line04_vince.wav",
+      "text": "May mga kritikong nagsasabi niyan. Itinanggi naman ito ng Malacañang. At sa ngayon, may mga dating senador at dating Speaker nang kinasuhan."
+    },
+    {
+      "id": "bp03_scene06_line05",
+      "character": "vince",
+      "start": 326.488,
+      "end": 332.64,
+      "wav": "audio/dialogue/temp/bp03_scene06_line05_vince.wav",
+      "text": "May puna rin na hindi na itutuloy ng House ang sarili nitong imbestigasyon, dahil may mga miyembro nitong nadamay."
+    },
+    {
+      "id": "bp03_scene06_line06",
+      "character": "bruno",
+      "start": 333.02,
+      "end": 340.138,
+      "wav": "audio/dialogue/temp/bp03_scene06_line06_bruno.wav",
+      "text": "Kaya tayong mga ordinaryong tao, bantayan natin. Hindi lang sa balita. Pati sa sariling barangay."
+    },
+    {
+      "id": "bp03_scene07_line01",
+      "character": "kevin",
+      "start": 342.918,
+      "end": 345.925,
+      "wav": "audio/dialogue/temp/bp03_scene07_line01_kevin.wav",
+      "text": "E ano ba ang magagawa natin? Empleyado lang tayo."
+    },
+    {
+      "id": "bp03_scene07_line02",
+      "character": "vince",
+      "start": 346.305,
+      "end": 354.201,
+      "wav": "audio/dialogue/temp/bp03_scene07_line02_vince.wav",
+      "text": "Una, alamin ang mga proyekto sa lugar ninyo. Puwedeng i-check ang mga flood control project na nai-report sa Sumbong sa Pangulo."
+    },
+    {
+      "id": "bp03_scene07_line03",
+      "character": "vince",
+      "start": 354.581,
+      "end": 360.527,
+      "wav": "audio/dialogue/temp/bp03_scene07_line03_vince.wav",
+      "text": "Pangalawa, mag-report kung may proyektong sira o hindi tapos. Gamitin ang tamang channel."
+    },
+    {
+      "id": "bp03_scene07_line04",
+      "character": "oscar",
+      "start": 360.907,
+      "end": 365.519,
+      "wav": "audio/dialogue/temp/bp03_scene07_line04_oscar.wav",
+      "text": "Pangatlo! Huwag mag-share ng tsismis. Kahit galing pa sa katabi ko sa jeep."
+    },
+    {
+      "id": "bp03_scene07_line05",
+      "character": "bruno",
+      "start": 365.899,
+      "end": 369.23,
+      "wav": "audio/dialogue/temp/bp03_scene07_line05_bruno.wav",
+      "text": "Wow, Oscar. May character development ka."
+    },
+    {
+      "id": "bp03_scene07_line06",
+      "character": "vince",
+      "start": 370.11,
+      "end": 378.459,
+      "wav": "audio/dialogue/temp/bp03_scene07_line06_vince.wav",
+      "text": "At pang-apat. Bantayan ang budget. Kada taon, pinag-uusapan sa Kongreso kung saan mapupunta ang pera natin."
+    },
+    {
+      "id": "bp03_scene07_line07",
+      "character": "kevin",
+      "start": 378.839,
+      "end": 380.721,
+      "wav": "audio/dialogue/temp/bp03_scene07_line07_kevin.wav",
+      "text": "Tulad ng sinabi natin sa Episode 1!"
+    },
+    {
+      "id": "bp03_scene07_line08",
+      "character": "bruno",
+      "start": 381.101,
+      "end": 386.943,
+      "wav": "audio/dialogue/temp/bp03_scene07_line08_bruno.wav",
+      "text": "Lahat konektado. Kape, utang, sweldo, buwis. Isang malaking kuwento."
+    },
+    {
+      "id": "bp03_scene08_line01",
+      "character": "bruno",
+      "start": 389.823,
+      "end": 392.909,
+      "wav": "audio/dialogue/temp/bp03_scene08_line01_bruno.wav",
+      "text": "Okay, recap. Ano'ng natutunan natin?"
+    },
+    {
+      "id": "bp03_scene08_line02",
+      "character": "kevin",
+      "start": 393.289,
+      "end": 397.789,
+      "wav": "audio/dialogue/temp/bp03_scene08_line02_kevin.wav",
+      "text": "Isa! 79 na kaso na ang naisampa ng Ombudsman, as of November."
+    },
+    {
+      "id": "bp03_scene08_line03",
+      "character": "oscar",
+      "start": 398.169,
+      "end": 403.459,
+      "wav": "audio/dialogue/temp/bp03_scene08_line03_oscar.wav",
+      "text": "Dalawa! Ang piyansa, hindi ibig sabihing inosente. Hindi rin ibig sabihing guilty."
+    },
+    {
+      "id": "bp03_scene08_line04",
+      "character": "vince",
+      "start": 403.839,
+      "end": 409.284,
+      "wav": "audio/dialogue/temp/bp03_scene08_line04_vince.wav",
+      "text": "Tatlo. Nasa korte pa ang mga kaso. Ang korte ang magpapasya."
+    },
+    {
+      "id": "bp03_scene08_line05",
+      "character": "bruno",
+      "start": 409.664,
+      "end": 415.02,
+      "wav": "audio/dialogue/temp/bp03_scene08_line05_bruno.wav",
+      "text": "At apat. Bantayan ang mga proyekto sa lugar mo. Buwis mo 'yan."
+    },
+    {
+      "id": "bp03_scene08_line06",
+      "character": "vince",
+      "start": 415.4,
+      "end": 420.507,
+      "wav": "audio/dialogue/temp/bp03_scene08_line06_vince.wav",
+      "text": "Lahat ng nabanggit, inaakusahan pa lang. Basahin ang mga source sa description."
+    },
+    {
+      "id": "bp03_scene08_line07",
+      "character": "bruno",
+      "start": 420.887,
+      "end": 427.212,
+      "wav": "audio/dialogue/temp/bp03_scene08_line07_bruno.wav",
+      "text": "Ikaw, may flood control project ba sa lugar ninyo? Tapos ba? I-comment mo sa baba."
+    },
+    {
+      "id": "bp03_scene08_line08",
+      "character": "kevin",
+      "start": 427.592,
+      "end": 430.751,
+      "wav": "audio/dialogue/temp/bp03_scene08_line08_kevin.wav",
+      "text": "Salamat sa pakikinig! Hanggang sa susunod na kwentuhan!"
+    },
+    {
+      "id": "bp03_scene08_line09",
+      "character": "bruno",
+      "start": 431.131,
+      "end": 436.246,
+      "wav": "audio/dialogue/temp/bp03_scene08_line09_bruno.wav",
+      "text": "Ako si Bruno. Ito ang Kapihan ni Bruno. If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 47.048,
+      "name": "whoosh"
+    },
+    {
+      "t": 112.067,
+      "name": "whoosh"
+    },
+    {
+      "t": 158.994,
+      "name": "whoosh"
+    },
+    {
+      "t": 226.626,
+      "name": "whoosh"
+    },
+    {
+      "t": 299.233,
+      "name": "whoosh"
+    },
+    {
+      "t": 341.418,
+      "name": "whoosh"
+    },
+    {
+      "t": 388.323,
+      "name": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "name": "tap"
+    },
+    {
+      "t": 78.861,
+      "name": "hit"
+    },
+    {
+      "t": 90.244,
+      "name": "rimshot"
+    },
+    {
+      "t": 107.09,
+      "name": "boing"
+    },
+    {
+      "t": 115.846,
+      "name": "coins"
+    },
+    {
+      "t": 136.02,
+      "name": "alarm"
+    },
+    {
+      "t": 176.083,
+      "name": "boing"
+    },
+    {
+      "t": 221.077,
+      "name": "scratch"
+    },
+    {
+      "t": 263.963,
+      "name": "rimshot"
+    },
+    {
+      "t": 297.483,
+      "name": "tap"
+    },
+    {
+      "t": 366.499,
+      "name": "applause"
+    },
+    {
+      "t": 433.531,
+      "name": "sparkle"
+    },
+    {
+      "t": 24.678,
+      "name": "pop"
+    },
+    {
+      "t": 55.028,
+      "name": "pop"
+    },
+    {
+      "t": 65.159,
+      "name": "pop"
+    },
+    {
+      "t": 74.448,
+      "name": "pop"
+    },
+    {
+      "t": 82.852,
+      "name": "pop"
+    },
+    {
+      "t": 98.088,
+      "name": "pop"
+    },
+    {
+      "t": 115.596,
+      "name": "pop"
+    },
+    {
+      "t": 132.198,
+      "name": "pop"
+    },
+    {
+      "t": 142.393,
+      "name": "pop"
+    },
+    {
+      "t": 164.267,
+      "name": "pop"
+    },
+    {
+      "t": 179.177,
+      "name": "pop"
+    },
+    {
+      "t": 185.178,
+      "name": "pop"
+    },
+    {
+      "t": 194.339,
+      "name": "pop"
+    },
+    {
+      "t": 201.845,
+      "name": "pop"
+    },
+    {
+      "t": 213.779,
+      "name": "pop"
+    },
+    {
+      "t": 228.276,
+      "name": "pop"
+    },
+    {
+      "t": 236.522,
+      "name": "pop"
+    },
+    {
+      "t": 244.018,
+      "name": "pop"
+    },
+    {
+      "t": 275.966,
+      "name": "pop"
+    },
+    {
+      "t": 283.428,
+      "name": "pop"
+    },
+    {
+      "t": 303.747,
+      "name": "pop"
+    },
+    {
+      "t": 316.842,
+      "name": "pop"
+    },
+    {
+      "t": 326.638,
+      "name": "pop"
+    },
+    {
+      "t": 346.455,
+      "name": "pop"
+    },
+    {
+      "t": 354.731,
+      "name": "pop"
+    },
+    {
+      "t": 370.26,
+      "name": "pop"
+    },
+    {
+      "t": 421.037,
+      "name": "pop"
+    },
+    {
+      "t": 393.389,
+      "name": "ping"
+    },
+    {
+      "t": 398.269,
+      "name": "ping"
+    },
+    {
+      "t": 403.939,
+      "name": "ping"
+    },
+    {
+      "t": 409.764,
+      "name": "ping"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "dip"
+    },
+    {
+      "t": 46.948,
+      "mood": "tense"
+    },
+    {
+      "t": 158.894,
+      "mood": "tense"
+    },
+    {
+      "t": 226.526,
+      "mood": "warm"
+    },
+    {
+      "t": 299.133,
+      "mood": "dip"
+    },
+    {
+      "t": 341.318,
+      "mood": "warm"
+    },
+    {
+      "t": 388.223,
+      "mood": "playful"
+    },
+    {
+      "t": 438.326,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 438.326,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {
+    "NGAYONG EPISODE · Saan Napunta ang Buwis?": 0,
+    "FLOOD CONTROL · Paano nagsimula?": 46.95,
+    "FLOOD CONTROL · Gaano kalaki?": 111.97,
+    "ANG MGA KASO · Nasaan na ang mga kaso?": 158.89,
+    "EXPLAINER · Piyansa, hindi hatol": 226.53,
+    "TANONG NG BAYAN · Bakit ang tagal?": 299.13,
+    "IKAW · Ano'ng magagawa natin?": 341.32,
+    "RECAP · Ang natutunan natin": 388.22
+  }
+}

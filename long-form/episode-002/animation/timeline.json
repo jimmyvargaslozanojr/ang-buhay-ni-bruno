@@ -1,0 +1,853 @@
+{
+  "code": "bp02",
+  "music_gain": 0.26,
+  "duration": 433.7409999999999,
+  "intro": 0,
+  "outro_start": 430.541,
+  "cues": [
+    {
+      "id": "bp02_scene01_line01",
+      "character": "bruno",
+      "start": 0.4,
+      "end": 3.964,
+      "wav": "audio/dialogue/temp/bp02_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "bp02_scene01_line02",
+      "character": "bruno",
+      "start": 5.144,
+      "end": 9.042,
+      "wav": "audio/dialogue/temp/bp02_scene01_line02_bruno.wav",
+      "text": "Welcome back sa Kapihan ni Bruno. Episode 2 na tayo."
+    },
+    {
+      "id": "bp02_scene01_line03",
+      "character": "kevin",
+      "start": 9.422,
+      "end": 14.253,
+      "wav": "audio/dialogue/temp/bp02_scene01_line03_kevin.wav",
+      "text": "Kevin here! Head of Staplers. At ngayong Pasko, Head of Exchange Gift!"
+    },
+    {
+      "id": "bp02_scene01_line04",
+      "character": "oscar",
+      "start": 14.633,
+      "end": 18.788,
+      "wav": "audio/dialogue/temp/bp02_scene01_line04_oscar.wav",
+      "text": "Oscar! May chichirya pa rin. Pero parang lumiit na ang supot."
+    },
+    {
+      "id": "bp02_scene01_line05",
+      "character": "vince",
+      "start": 19.168,
+      "end": 27.582,
+      "wav": "audio/dialogue/temp/bp02_scene01_line05_vince.wav",
+      "text": "Vince. Fact-checker. At may punto si Oscar. Pag-uusapan natin kung bakit parang lumiliit ang lahat."
+    },
+    {
+      "id": "bp02_scene01_line06",
+      "character": "bruno",
+      "start": 27.962,
+      "end": 35.529,
+      "wav": "audio/dialogue/temp/bp02_scene01_line06_bruno.wav",
+      "text": "Paalala ulit. Hindi kami eksperto, at hindi ito financial advice. Kuwentuhan lang, pero may source."
+    },
+    {
+      "id": "bp02_scene01_line07",
+      "character": "kevin",
+      "start": 35.909,
+      "end": 37.099,
+      "wav": "audio/dialogue/temp/bp02_scene01_line07_kevin.wav",
+      "text": "So ano'ng topic, Bruno?"
+    },
+    {
+      "id": "bp02_scene01_line08",
+      "character": "bruno",
+      "start": 37.479,
+      "end": 41.9,
+      "wav": "audio/dialogue/temp/bp02_scene01_line08_bruno.wav",
+      "text": "Ang sweldo… laban sa grocery. At kung bakit laging talo ang sweldo."
+    },
+    {
+      "id": "bp02_scene02_line01",
+      "character": "oscar",
+      "start": 44.78,
+      "end": 48.649,
+      "wav": "audio/dialogue/temp/bp02_scene02_line01_oscar.wav",
+      "text": "Pare, bumili ako ng bigas kahapon. Akala ko nagkamali ang kahera."
+    },
+    {
+      "id": "bp02_scene02_line02",
+      "character": "bruno",
+      "start": 49.029,
+      "end": 50.572,
+      "wav": "audio/dialogue/temp/bp02_scene02_line02_bruno.wav",
+      "text": "Hindi siya nagkamali, Oscar."
+    },
+    {
+      "id": "bp02_scene02_line03",
+      "character": "vince",
+      "start": 51.352,
+      "end": 60.508,
+      "wav": "audio/dialogue/temp/bp02_scene02_line03_vince.wav",
+      "text": "Hindi nga. Ayon sa PSA, ang inflation noong October, 7.8 percent. Mula 7.2 percent noong September."
+    },
+    {
+      "id": "bp02_scene02_line04",
+      "character": "kevin",
+      "start": 60.888,
+      "end": 65.149,
+      "wav": "audio/dialogue/temp/bp02_scene02_line04_kevin.wav",
+      "text": "Ano ba talaga ang inflation? Lagi ko 'yang naririnig, pero tumatango lang ako."
+    },
+    {
+      "id": "bp02_scene02_line05",
+      "character": "vince",
+      "start": 65.529,
+      "end": 75.994,
+      "wav": "audio/dialogue/temp/bp02_scene02_line05_vince.wav",
+      "text": "Inflation ang bilis ng pagtaas ng presyo. Sa 7.8 percent, ang nabibili mo ng isandaang piso noong isang taon, mga ₱108 na ngayon."
+    },
+    {
+      "id": "bp02_scene02_line06",
+      "character": "bruno",
+      "start": 76.374,
+      "end": 83.12,
+      "wav": "audio/dialogue/temp/bp02_scene02_line06_bruno.wav",
+      "text": "Pero ang sweldo ko, ganoon pa rin. Ang tumaas lang, ang presyo ng kape ko. Hindi ang dami."
+    },
+    {
+      "id": "bp02_scene02_line07",
+      "character": "vince",
+      "start": 84,
+      "end": 88.37,
+      "wav": "audio/dialogue/temp/bp02_scene02_line07_vince.wav",
+      "text": "Ito ang pinakamabilis na inflation mula pa noong February 2023."
+    },
+    {
+      "id": "bp02_scene02_line08",
+      "character": "kevin",
+      "start": 88.75,
+      "end": 89.984,
+      "wav": "audio/dialogue/temp/bp02_scene02_line08_kevin.wav",
+      "text": "Bakit nga ba ganito kabilis?"
+    },
+    {
+      "id": "bp02_scene02_line09",
+      "character": "vince",
+      "start": 90.364,
+      "end": 97.717,
+      "wav": "audio/dialogue/temp/bp02_scene02_line09_vince.wav",
+      "text": "Pangunahing dahilan, ang presyo ng langis. Dahil sa gulo sa Middle East, tumaas ang presyo ng gasolina at diesel."
+    },
+    {
+      "id": "bp02_scene02_line10",
+      "character": "vince",
+      "start": 98.097,
+      "end": 103.748,
+      "wav": "audio/dialogue/temp/bp02_scene02_line10_vince.wav",
+      "text": "At kapag tumaas ang krudo, tumataas din ang pamasahe, at ang gastos sa pagbiyahe ng pagkain."
+    },
+    {
+      "id": "bp02_scene02_line11",
+      "character": "oscar",
+      "start": 104.128,
+      "end": 107.144,
+      "wav": "audio/dialogue/temp/bp02_scene02_line11_oscar.wav",
+      "text": "Kaya pala lumiit ang chichirya ko. Bumiyahe pala."
+    },
+    {
+      "id": "bp02_scene02_line12",
+      "character": "vince",
+      "start": 107.824,
+      "end": 113.071,
+      "wav": "audio/dialogue/temp/bp02_scene02_line12_vince.wav",
+      "text": "Hindi ako sigurado kung 'yan ang dahilan sa chichirya mo, Oscar. Pero sige."
+    },
+    {
+      "id": "bp02_scene03_line01",
+      "character": "kevin",
+      "start": 115.951,
+      "end": 118.371,
+      "wav": "audio/dialogue/temp/bp02_scene03_line01_kevin.wav",
+      "text": "Pero ang bigas! Bakit pati bigas?!"
+    },
+    {
+      "id": "bp02_scene03_line02",
+      "character": "vince",
+      "start": 118.751,
+      "end": 127.76,
+      "wav": "audio/dialogue/temp/bp02_scene03_line02_vince.wav",
+      "text": "Ang rice inflation noong October, 20.7 percent. Ibig sabihin, mas mahal ang bigas ng mga 20 percent kaysa noong isang taon."
+    },
+    {
+      "id": "bp02_scene03_line03",
+      "character": "bruno",
+      "start": 128.14,
+      "end": 131.649,
+      "wav": "audio/dialogue/temp/bp02_scene03_line03_bruno.wav",
+      "text": "Twenty percent. Mas mabilis pa sa promotion ko."
+    },
+    {
+      "id": "bp02_scene03_line04",
+      "character": "oscar",
+      "start": 132.329,
+      "end": 133.641,
+      "wav": "audio/dialogue/temp/bp02_scene03_line04_oscar.wav",
+      "text": "Bruno, hindi ka naman na-promote."
+    },
+    {
+      "id": "bp02_scene03_line05",
+      "character": "bruno",
+      "start": 134.021,
+      "end": 136.874,
+      "wav": "audio/dialogue/temp/bp02_scene03_line05_bruno.wav",
+      "text": "Na-promote ako. Walang increase lang."
+    },
+    {
+      "id": "bp02_scene03_line06",
+      "character": "vince",
+      "start": 137.954,
+      "end": 150.094,
+      "wav": "audio/dialogue/temp/bp02_scene03_line06_vince.wav",
+      "text": "Ayon sa mga ulat ngayong taon, maraming dahilan. Ang mahal na fuel at fertilizer dahil sa Middle East, ang tagtuyot at El Niño, at ang mahinang piso, kaya mas mahal ang imported na bigas."
+    },
+    {
+      "id": "bp02_scene03_line07",
+      "character": "kevin",
+      "start": 150.474,
+      "end": 152.477,
+      "wav": "audio/dialogue/temp/bp02_scene03_line07_kevin.wav",
+      "text": "Pero bumagal daw ang food inflation, 'di ba?"
+    },
+    {
+      "id": "bp02_scene03_line08",
+      "character": "vince",
+      "start": 152.857,
+      "end": 160.798,
+      "wav": "audio/dialogue/temp/bp02_scene03_line08_vince.wav",
+      "text": "Oo. Bumagal sa 6.4 percent, kasi bumagal ang pagtaas ng presyo ng isda at gulay. Pero ang bigas, tumaas pa rin."
+    },
+    {
+      "id": "bp02_scene03_line09",
+      "character": "bruno",
+      "start": 161.178,
+      "end": 168.234,
+      "wav": "audio/dialogue/temp/bp02_scene03_line09_bruno.wav",
+      "text": "So medyo okay ang gulay. Ang kanin, hindi. Problema 'yan. Pilipino tayo."
+    },
+    {
+      "id": "bp02_scene04_line01",
+      "character": "kevin",
+      "start": 171.114,
+      "end": 174.492,
+      "wav": "audio/dialogue/temp/bp02_scene04_line01_kevin.wav",
+      "text": "May narinig akong salita sa balita. Stag… stag-something."
+    },
+    {
+      "id": "bp02_scene04_line02",
+      "character": "vince",
+      "start": 174.872,
+      "end": 175.685,
+      "wav": "audio/dialogue/temp/bp02_scene04_line02_vince.wav",
+      "text": "Stagflation."
+    },
+    {
+      "id": "bp02_scene04_line03",
+      "character": "oscar",
+      "start": 176.065,
+      "end": 177.106,
+      "wav": "audio/dialogue/temp/bp02_scene04_line03_oscar.wav",
+      "text": "Parang pangalan ng banda."
+    },
+    {
+      "id": "bp02_scene04_line04",
+      "character": "vince",
+      "start": 177.886,
+      "end": 183.72,
+      "wav": "audio/dialogue/temp/bp02_scene04_line04_vince.wav",
+      "text": "Stagflation. Kapag sabay na mataas ang presyo, pero mabagal ang paglago ng ekonomiya."
+    },
+    {
+      "id": "bp02_scene04_line05",
+      "character": "vince",
+      "start": 184.1,
+      "end": 192.466,
+      "wav": "audio/dialogue/temp/bp02_scene04_line05_vince.wav",
+      "text": "Noong third quarter, lumago ang ekonomiya ng 2.1 percent lang. Mas mababa sa inaasahan ng mga ekonomista na 3 percent."
+    },
+    {
+      "id": "bp02_scene04_line06",
+      "character": "vince",
+      "start": 192.846,
+      "end": 202.143,
+      "wav": "audio/dialogue/temp/bp02_scene04_line06_vince.wav",
+      "text": "Bumagal ang gastos ng mga pamilya, 2.4 percent lang. At bumaba ng 15.1 percent ang gastos ng gobyerno sa imprastraktura."
+    },
+    {
+      "id": "bp02_scene04_line07",
+      "character": "bruno",
+      "start": 202.523,
+      "end": 206.009,
+      "wav": "audio/dialogue/temp/bp02_scene04_line07_bruno.wav",
+      "text": "So lahat tayo, nagtitipid. Pati ang gobyerno."
+    },
+    {
+      "id": "bp02_scene04_line08",
+      "character": "vince",
+      "start": 206.789,
+      "end": 214.321,
+      "wav": "audio/dialogue/temp/bp02_scene04_line08_vince.wav",
+      "text": "May mga analyst na nagsasabing may senyales ng stagflation. Pero pinagtatalunan pa 'yan, hindi pa ito opisyal na tawag."
+    },
+    {
+      "id": "bp02_scene04_line09",
+      "character": "kevin",
+      "start": 214.701,
+      "end": 217.345,
+      "wav": "audio/dialogue/temp/bp02_scene04_line09_kevin.wav",
+      "text": "E paano ang trabaho? Ligtas ba tayo?"
+    },
+    {
+      "id": "bp02_scene04_line10",
+      "character": "vince",
+      "start": 217.725,
+      "end": 227.812,
+      "wav": "audio/dialogue/temp/bp02_scene04_line10_vince.wav",
+      "text": "Ayon sa PSA, ang unemployment noong September, 5.4 percent. Mga 2.86 milyong Pilipino ang walang trabaho."
+    },
+    {
+      "id": "bp02_scene04_line11",
+      "character": "bruno",
+      "start": 228.192,
+      "end": 234.266,
+      "wav": "audio/dialogue/temp/bp02_scene04_line11_bruno.wav",
+      "text": "Kaya kapag sinabi ng boss na magpasalamat ka at may trabaho ka… medyo tama siya. Medyo lang."
+    },
+    {
+      "id": "bp02_scene05_line01",
+      "character": "kevin",
+      "start": 237.146,
+      "end": 241.086,
+      "wav": "audio/dialogue/temp/bp02_scene05_line01_kevin.wav",
+      "text": "Pero may good news! Pasko na! May 13th month pay!"
+    },
+    {
+      "id": "bp02_scene05_line02",
+      "character": "oscar",
+      "start": 241.466,
+      "end": 243.82,
+      "wav": "audio/dialogue/temp/bp02_scene05_line02_oscar.wav",
+      "text": "Yehey! Pambili ng bagong cellphone!"
+    },
+    {
+      "id": "bp02_scene05_line03",
+      "character": "vince",
+      "start": 244.5,
+      "end": 254.998,
+      "wav": "audio/dialogue/temp/bp02_scene05_line03_vince.wav",
+      "text": "Teka. Ang 13th month pay, required ng batas para sa mga rank-and-file na empleyado. Hindi bababa sa one-twelfth ng basic salary mo sa buong taon."
+    },
+    {
+      "id": "bp02_scene05_line04",
+      "character": "vince",
+      "start": 255.378,
+      "end": 258.343,
+      "wav": "audio/dialogue/temp/bp02_scene05_line04_vince.wav",
+      "text": "At dapat maibigay on or before December 24."
+    },
+    {
+      "id": "bp02_scene05_line05",
+      "character": "bruno",
+      "start": 258.723,
+      "end": 263.492,
+      "wav": "audio/dialogue/temp/bp02_scene05_line05_bruno.wav",
+      "text": "Teka. Operations Manager ako. Kasama ba ako?"
+    },
+    {
+      "id": "bp02_scene05_line06",
+      "character": "vince",
+      "start": 263.872,
+      "end": 269.62,
+      "wav": "audio/dialogue/temp/bp02_scene05_line06_vince.wav",
+      "text": "Sa batas, rank-and-file ang sakop. Pero maraming kompanya, nagbibigay pa rin sa lahat."
+    },
+    {
+      "id": "bp02_scene05_line07",
+      "character": "bruno",
+      "start": 270,
+      "end": 273.383,
+      "wav": "audio/dialogue/temp/bp02_scene05_line07_bruno.wav",
+      "text": "Na-promote nang walang increase… baka pati 13th month, wala rin."
+    },
+    {
+      "id": "bp02_scene05_line08",
+      "character": "kevin",
+      "start": 274.363,
+      "end": 274.639,
+      "wav": "audio/dialogue/temp/bp02_scene05_line08_kevin.wav",
+      "text": "Relate!"
+    },
+    {
+      "id": "bp02_scene05_line09",
+      "character": "oscar",
+      "start": 275.319,
+      "end": 276.503,
+      "wav": "audio/dialogue/temp/bp02_scene05_line09_oscar.wav",
+      "text": "So hindi na bagong cellphone?"
+    },
+    {
+      "id": "bp02_scene05_line10",
+      "character": "vince",
+      "start": 276.883,
+      "end": 282.576,
+      "wav": "audio/dialogue/temp/bp02_scene05_line10_vince.wav",
+      "text": "Desisyon mo 'yan, Oscar. Pero sa ganitong presyo, baka mas mahalaga ang Noche Buena."
+    },
+    {
+      "id": "bp02_scene06_line01",
+      "character": "oscar",
+      "start": 284.856,
+      "end": 286.724,
+      "wav": "audio/dialogue/temp/bp02_scene06_line01_oscar.wav",
+      "text": "Magkano ba dapat ang budget sa Noche Buena?"
+    },
+    {
+      "id": "bp02_scene06_line02",
+      "character": "vince",
+      "start": 287.104,
+      "end": 297.389,
+      "wav": "audio/dialogue/temp/bp02_scene06_line02_vince.wav",
+      "text": "Noong 2025, sinabi ng DTI Secretary na kaya raw ang ₱500 na Noche Buena para sa pamilyang may apat na miyembro. Simpleng handa."
+    },
+    {
+      "id": "bp02_scene06_line03",
+      "character": "kevin",
+      "start": 297.769,
+      "end": 300.807,
+      "wav": "audio/dialogue/temp/bp02_scene06_line03_kevin.wav",
+      "text": "₱500?! Isang keso de bola pa lang 'yan!"
+    },
+    {
+      "id": "bp02_scene06_line04",
+      "character": "vince",
+      "start": 301.587,
+      "end": 310.534,
+      "wav": "audio/dialogue/temp/bp02_scene06_line04_vince.wav",
+      "text": "Maraming umalma noon. Para naman sa 2026, wala pang lumalabas na bagong Noche Buena price guide ng DTI, sa huling check namin."
+    },
+    {
+      "id": "bp02_scene06_line05",
+      "character": "vince",
+      "start": 310.914,
+      "end": 317.667,
+      "wav": "audio/dialogue/temp/bp02_scene06_line05_vince.wav",
+      "text": "Paalala lang. Ang price guide, gabay sa paghahambing ng presyo. Hindi 'yan price ceiling."
+    },
+    {
+      "id": "bp02_scene06_line06",
+      "character": "bruno",
+      "start": 318.047,
+      "end": 321.482,
+      "wav": "audio/dialogue/temp/bp02_scene06_line06_bruno.wav",
+      "text": "So gamitin ang guide. Mag-compare bago bumili."
+    },
+    {
+      "id": "bp02_scene06_line07",
+      "character": "oscar",
+      "start": 321.862,
+      "end": 326.04,
+      "wav": "audio/dialogue/temp/bp02_scene06_line07_oscar.wav",
+      "text": "Ako, magko-compare sa tatlong tindahan. Tapos bibili ako sa pinakamalapit."
+    },
+    {
+      "id": "bp02_scene06_line08",
+      "character": "bruno",
+      "start": 326.72,
+      "end": 327.29,
+      "wav": "audio/dialogue/temp/bp02_scene06_line08_bruno.wav",
+      "text": "Pwede na."
+    },
+    {
+      "id": "bp02_scene07_line01",
+      "character": "kevin",
+      "start": 330.27,
+      "end": 331.38,
+      "wav": "audio/dialogue/temp/bp02_scene07_line01_kevin.wav",
+      "text": "Kailan ba bababa ang presyo?"
+    },
+    {
+      "id": "bp02_scene07_line02",
+      "character": "vince",
+      "start": 331.76,
+      "end": 342.223,
+      "wav": "audio/dialogue/temp/bp02_scene07_line02_vince.wav",
+      "text": "Walang makakasiguro. Pero sa poll ng BusinessWorld, inaasahan ng mga ekonomista na bahagyang bababa ang inflation noong November, mga 7.6 percent."
+    },
+    {
+      "id": "bp02_scene07_line03",
+      "character": "vince",
+      "start": 342.603,
+      "end": 349.931,
+      "wav": "audio/dialogue/temp/bp02_scene07_line03_vince.wav",
+      "text": "Dahil 'yan sa mas mababang presyo ng langis. Ilalabas ng PSA ang opisyal na numero ngayong unang linggo ng December."
+    },
+    {
+      "id": "bp02_scene07_line04",
+      "character": "vince",
+      "start": 350.311,
+      "end": 358.037,
+      "wav": "audio/dialogue/temp/bp02_scene07_line04_vince.wav",
+      "text": "May ekonomista rin na nagsabing puwedeng manatili ang inflation sa 7 hanggang 8 percent hanggang mga February 2027."
+    },
+    {
+      "id": "bp02_scene07_line05",
+      "character": "bruno",
+      "start": 358.417,
+      "end": 359.987,
+      "wav": "audio/dialogue/temp/bp02_scene07_line05_bruno.wav",
+      "text": "So hindi pa tapos ang tag-tipid."
+    },
+    {
+      "id": "bp02_scene07_line06",
+      "character": "kevin",
+      "start": 360.367,
+      "end": 362.622,
+      "wav": "audio/dialogue/temp/bp02_scene07_line06_kevin.wav",
+      "text": "Pero hindi ibig sabihin na wala na tayong pag-asa!"
+    },
+    {
+      "id": "bp02_scene07_line07",
+      "character": "oscar",
+      "start": 363.002,
+      "end": 365.325,
+      "wav": "audio/dialogue/temp/bp02_scene07_line07_oscar.wav",
+      "text": "Oo! May pag-asa pa! Basta may kape."
+    },
+    {
+      "id": "bp02_scene07_line08",
+      "character": "bruno",
+      "start": 366.005,
+      "end": 368.672,
+      "wav": "audio/dialogue/temp/bp02_scene07_line08_bruno.wav",
+      "text": "Ayan. Natuto ka na, Oscar."
+    },
+    {
+      "id": "bp02_scene08_line01",
+      "character": "bruno",
+      "start": 371.552,
+      "end": 375.229,
+      "wav": "audio/dialogue/temp/bp02_scene08_line01_bruno.wav",
+      "text": "Okay, recap. Ano'ng natutunan natin ngayong linggo?"
+    },
+    {
+      "id": "bp02_scene08_line02",
+      "character": "kevin",
+      "start": 375.609,
+      "end": 381.472,
+      "wav": "audio/dialogue/temp/bp02_scene08_line02_kevin.wav",
+      "text": "Isa! Inflation noong October, 7.8 percent. Ang langis ang pangunahing dahilan."
+    },
+    {
+      "id": "bp02_scene08_line03",
+      "character": "oscar",
+      "start": 381.852,
+      "end": 386.408,
+      "wav": "audio/dialogue/temp/bp02_scene08_line03_oscar.wav",
+      "text": "Dalawa! Ang bigas, 20 percent ang itinaas. Ingat sa kanin."
+    },
+    {
+      "id": "bp02_scene08_line04",
+      "character": "vince",
+      "start": 386.788,
+      "end": 394.874,
+      "wav": "audio/dialogue/temp/bp02_scene08_line04_vince.wav",
+      "text": "Tatlo. Mabagal ang ekonomiya, 2.1 percent noong third quarter. Bantayan ang mga susunod na datos."
+    },
+    {
+      "id": "bp02_scene08_line05",
+      "character": "bruno",
+      "start": 395.254,
+      "end": 406.488,
+      "wav": "audio/dialogue/temp/bp02_scene08_line05_bruno.wav",
+      "text": "At apat. Ang 13th month, dapat on or before December 24. Hindi ito financial advice. Payo lang ng kaibigan: planuhin bago gastusin."
+    },
+    {
+      "id": "bp02_scene08_line06",
+      "character": "vince",
+      "start": 406.868,
+      "end": 413.408,
+      "wav": "audio/dialogue/temp/bp02_scene08_line06_vince.wav",
+      "text": "Hindi pa lumalabas ang November inflation. Abangan ang PSA, at basahin ang mga source sa description."
+    },
+    {
+      "id": "bp02_scene08_line07",
+      "character": "bruno",
+      "start": 413.788,
+      "end": 418.243,
+      "wav": "audio/dialogue/temp/bp02_scene08_line07_bruno.wav",
+      "text": "Ikaw, saan mapupunta ang 13th month mo? I-comment mo sa baba."
+    },
+    {
+      "id": "bp02_scene08_line08",
+      "character": "kevin",
+      "start": 418.623,
+      "end": 422.966,
+      "wav": "audio/dialogue/temp/bp02_scene08_line08_kevin.wav",
+      "text": "At sa susunod na episode: saan napupunta ang buwis natin? Ang flood control."
+    },
+    {
+      "id": "bp02_scene08_line09",
+      "character": "bruno",
+      "start": 423.346,
+      "end": 428.461,
+      "wav": "audio/dialogue/temp/bp02_scene08_line09_bruno.wav",
+      "text": "Ako si Bruno. Ito ang Kapihan ni Bruno. If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 43.28,
+      "name": "whoosh"
+    },
+    {
+      "t": 114.451,
+      "name": "whoosh"
+    },
+    {
+      "t": 169.614,
+      "name": "whoosh"
+    },
+    {
+      "t": 235.646,
+      "name": "whoosh"
+    },
+    {
+      "t": 283.356,
+      "name": "whoosh"
+    },
+    {
+      "t": 328.77,
+      "name": "whoosh"
+    },
+    {
+      "t": 370.052,
+      "name": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "name": "tap"
+    },
+    {
+      "t": 49.229,
+      "name": "fail"
+    },
+    {
+      "t": 88.75,
+      "name": "alarm"
+    },
+    {
+      "t": 104.928,
+      "name": "crunch"
+    },
+    {
+      "t": 129.14,
+      "name": "rimshot"
+    },
+    {
+      "t": 135.221,
+      "name": "trombone"
+    },
+    {
+      "t": 176.665,
+      "name": "boing"
+    },
+    {
+      "t": 237.246,
+      "name": "jingle"
+    },
+    {
+      "t": 241.666,
+      "name": "sparkle"
+    },
+    {
+      "t": 271.4,
+      "name": "trombone"
+    },
+    {
+      "t": 297.969,
+      "name": "scratch"
+    },
+    {
+      "t": 327.02,
+      "name": "rimshot"
+    },
+    {
+      "t": 363.602,
+      "name": "tap"
+    },
+    {
+      "t": 425.746,
+      "name": "sparkle"
+    },
+    {
+      "t": 51.502,
+      "name": "pop"
+    },
+    {
+      "t": 65.679,
+      "name": "pop"
+    },
+    {
+      "t": 84.15,
+      "name": "pop"
+    },
+    {
+      "t": 90.514,
+      "name": "pop"
+    },
+    {
+      "t": 98.247,
+      "name": "pop"
+    },
+    {
+      "t": 118.901,
+      "name": "pop"
+    },
+    {
+      "t": 138.104,
+      "name": "pop"
+    },
+    {
+      "t": 153.007,
+      "name": "pop"
+    },
+    {
+      "t": 178.036,
+      "name": "pop"
+    },
+    {
+      "t": 184.25,
+      "name": "pop"
+    },
+    {
+      "t": 192.996,
+      "name": "pop"
+    },
+    {
+      "t": 206.939,
+      "name": "pop"
+    },
+    {
+      "t": 217.875,
+      "name": "pop"
+    },
+    {
+      "t": 244.65,
+      "name": "pop"
+    },
+    {
+      "t": 255.528,
+      "name": "pop"
+    },
+    {
+      "t": 264.022,
+      "name": "pop"
+    },
+    {
+      "t": 287.254,
+      "name": "pop"
+    },
+    {
+      "t": 301.737,
+      "name": "pop"
+    },
+    {
+      "t": 311.064,
+      "name": "pop"
+    },
+    {
+      "t": 331.91,
+      "name": "pop"
+    },
+    {
+      "t": 342.753,
+      "name": "pop"
+    },
+    {
+      "t": 350.461,
+      "name": "pop"
+    },
+    {
+      "t": 413.938,
+      "name": "pop"
+    },
+    {
+      "t": 375.709,
+      "name": "ping"
+    },
+    {
+      "t": 381.952,
+      "name": "ping"
+    },
+    {
+      "t": 386.888,
+      "name": "ping"
+    },
+    {
+      "t": 395.354,
+      "name": "ping"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "warm"
+    },
+    {
+      "t": 43.18,
+      "mood": "tense"
+    },
+    {
+      "t": 169.514,
+      "mood": "dip"
+    },
+    {
+      "t": 235.546,
+      "mood": "playful"
+    },
+    {
+      "t": 328.67,
+      "mood": "warm"
+    },
+    {
+      "t": 369.952,
+      "mood": "playful"
+    },
+    {
+      "t": 430.541,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 430.541,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {
+    "NGAYONG EPISODE · Sweldo vs. Grocery": 0,
+    "PRESYO · Bakit ang mahal?": 43.18,
+    "PRESYO · Ang bigas": 114.35,
+    "EKONOMIYA · Stagflation?": 169.51,
+    "PASKO · Ang 13th month": 235.55,
+    "PASKO · Ang Noche Buena": 283.26,
+    "ABANGAN · Hanggang kailan?": 328.67,
+    "RECAP · Ang natutunan natin": 369.95
+  }
+}
