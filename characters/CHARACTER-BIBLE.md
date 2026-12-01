@@ -317,4 +317,6 @@ Pwede ang **light na usapang pulitika** — pero **non-partisan** at **observati
 | **Bruno** | *"Pwede na."* Kumakain lang; minsan may dry na huli. |
 | **Nanay** | Text: *"Huwag kang makipag-away sa group chat. Baka ma-screenshot ka."* |
 
+**Exception: Kapihan ni Bruno (podcast long-form, `long-form/`).** Pwede ang **tunay na pangalan** ng mga opisyal, ayon sa balita. Pero pareho pa rin: **walang endorsement, walang partisan attack**. I-present ang proposal, ang sagot ng mga opisyal, at ang sinabi ng mga eksperto, lahat may source. Ang kaso na hindi pa tapos: "alleged" / "inaakusahan." Sa mga regular na short episode, bawal pa rin ang tunay na pangalan.
+
 **Rule:** **1–2 lines lang** sa regular episode; kung buong episode, gawing **standalone bonus** (tulad ng *"Ang Pulitika sa Pantry"*) at lagyan ng disclaimer. Huwag gawing personality ang isang partido — ang joke ay ang **absurdity ng election season**, para sa lahat.

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Kapihan ni Bruno Ep. 1 · thumbnail</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #t { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif;
+       background: radial-gradient(80% 90% at 30% 40%, #8A5A36 0%, #4A2E1E 60%, #20140E 100%); }
+  .rays { position: absolute; inset: 0; background: repeating-conic-gradient(from 0deg at 28% 55%, rgba(255,214,107,.10) 0 8deg, transparent 8deg 18deg); }
+  #cast { position: absolute; inset: 0; }
+  .h1 { position: absolute; right: 36px; top: 40px; width: 690px; text-align: right; font-size: 92px; line-height: .95; color: #FFF8EC;
+        -webkit-text-stroke: 14px #1A1210; paint-order: stroke fill; transform: rotate(-2deg); }
+  .h1 em { font-style: normal; color: #FFD66B; }
+  .h2 { position: absolute; right: 40px; top: 400px; background: #C0392B; color: #fff; font-size: 74px; padding: 6px 26px 12px; border: 8px solid #1A1210;
+        border-radius: 18px; box-shadow: 0 10px 0 #1A1210; transform: rotate(2deg); }
+  .h2 small { display: block; font-size: 32px; color: #FFD66B; letter-spacing: 2px; }
+  .show { position: absolute; left: 30px; top: 26px; background: #FFD66B; color: #1A1210; font-size: 30px; padding: 6px 16px; border: 6px solid #1A1210; border-radius: 12px;
+          box-shadow: 0 6px 0 #1A1210; transform: rotate(-3deg); }
+  .mic { position: absolute; }
+  .ep { position: absolute; right: 44px; bottom: 24px; color: #FFF8EC; font-size: 30px; -webkit-text-stroke: 6px #1A1210; paint-order: stroke fill; }
+</style></head>
+<body>
+<div id="t"><div class="rays"></div><div id="cast"></div>
+  <div class="show">KAPIHAN NI BRUNO · PODCAST</div>
+  <div class="h1">BUBUWISAN<br>ANG <em>KAPE</em>?!</div>
+  <div class="h2"><small>AT UTANG NG BANSA:</small>₱170K BAWAT ISA?</div>
+  <div class="ep">EP. 1 · MAY FACT-CHECK</div>
+</div>
+<script type="module">
+import { actor } from '/studio/engine.js';
+const cast = document.getElementById('cast');
+const bruno = await actor(cast, 'bruno', { anchor: [0, 500] });
+const kevin = await actor(cast, 'kevin', { anchor: [0, 500] });
+kevin.place(95, 1000, 0.95); kevin.p.apply({ expression: 'surprised', pose: 'panic', mouth: 'O', look: [0.6, 0] });
+bruno.place(345, 1060, 1.15); bruno.p.apply({ expression: 'surprised', pose: 'raise-cup', mouth: 'O', look: [0, 0] });
+window.__ep = { duration: 1, fps: 30, seek() { return true; } };
+document.title = 'ready';
+</script>
+</body>
+</html>

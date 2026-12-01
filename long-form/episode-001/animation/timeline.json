@@ -1,0 +1,1053 @@
+{
+  "code": "bp01",
+  "music_gain": 0.26,
+  "duration": 506.5769999999998,
+  "intro": 0,
+  "outro_start": 503.377,
+  "cues": [
+    {
+      "id": "bp01_scene01_line01",
+      "character": "bruno",
+      "start": 0.4,
+      "end": 3.964,
+      "wav": "audio/dialogue/temp/bp01_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "bp01_scene01_line02",
+      "character": "bruno",
+      "start": 5.144,
+      "end": 11.405,
+      "wav": "audio/dialogue/temp/bp01_scene01_line02_bruno.wav",
+      "text": "At ito ang Kapihan ni Bruno. Ang podcast ng apat na magkakaibigan, tungkol sa balita ng bayan."
+    },
+    {
+      "id": "bp01_scene01_line03",
+      "character": "kevin",
+      "start": 11.785,
+      "end": 15.334,
+      "wav": "audio/dialogue/temp/bp01_scene01_line03_kevin.wav",
+      "text": "Kevin here! Head of Staplers… at ngayon, Head of Microphones!"
+    },
+    {
+      "id": "bp01_scene01_line04",
+      "character": "oscar",
+      "start": 15.714,
+      "end": 18.908,
+      "wav": "audio/dialogue/temp/bp01_scene01_line04_oscar.wav",
+      "text": "Oscar! Ang may chichirya. Present!"
+    },
+    {
+      "id": "bp01_scene01_line05",
+      "character": "vince",
+      "start": 19.288,
+      "end": 22.956,
+      "wav": "audio/dialogue/temp/bp01_scene01_line05_vince.wav",
+      "text": "Vince. Ako ang magfa-fact-check sa inyong tatlo."
+    },
+    {
+      "id": "bp01_scene01_line06",
+      "character": "oscar",
+      "start": 23.336,
+      "end": 26.299,
+      "wav": "audio/dialogue/temp/bp01_scene01_line06_oscar.wav",
+      "text": "Grabe ka, Vince. Wala pa nga kaming sinasabi."
+    },
+    {
+      "id": "bp01_scene01_line07",
+      "character": "vince",
+      "start": 26.679,
+      "end": 29.553,
+      "wav": "audio/dialogue/temp/bp01_scene01_line07_vince.wav",
+      "text": "Kaya nga. Maaga akong naghahanda."
+    },
+    {
+      "id": "bp01_scene01_line08",
+      "character": "bruno",
+      "start": 29.933,
+      "end": 36.109,
+      "wav": "audio/dialogue/temp/bp01_scene01_line08_bruno.wav",
+      "text": "Paalala lang. Hindi kami eksperto. Magkakaibigan lang kaming nagkukuwentuhan."
+    },
+    {
+      "id": "bp01_scene01_line09",
+      "character": "vince",
+      "start": 36.489,
+      "end": 41.067,
+      "wav": "audio/dialogue/temp/bp01_scene01_line09_vince.wav",
+      "text": "Pero lahat ng facts ngayon, may source. Nasa description ang mga link."
+    },
+    {
+      "id": "bp01_scene01_line10",
+      "character": "bruno",
+      "start": 41.447,
+      "end": 45.845,
+      "wav": "audio/dialogue/temp/bp01_scene01_line10_bruno.wav",
+      "text": "At wala kaming kinakampihan. Ang kinakampihan lang namin… ang kape."
+    },
+    {
+      "id": "bp01_scene01_line11",
+      "character": "kevin",
+      "start": 46.625,
+      "end": 48.377,
+      "wav": "audio/dialogue/temp/bp01_scene01_line11_kevin.wav",
+      "text": "So ano'ng topic natin ngayon, Bruno?"
+    },
+    {
+      "id": "bp01_scene01_line12",
+      "character": "bruno",
+      "start": 48.757,
+      "end": 52.047,
+      "wav": "audio/dialogue/temp/bp01_scene01_line12_bruno.wav",
+      "text": "Dalawa. Ang kape ko… at ang utang ng bansa."
+    },
+    {
+      "id": "bp01_scene02_line01",
+      "character": "oscar",
+      "start": 54.927,
+      "end": 57.92,
+      "wav": "audio/dialogue/temp/bp01_scene02_line01_oscar.wav",
+      "text": "Pare, narinig ko sa jeep. Magkaka-tax na raw ang kape!"
+    },
+    {
+      "id": "bp01_scene02_line02",
+      "character": "bruno",
+      "start": 58.3,
+      "end": 61.182,
+      "wav": "audio/dialogue/temp/bp01_scene02_line02_bruno.wav",
+      "text": "Oscar. Huwag mong biruin ang kape ko."
+    },
+    {
+      "id": "bp01_scene02_line03",
+      "character": "oscar",
+      "start": 61.562,
+      "end": 65.552,
+      "wav": "audio/dialogue/temp/bp01_scene02_line03_oscar.wav",
+      "text": "Totoo! Sabi ng katabi ko. Sabi raw ng pinsan niya."
+    },
+    {
+      "id": "bp01_scene02_line04",
+      "character": "vince",
+      "start": 66.232,
+      "end": 73.044,
+      "wav": "audio/dialogue/temp/bp01_scene02_line04_vince.wav",
+      "text": "Okay, i-fact-check natin. Noong November 25, may hearing sa House Committee on Ways and Means."
+    },
+    {
+      "id": "bp01_scene02_line05",
+      "character": "vince",
+      "start": 73.424,
+      "end": 78.125,
+      "wav": "audio/dialogue/temp/bp01_scene02_line05_vince.wav",
+      "text": "Ang pinag-uusapan, dagdag na excise tax sa alak. Hindi sa kape."
+    },
+    {
+      "id": "bp01_scene02_line06",
+      "character": "kevin",
+      "start": 78.505,
+      "end": 79.62,
+      "wav": "audio/dialogue/temp/bp01_scene02_line06_kevin.wav",
+      "text": "Eh paano napunta sa kape?!"
+    },
+    {
+      "id": "bp01_scene02_line07",
+      "character": "vince",
+      "start": 80,
+      "end": 87.105,
+      "wav": "audio/dialogue/temp/bp01_scene02_line07_vince.wav",
+      "text": "Si Olivia Limpe-Aw ng Distilled Spirits Association of the Philippines, grupo ng mga gumagawa ng alak, ang nag-suggest."
+    },
+    {
+      "id": "bp01_scene02_line08",
+      "character": "vince",
+      "start": 87.485,
+      "end": 92.319,
+      "wav": "audio/dialogue/temp/bp01_scene02_line08_vince.wav",
+      "text": "Ang argumento niya, lumilipat na raw ang mga kabataan mula sa alak papunta sa kape."
+    },
+    {
+      "id": "bp01_scene02_line09",
+      "character": "oscar",
+      "start": 92.699,
+      "end": 97.778,
+      "wav": "audio/dialogue/temp/bp01_scene02_line09_oscar.wav",
+      "text": "Ay, totoo 'yan. Ako, dati inuman tuwing Biyernes. Ngayon, milk tea na."
+    },
+    {
+      "id": "bp01_scene02_line10",
+      "character": "vince",
+      "start": 98.158,
+      "end": 101.255,
+      "wav": "audio/dialogue/temp/bp01_scene02_line10_vince.wav",
+      "text": "Milk tea 'yon, Oscar. Hindi kape."
+    },
+    {
+      "id": "bp01_scene02_line11",
+      "character": "oscar",
+      "start": 101.635,
+      "end": 104.035,
+      "wav": "audio/dialogue/temp/bp01_scene02_line11_oscar.wav",
+      "text": "May kape 'yung isa! 'Yung coffee jelly!"
+    },
+    {
+      "id": "bp01_scene02_line12",
+      "character": "bruno",
+      "start": 104.715,
+      "end": 105.285,
+      "wav": "audio/dialogue/temp/bp01_scene02_line12_bruno.wav",
+      "text": "Pwede na."
+    },
+    {
+      "id": "bp01_scene03_line01",
+      "character": "kevin",
+      "start": 108.265,
+      "end": 111.157,
+      "wav": "audio/dialogue/temp/bp01_scene03_line01_kevin.wav",
+      "text": "So ano, tuloy ba? Kailangan ko na bang mag-stock?!"
+    },
+    {
+      "id": "bp01_scene03_line02",
+      "character": "vince",
+      "start": 111.537,
+      "end": 122.682,
+      "wav": "audio/dialogue/temp/bp01_scene03_line02_vince.wav",
+      "text": "Hindi. Mabilis itong na-reject. Si Representative Miro Quimbo, ang chair ng ways and means, sabi niya, patay na ang coffee tax. Dead for good."
+    },
+    {
+      "id": "bp01_scene03_line03",
+      "character": "oscar",
+      "start": 123.062,
+      "end": 125.837,
+      "wav": "audio/dialogue/temp/bp01_scene03_line03_oscar.wav",
+      "text": "Dead for good. Parang 'yung halaman ko sa bahay."
+    },
+    {
+      "id": "bp01_scene03_line04",
+      "character": "vince",
+      "start": 126.617,
+      "end": 129.666,
+      "wav": "audio/dialogue/temp/bp01_scene03_line04_vince.wav",
+      "text": "Si Senator Ping Lacson naman, tinawag itong anti-poor."
+    },
+    {
+      "id": "bp01_scene03_line05",
+      "character": "vince",
+      "start": 130.046,
+      "end": 135.477,
+      "wav": "audio/dialogue/temp/bp01_scene03_line05_vince.wav",
+      "text": "Ang punto niya, maraming Pilipino, lalo na sa probinsya, kape at pandesal lang ang almusal."
+    },
+    {
+      "id": "bp01_scene03_line06",
+      "character": "bruno",
+      "start": 135.857,
+      "end": 142.878,
+      "wav": "audio/dialogue/temp/bp01_scene03_line06_bruno.wav",
+      "text": "Totoo. Kape at pandesal. Minsan kape lang. Minsan, kape at pag-asa."
+    },
+    {
+      "id": "bp01_scene03_line07",
+      "character": "vince",
+      "start": 143.858,
+      "end": 152.534,
+      "wav": "audio/dialogue/temp/bp01_scene03_line07_vince.wav",
+      "text": "Pati ang Malacañang, sa pamamagitan ni Secretary Joey Salceda ng Presidential Legislative Liaison Office, tutol sa pagbubuwis sa kape mismo."
+    },
+    {
+      "id": "bp01_scene03_line08",
+      "character": "kevin",
+      "start": 152.914,
+      "end": 156.465,
+      "wav": "audio/dialogue/temp/bp01_scene03_line08_kevin.wav",
+      "text": "Ayun! Panalo ang kape! Panalo tayo!"
+    },
+    {
+      "id": "bp01_scene03_line09",
+      "character": "vince",
+      "start": 156.845,
+      "end": 161.267,
+      "wav": "audio/dialogue/temp/bp01_scene03_line09_vince.wav",
+      "text": "Teka. Sabi ko, kape mismo. May pero."
+    },
+    {
+      "id": "bp01_scene03_line10",
+      "character": "bruno",
+      "start": 161.647,
+      "end": 165.762,
+      "wav": "audio/dialogue/temp/bp01_scene03_line10_bruno.wav",
+      "text": "Ayoko ng pero. Ang pero, laging may kasunod na problema."
+    },
+    {
+      "id": "bp01_scene04_line01",
+      "character": "vince",
+      "start": 168.642,
+      "end": 176.298,
+      "wav": "audio/dialogue/temp/bp01_scene04_line01_vince.wav",
+      "text": "May mga panukalang batas na naka-file mula pa noong Setyembre. Excise tax sa 3-in-1 coffee, dahil sa asukal nito."
+    },
+    {
+      "id": "bp01_scene04_line02",
+      "character": "kevin",
+      "start": 176.678,
+      "end": 179.059,
+      "wav": "audio/dialogue/temp/bp01_scene04_line02_kevin.wav",
+      "text": "'Yung 3-in-1?! 'Yan ang buhay ko!"
+    },
+    {
+      "id": "bp01_scene04_line03",
+      "character": "oscar",
+      "start": 179.439,
+      "end": 181.726,
+      "wav": "audio/dialogue/temp/bp01_scene04_line03_oscar.wav",
+      "text": "'Yan din ang almusal, tanghalian, at merienda ko."
+    },
+    {
+      "id": "bp01_scene04_line04",
+      "character": "vince",
+      "start": 182.106,
+      "end": 190.972,
+      "wav": "audio/dialogue/temp/bp01_scene04_line04_vince.wav",
+      "text": "Sa ngayon, ang ground coffee at instant coffee, hindi sakop ng tax sa matatamis na inumin. Ang tinitingnan, ang asukal sa 3-in-1."
+    },
+    {
+      "id": "bp01_scene04_line05",
+      "character": "vince",
+      "start": 191.352,
+      "end": 198.584,
+      "wav": "audio/dialogue/temp/bp01_scene04_line05_vince.wav",
+      "text": "Si Secretary Salceda, nag-propose ng tatlong taong transition, para may panahon ang mga kompanya na bawasan ang asukal."
+    },
+    {
+      "id": "bp01_scene04_line06",
+      "character": "bruno",
+      "start": 198.964,
+      "end": 200.023,
+      "wav": "audio/dialogue/temp/bp01_scene04_line06_bruno.wav",
+      "text": "So hindi pa final?"
+    },
+    {
+      "id": "bp01_scene04_line07",
+      "character": "vince",
+      "start": 200.403,
+      "end": 205.285,
+      "wav": "audio/dialogue/temp/bp01_scene04_line07_vince.wav",
+      "text": "Hindi pa. Wala pang final na rate. Pinag-aaralan pa."
+    },
+    {
+      "id": "bp01_scene04_line08",
+      "character": "bruno",
+      "start": 205.665,
+      "end": 209.977,
+      "wav": "audio/dialogue/temp/bp01_scene04_line08_bruno.wav",
+      "text": "Okay. Nakahinga ako. Pero kalahati lang."
+    },
+    {
+      "id": "bp01_scene04_line09",
+      "character": "bruno",
+      "start": 210.857,
+      "end": 216.039,
+      "wav": "audio/dialogue/temp/bp01_scene04_line09_bruno.wav",
+      "text": "Teka, nag-text si Nanay. Nag-stock na raw siya ng tatlong kahon ng 3-in-1."
+    },
+    {
+      "id": "bp01_scene04_line10",
+      "character": "oscar",
+      "start": 216.419,
+      "end": 217.778,
+      "wav": "audio/dialogue/temp/bp01_scene04_line10_oscar.wav",
+      "text": "Fake news ang nakarating kay Nanay!"
+    },
+    {
+      "id": "bp01_scene04_line11",
+      "character": "bruno",
+      "start": 218.158,
+      "end": 222.871,
+      "wav": "audio/dialogue/temp/bp01_scene04_line11_bruno.wav",
+      "text": "Hindi fake news. Half news. Mas delikado 'yon."
+    },
+    {
+      "id": "bp01_scene04_line12",
+      "character": "kevin",
+      "start": 223.951,
+      "end": 225.27,
+      "wav": "audio/dialogue/temp/bp01_scene04_line12_kevin.wav",
+      "text": "So ano'ng summary, Vince?"
+    },
+    {
+      "id": "bp01_scene04_line13",
+      "character": "vince",
+      "start": 225.65,
+      "end": 232.484,
+      "wav": "audio/dialogue/temp/bp01_scene04_line13_vince.wav",
+      "text": "Ang tax sa kape mismo, patay na. Ang tax sa asukal ng 3-in-1, buhay pa at pinag-aaralan pa."
+    },
+    {
+      "id": "bp01_scene04_line14",
+      "character": "bruno",
+      "start": 232.864,
+      "end": 235.747,
+      "wav": "audio/dialogue/temp/bp01_scene04_line14_bruno.wav",
+      "text": "Pwede na. Pero babantayan ko 'yan."
+    },
+    {
+      "id": "bp01_scene05_line01",
+      "character": "kevin",
+      "start": 238.627,
+      "end": 243.342,
+      "wav": "audio/dialogue/temp/bp01_scene05_line01_kevin.wav",
+      "text": "Next topic! At ito, mas mabigat. Literal na mabigat sa bulsa."
+    },
+    {
+      "id": "bp01_scene05_line02",
+      "character": "oscar",
+      "start": 243.722,
+      "end": 248.756,
+      "wav": "audio/dialogue/temp/bp01_scene05_line02_oscar.wav",
+      "text": "Pare, nakita ko sa Facebook. May utang daw ako sa gobyerno na ₱170,000!"
+    },
+    {
+      "id": "bp01_scene05_line03",
+      "character": "bruno",
+      "start": 249.136,
+      "end": 251.557,
+      "wav": "audio/dialogue/temp/bp01_scene05_line03_bruno.wav",
+      "text": "Oscar, wala ka ngang pambayad sa chichirya."
+    },
+    {
+      "id": "bp01_scene05_line04",
+      "character": "oscar",
+      "start": 251.937,
+      "end": 253.044,
+      "wav": "audio/dialogue/temp/bp01_scene05_line04_oscar.wav",
+      "text": "Kaya nga ako kinakabahan!"
+    },
+    {
+      "id": "bp01_scene05_line05",
+      "character": "vince",
+      "start": 253.724,
+      "end": 263.776,
+      "wav": "audio/dialogue/temp/bp01_scene05_line05_vince.wav",
+      "text": "Fact-check ulit. Noong November 23, habang dine-debate ang 2027 budget sa Senado, may suggestion si Senator Alan Peter Cayetano."
+    },
+    {
+      "id": "bp01_scene05_line06",
+      "character": "vince",
+      "start": 264.156,
+      "end": 270.944,
+      "wav": "audio/dialogue/temp/bp01_scene05_line06_vince.wav",
+      "text": "Ang idea niya, bigyan ng option ang mga Pilipinong gustong tumulong, na mag-ambag para mabawasan ang utang ng bansa."
+    },
+    {
+      "id": "bp01_scene05_line07",
+      "character": "vince",
+      "start": 271.324,
+      "end": 280.074,
+      "wav": "audio/dialogue/temp/bp01_scene05_line07_vince.wav",
+      "text": "Ang utang ng bansa, record high. ₱19.66 trilyon, as of September, ayon sa Bureau of the Treasury."
+    },
+    {
+      "id": "bp01_scene05_line08",
+      "character": "vince",
+      "start": 280.454,
+      "end": 290.448,
+      "wav": "audio/dialogue/temp/bp01_scene05_line08_vince.wav",
+      "text": "Hinati niya sa mga 115 milyong Pilipino. Lumabas, mga ₱170,598 bawat isa."
+    },
+    {
+      "id": "bp01_scene05_line09",
+      "character": "kevin",
+      "start": 290.828,
+      "end": 295.599,
+      "wav": "audio/dialogue/temp/bp01_scene05_line09_kevin.wav",
+      "text": "₱170,000?! Kahit ibenta ko lahat ng stapler ko, hindi aabot!"
+    },
+    {
+      "id": "bp01_scene05_line10",
+      "character": "bruno",
+      "start": 296.279,
+      "end": 298.033,
+      "wav": "audio/dialogue/temp/bp01_scene05_line10_bruno.wav",
+      "text": "Ilan ba ang stapler mo, Kevin?"
+    },
+    {
+      "id": "bp01_scene05_line11",
+      "character": "kevin",
+      "start": 298.413,
+      "end": 299.02,
+      "wav": "audio/dialogue/temp/bp01_scene05_line11_kevin.wav",
+      "text": "Labing-apat."
+    },
+    {
+      "id": "bp01_scene05_line12",
+      "character": "bruno",
+      "start": 299.9,
+      "end": 300.625,
+      "wav": "audio/dialogue/temp/bp01_scene05_line12_bruno.wav",
+      "text": "Pwede na… hindi."
+    },
+    {
+      "id": "bp01_scene05_line13",
+      "character": "vince",
+      "start": 301.805,
+      "end": 307.734,
+      "wav": "audio/dialogue/temp/bp01_scene05_line13_vince.wav",
+      "text": "Pero linawin natin. Voluntary 'yon. Option lang, hindi sapilitan."
+    },
+    {
+      "id": "bp01_scene05_line14",
+      "character": "vince",
+      "start": 308.114,
+      "end": 314.095,
+      "wav": "audio/dialogue/temp/bp01_scene05_line14_vince.wav",
+      "text": "Sabi niya, puwedeng magsimula sa mga mayayamang negosyante. At binanggit niya ang South Korea."
+    },
+    {
+      "id": "bp01_scene05_line15",
+      "character": "oscar",
+      "start": 314.475,
+      "end": 316.477,
+      "wav": "audio/dialogue/temp/bp01_scene05_line15_oscar.wav",
+      "text": "Bakit, may utang din sa akin ang South Korea?"
+    },
+    {
+      "id": "bp01_scene05_line16",
+      "character": "vince",
+      "start": 317.257,
+      "end": 324.025,
+      "wav": "audio/dialogue/temp/bp01_scene05_line16_vince.wav",
+      "text": "Noong Asian financial crisis, nag-donate ang mga taga-South Korea ng sarili nilang ginto para tulungan ang bansa nila."
+    },
+    {
+      "id": "bp01_scene05_line17",
+      "character": "vince",
+      "start": 324.405,
+      "end": 330.688,
+      "wav": "audio/dialogue/temp/bp01_scene05_line17_vince.wav",
+      "text": "Sabi rin ni Senator Cayetano, kailangan ng assurance na maayos ang paggamit ng budget at ng mga inuutang."
+    },
+    {
+      "id": "bp01_scene06_line01",
+      "character": "kevin",
+      "start": 332.968,
+      "end": 334.08,
+      "wav": "audio/dialogue/temp/bp01_scene06_line01_kevin.wav",
+      "text": "So ano'ng sabi ng iba?"
+    },
+    {
+      "id": "bp01_scene06_line02",
+      "character": "vince",
+      "start": 334.46,
+      "end": 341.328,
+      "wav": "audio/dialogue/temp/bp01_scene06_line02_vince.wav",
+      "text": "Ang Palasyo, sa pamamagitan ni Press Officer Claire Castro, hinamon si Senator Cayetano na siya ang maunang mag-ambag."
+    },
+    {
+      "id": "bp01_scene06_line03",
+      "character": "oscar",
+      "start": 341.708,
+      "end": 345.724,
+      "wav": "audio/dialogue/temp/bp01_scene06_line03_oscar.wav",
+      "text": "Ay. Ikaw muna. Parang ambagan sa birthday ng boss."
+    },
+    {
+      "id": "bp01_scene06_line04",
+      "character": "bruno",
+      "start": 346.404,
+      "end": 348.404,
+      "wav": "audio/dialogue/temp/bp01_scene06_line04_bruno.wav",
+      "text": "Lagi namang may ikaw muna sa ambagan."
+    },
+    {
+      "id": "bp01_scene06_line05",
+      "character": "vince",
+      "start": 349.284,
+      "end": 356.224,
+      "wav": "audio/dialogue/temp/bp01_scene06_line05_vince.wav",
+      "text": "Sabi rin niya, mahirap itong ipasa kung gagawing mandatory. Pero puwedeng mag-file ng bill si Senator Cayetano."
+    },
+    {
+      "id": "bp01_scene06_line06",
+      "character": "vince",
+      "start": 356.604,
+      "end": 363.025,
+      "wav": "audio/dialogue/temp/bp01_scene06_line06_vince.wav",
+      "text": "Si Senator JV Ejercito, ang chair ng Senate finance committee, sabi niya, wala pang mekanismo para dito."
+    },
+    {
+      "id": "bp01_scene06_line07",
+      "character": "vince",
+      "start": 363.405,
+      "end": 367.114,
+      "wav": "audio/dialogue/temp/bp01_scene06_line07_vince.wav",
+      "text": "At ang best contribution daw natin ngayon, magbayad ng tamang buwis."
+    },
+    {
+      "id": "bp01_scene06_line08",
+      "character": "kevin",
+      "start": 367.494,
+      "end": 372.5,
+      "wav": "audio/dialogue/temp/bp01_scene06_line08_kevin.wav",
+      "text": "Eh 'di nagko-contribute na pala ako! Kada sweldo! Hindi nga ako tinatanong!"
+    },
+    {
+      "id": "bp01_scene06_line09",
+      "character": "bruno",
+      "start": 372.88,
+      "end": 376.434,
+      "wav": "audio/dialogue/temp/bp01_scene06_line09_bruno.wav",
+      "text": "Withholding tax. Ang ambagan na hindi ka tinanong."
+    },
+    {
+      "id": "bp01_scene06_line10",
+      "character": "vince",
+      "start": 377.614,
+      "end": 386.767,
+      "wav": "audio/dialogue/temp/bp01_scene06_line10_vince.wav",
+      "text": "May mga analyst din, gaya ni Ederson Tapia ng University of Makati. Sa laki raw ng utang, kailangan ng structural na solusyon, hindi donasyon."
+    },
+    {
+      "id": "bp01_scene07_line01",
+      "character": "oscar",
+      "start": 389.047,
+      "end": 392.51,
+      "wav": "audio/dialogue/temp/bp01_scene07_line01_oscar.wav",
+      "text": "So, Vince… may utang ba talaga ako na ₱170,000?"
+    },
+    {
+      "id": "bp01_scene07_line02",
+      "character": "vince",
+      "start": 392.89,
+      "end": 403.724,
+      "wav": "audio/dialogue/temp/bp01_scene07_line02_vince.wav",
+      "text": "Wala. Ang ₱170,000, average lang. Utang ng bansa, hinati sa lahat ng tao. Hindi 'yan bill na ipapadala sa'yo."
+    },
+    {
+      "id": "bp01_scene07_line03",
+      "character": "oscar",
+      "start": 404.104,
+      "end": 406.952,
+      "wav": "audio/dialogue/temp/bp01_scene07_line03_oscar.wav",
+      "text": "Hay, salamat. Babalik na ako sa chichirya ko."
+    },
+    {
+      "id": "bp01_scene07_line04",
+      "character": "vince",
+      "start": 407.732,
+      "end": 414.389,
+      "wav": "audio/dialogue/temp/bp01_scene07_line04_vince.wav",
+      "text": "Ang utang ng gobyerno, binabayaran mula sa kita ng gobyerno. At karamihan ng kita, galing sa buwis."
+    },
+    {
+      "id": "bp01_scene07_line05",
+      "character": "bruno",
+      "start": 414.769,
+      "end": 416.32,
+      "wav": "audio/dialogue/temp/bp01_scene07_line05_bruno.wav",
+      "text": "So sa buwis pa rin pala babalik."
+    },
+    {
+      "id": "bp01_scene07_line06",
+      "character": "vince",
+      "start": 416.7,
+      "end": 423.006,
+      "wav": "audio/dialogue/temp/bp01_scene07_line06_vince.wav",
+      "text": "Oo. Kaya ang mahalaga, kung saan napupunta ang buwis at ang inuutang. Doon dapat nakatingin ang lahat."
+    },
+    {
+      "id": "bp01_scene07_line07",
+      "character": "kevin",
+      "start": 423.386,
+      "end": 427.099,
+      "wav": "audio/dialogue/temp/bp01_scene07_line07_kevin.wav",
+      "text": "Para sa mga proyekto, 'di ba? Kalsada, ospital, eskwela…"
+    },
+    {
+      "id": "bp01_scene07_line08",
+      "character": "vince",
+      "start": 427.479,
+      "end": 434.034,
+      "wav": "audio/dialogue/temp/bp01_scene07_line08_vince.wav",
+      "text": "Tama. Kaya mahalaga ang budget hearings. Taon-taon 'yan pinag-uusapan sa Kongreso."
+    },
+    {
+      "id": "bp01_scene07_line09",
+      "character": "bruno",
+      "start": 434.414,
+      "end": 439.384,
+      "wav": "audio/dialogue/temp/bp01_scene07_line09_bruno.wav",
+      "text": "Parang nagpapautang ka sa kaibigan. Okay lang… basta alam mo kung saan napunta."
+    },
+    {
+      "id": "bp01_scene07_line10",
+      "character": "oscar",
+      "start": 439.764,
+      "end": 441.459,
+      "wav": "audio/dialogue/temp/bp01_scene07_line10_oscar.wav",
+      "text": "Kaya hindi na ako nagpapautang kay Kevin."
+    },
+    {
+      "id": "bp01_scene07_line11",
+      "character": "kevin",
+      "start": 441.839,
+      "end": 444.307,
+      "wav": "audio/dialogue/temp/bp01_scene07_line11_kevin.wav",
+      "text": "Hoy! Babayaran ko 'yung singkwenta!"
+    },
+    {
+      "id": "bp01_scene08_line01",
+      "character": "bruno",
+      "start": 447.387,
+      "end": 452.933,
+      "wav": "audio/dialogue/temp/bp01_scene08_line01_bruno.wav",
+      "text": "Okay. Bago tayo matapos. Ano'ng natutunan natin ngayong linggo?"
+    },
+    {
+      "id": "bp01_scene08_line02",
+      "character": "kevin",
+      "start": 453.313,
+      "end": 457.298,
+      "wav": "audio/dialogue/temp/bp01_scene08_line02_kevin.wav",
+      "text": "Isa! Ang kape mismo, hindi bubuwisan. Panalo!"
+    },
+    {
+      "id": "bp01_scene08_line03",
+      "character": "oscar",
+      "start": 457.678,
+      "end": 460.154,
+      "wav": "audio/dialogue/temp/bp01_scene08_line03_oscar.wav",
+      "text": "Dalawa. Ang 3-in-1… abangan pa."
+    },
+    {
+      "id": "bp01_scene08_line04",
+      "character": "vince",
+      "start": 460.534,
+      "end": 469.791,
+      "wav": "audio/dialogue/temp/bp01_scene08_line04_vince.wav",
+      "text": "Tatlo. Ang ₱170,000, average lang, at suggestion pa lang. Wala pang batas, wala pang mekanismo."
+    },
+    {
+      "id": "bp01_scene08_line05",
+      "character": "bruno",
+      "start": 470.171,
+      "end": 477.149,
+      "wav": "audio/dialogue/temp/bp01_scene08_line05_bruno.wav",
+      "text": "At apat. Bago mag-share, alamin muna ang buong balita. Huwag maging katabi ni Oscar sa jeep."
+    },
+    {
+      "id": "bp01_scene08_line06",
+      "character": "oscar",
+      "start": 477.529,
+      "end": 479.746,
+      "wav": "audio/dialogue/temp/bp01_scene08_line06_oscar.wav",
+      "text": "Grabe ka, Bruno. Pero… fair."
+    },
+    {
+      "id": "bp01_scene08_line07",
+      "character": "vince",
+      "start": 480.626,
+      "end": 487.902,
+      "wav": "audio/dialogue/temp/bp01_scene08_line07_vince.wav",
+      "text": "Hindi rin namin sinasabi kung sino ang tama. Kayo ang humusga. Basahin ang mga source sa description."
+    },
+    {
+      "id": "bp01_scene08_line08",
+      "character": "bruno",
+      "start": 488.282,
+      "end": 492.6,
+      "wav": "audio/dialogue/temp/bp01_scene08_line08_bruno.wav",
+      "text": "Ikaw, kung voluntary, mag-aambag ka ba? I-comment mo sa baba."
+    },
+    {
+      "id": "bp01_scene08_line09",
+      "character": "kevin",
+      "start": 492.98,
+      "end": 495.802,
+      "wav": "audio/dialogue/temp/bp01_scene08_line09_kevin.wav",
+      "text": "At kung may tanong kayo, sasagutin namin sa susunod na episode!"
+    },
+    {
+      "id": "bp01_scene08_line10",
+      "character": "bruno",
+      "start": 496.182,
+      "end": 501.297,
+      "wav": "audio/dialogue/temp/bp01_scene08_line10_bruno.wav",
+      "text": "Ako si Bruno. Ito ang Kapihan ni Bruno. If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 53.427,
+      "name": "whoosh"
+    },
+    {
+      "t": 106.765,
+      "name": "whoosh"
+    },
+    {
+      "t": 167.142,
+      "name": "whoosh"
+    },
+    {
+      "t": 237.127,
+      "name": "whoosh"
+    },
+    {
+      "t": 331.468,
+      "name": "whoosh"
+    },
+    {
+      "t": 387.547,
+      "name": "whoosh"
+    },
+    {
+      "t": 445.887,
+      "name": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "name": "tap"
+    },
+    {
+      "t": 58,
+      "name": "scratch"
+    },
+    {
+      "t": 112.537,
+      "name": "sting"
+    },
+    {
+      "t": 152.914,
+      "name": "applause"
+    },
+    {
+      "t": 176.678,
+      "name": "hit"
+    },
+    {
+      "t": 210.557,
+      "name": "buzz"
+    },
+    {
+      "t": 219.758,
+      "name": "rimshot"
+    },
+    {
+      "t": 243.722,
+      "name": "buzz"
+    },
+    {
+      "t": 271.724,
+      "name": "coins"
+    },
+    {
+      "t": 291.028,
+      "name": "chunk"
+    },
+    {
+      "t": 300.8,
+      "name": "boing"
+    },
+    {
+      "t": 342.108,
+      "name": "pop"
+    },
+    {
+      "t": 374.68,
+      "name": "rimshot"
+    },
+    {
+      "t": 405.104,
+      "name": "crunch"
+    },
+    {
+      "t": 442.439,
+      "name": "boing"
+    },
+    {
+      "t": 453.413,
+      "name": "ping"
+    },
+    {
+      "t": 457.778,
+      "name": "ping"
+    },
+    {
+      "t": 460.634,
+      "name": "ping"
+    },
+    {
+      "t": 470.271,
+      "name": "ping"
+    },
+    {
+      "t": 498.582,
+      "name": "sparkle"
+    },
+    {
+      "t": 66.382,
+      "name": "pop"
+    },
+    {
+      "t": 80.15,
+      "name": "pop"
+    },
+    {
+      "t": 87.635,
+      "name": "pop"
+    },
+    {
+      "t": 111.687,
+      "name": "pop"
+    },
+    {
+      "t": 126.767,
+      "name": "pop"
+    },
+    {
+      "t": 144.008,
+      "name": "pop"
+    },
+    {
+      "t": 168.792,
+      "name": "pop"
+    },
+    {
+      "t": 182.256,
+      "name": "pop"
+    },
+    {
+      "t": 191.502,
+      "name": "pop"
+    },
+    {
+      "t": 200.553,
+      "name": "pop"
+    },
+    {
+      "t": 225.8,
+      "name": "pop"
+    },
+    {
+      "t": 253.874,
+      "name": "pop"
+    },
+    {
+      "t": 264.306,
+      "name": "pop"
+    },
+    {
+      "t": 271.474,
+      "name": "pop"
+    },
+    {
+      "t": 280.604,
+      "name": "pop"
+    },
+    {
+      "t": 301.955,
+      "name": "pop"
+    },
+    {
+      "t": 308.264,
+      "name": "pop"
+    },
+    {
+      "t": 317.407,
+      "name": "pop"
+    },
+    {
+      "t": 324.555,
+      "name": "pop"
+    },
+    {
+      "t": 334.61,
+      "name": "pop"
+    },
+    {
+      "t": 349.434,
+      "name": "pop"
+    },
+    {
+      "t": 356.754,
+      "name": "pop"
+    },
+    {
+      "t": 363.555,
+      "name": "pop"
+    },
+    {
+      "t": 377.764,
+      "name": "pop"
+    },
+    {
+      "t": 393.04,
+      "name": "pop"
+    },
+    {
+      "t": 407.882,
+      "name": "pop"
+    },
+    {
+      "t": 416.85,
+      "name": "pop"
+    },
+    {
+      "t": 427.629,
+      "name": "pop"
+    },
+    {
+      "t": 488.432,
+      "name": "pop"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "warm"
+    },
+    {
+      "t": 53.327,
+      "mood": "playful"
+    },
+    {
+      "t": 167.042,
+      "mood": "warm"
+    },
+    {
+      "t": 237.027,
+      "mood": "hype"
+    },
+    {
+      "t": 387.447,
+      "mood": "warm"
+    },
+    {
+      "t": 445.787,
+      "mood": "playful"
+    },
+    {
+      "t": 503.377,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 503.377,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {
+    "NGAYONG EPISODE · Kape at Utang": 0,
+    "BALITA #1 · Bubuwisan ang kape?!": 53.33,
+    "BALITA #1 · Ang reaksyon": 106.66,
+    "BALITA #1 · Pero teka: ang 3-in-1": 167.04,
+    "BALITA #2 · ₱170K bawat isa?": 237.03,
+    "BALITA #2 · Ang reaksyon sa ambagan": 331.37,
+    "EXPLAINER · May utang ba talaga ako?": 387.45,
+    "RECAP · Ang natutunan natin": 445.79
+  }
+}

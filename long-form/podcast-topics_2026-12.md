@@ -158,6 +158,8 @@ Relatable for OFW families, helpful, and not political.
 
 ## Episode idea
 
+**Produced:** topics 1–2 are [Episode 1](episode-001/title-and-description.md), "Kape, Utang, at ₱170K" (Dec 1, 2026).
+
 **"Kape, Utang, at Sweldo"** combines topics 1–3: taxes, debt, and prices, all tied to the friends' wallets.
 
 Open with the coffee tax as the hook, since it's Bruno's thing.
