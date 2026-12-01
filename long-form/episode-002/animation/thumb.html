@@ -2,36 +2,56 @@
 <html lang="tl">
 <head><meta charset="utf-8"><title>Kapihan ni Bruno Ep. 2 · thumbnail</title>
 <style>
+  /* Variant B, "versus": split screen (sweldo green vs. grocery red), VS badge, receipt in the middle. */
   html, body { margin: 0; background: #000; }
-  #t { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif;
-       background: radial-gradient(80% 90% at 30% 40%, #8A5A36 0%, #4A2E1E 60%, #20140E 100%); }
-  .rays { position: absolute; inset: 0; background: repeating-conic-gradient(from 0deg at 28% 55%, rgba(255,214,107,.10) 0 8deg, transparent 8deg 18deg); }
+  #t { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif; background: #B8322A; }
+  .left { position: absolute; inset: 0; background: linear-gradient(160deg, #3FA66B 0%, #1E6B45 70%, #134A30 100%); clip-path: polygon(0 0, 58% 0, 42% 100%, 0 100%); }
+  .right { position: absolute; inset: 0; background: linear-gradient(200deg, #E0503F 0%, #A82A22 65%, #6E1812 100%); clip-path: polygon(58% 0, 100% 0, 100% 100%, 42% 100%); }
+  .seam { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(0,0,0,.13) 2px, transparent 2.5px); background-size: 22px 22px; }
   #cast { position: absolute; inset: 0; }
-  .h1 { position: absolute; right: 36px; top: 40px; width: 690px; text-align: right; font-size: 92px; line-height: .95; color: #FFF8EC;
-        -webkit-text-stroke: 14px #1A1210; paint-order: stroke fill; transform: rotate(-2deg); }
-  .h1 em { font-style: normal; color: #FFD66B; }
-  .h2 { position: absolute; right: 40px; top: 400px; background: #C0392B; color: #fff; font-size: 74px; padding: 6px 26px 12px; border: 8px solid #1A1210;
-        border-radius: 18px; box-shadow: 0 10px 0 #1A1210; transform: rotate(2deg); }
-  .h2 small { display: block; font-size: 32px; color: #FFD66B; letter-spacing: 2px; }
-  .show { position: absolute; left: 30px; top: 26px; background: #FFD66B; color: #1A1210; font-size: 30px; padding: 6px 16px; border: 6px solid #1A1210; border-radius: 12px;
-          box-shadow: 0 6px 0 #1A1210; transform: rotate(-3deg); }
-  .mic { position: absolute; }
-  .ep { position: absolute; right: 44px; bottom: 24px; color: #FFF8EC; font-size: 30px; -webkit-text-stroke: 6px #1A1210; paint-order: stroke fill; }
+  .w { position: absolute; top: 22px; font-size: 104px; line-height: 1; color: #FFF8EC; -webkit-text-stroke: 16px #1A1210; paint-order: stroke fill; }
+  .w.l { left: 34px; transform: rotate(-4deg); }
+  .w.r { right: 30px; transform: rotate(3deg); color: #FFD66B; }
+  .vs { position: absolute; left: 590px; top: 118px; width: 118px; height: 118px; border-radius: 50%; background: #FFD66B; border: 9px solid #1A1210;
+        box-shadow: 0 8px 0 #1A1210; display: flex; align-items: center; justify-content: center; font-size: 56px; color: #1A1210; transform: rotate(-8deg); }
+  .rc { position: absolute; left: 488px; top: 268px; width: 318px; padding: 18px 22px 34px; background: #FFFDF6; border: 6px solid #1A1210; border-bottom: 0;
+        font-family: Consolas, "Courier New", monospace; font-weight: 700; color: #1A1210; transform: rotate(4deg); box-shadow: 10px 12px 0 rgba(0,0,0,.35);
+        -webkit-mask: linear-gradient(#000 0 0) top/100% calc(100% - 18px) no-repeat, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom/36px 18px repeat-x; }
+  .rc .hd { text-align: center; font-size: 22px; letter-spacing: 2px; border-bottom: 3px dashed #1A1210; padding-bottom: 8px; margin-bottom: 10px; }
+  .rc .it { display: flex; justify-content: space-between; font-size: 30px; line-height: 1.35; }
+  .rc .it b { color: #C0392B; }
+  .rc .tot { margin-top: 10px; border-top: 3px dashed #1A1210; padding-top: 8px; display: flex; justify-content: space-between; font-size: 34px; }
+  .rc .tot b { color: #fff; background: #C0392B; padding: 0 10px; border-radius: 6px; }
+  .rc .ft { text-align: center; font-size: 18px; margin-top: 10px; letter-spacing: 1px; }
+  .show { position: absolute; left: 446px; bottom: 26px; background: #FFD66B; color: #1A1210; font-size: 26px; padding: 5px 14px; border: 6px solid #1A1210; border-radius: 12px;
+          box-shadow: 0 6px 0 #1A1210; transform: rotate(-2deg); }
+  .ep { position: absolute; right: 28px; bottom: 22px; color: #FFF8EC; font-size: 28px; -webkit-text-stroke: 6px #1A1210; paint-order: stroke fill; }
 </style></head>
 <body>
-<div id="t"><div class="rays"></div><div id="cast"></div>
+<div id="t"><div class="left"></div><div class="right"></div><div class="dots"></div>
+  <svg class="seam" viewBox="0 0 1280 720"><line x1="742" y1="0" x2="538" y2="720" stroke="#1A1210" stroke-width="12"/><line x1="742" y1="0" x2="538" y2="720" stroke="#FFD66B" stroke-width="4"/></svg>
+  <div id="cast"></div>
+  <div class="w l">SWELDO</div>
+  <div class="w r">GROCERY</div>
+  <div class="vs">VS</div>
+  <div class="rc">
+    <div class="hd">RESIBO · PASKO 2026</div>
+    <div class="it"><span>BIGAS</span><b>+20.7%</b></div>
+    <div class="it"><span>INFLATION</span><b>7.8%</b></div>
+    <div class="it"><span>SWELDO</span><span>+0</span></div>
+    <div class="tot"><span>TOTAL</span><b>KULANG!</b></div>
+    <div class="ft">EP. 2 · MAY FACT-CHECK</div>
+  </div>
   <div class="show">KAPIHAN NI BRUNO · PODCAST</div>
-  <div class="h1"><em>SWELDO</em><br>vs. GROCERY</div>
-  <div class="h2"><small>INFLATION 7.8% · BIGAS:</small>+20.7%?!</div>
-  <div class="ep">EP. 2 · MAY FACT-CHECK</div>
-</div>
+  </div>
 <script type="module">
 import { actor } from '/studio/engine.js';
 const cast = document.getElementById('cast');
 const bruno = await actor(cast, 'bruno', { anchor: [0, 500] });
-const kevin = await actor(cast, 'kevin', { anchor: [0, 500] });
-kevin.place(95, 1000, 0.95); kevin.p.apply({ expression: 'worried', pose: 'panic', mouth: 'O', look: [0.6, 0] });
-bruno.place(345, 1060, 1.15); bruno.p.apply({ expression: 'sad', pose: 'cup-tired', mouth: 'O', look: [0, 0] });
+const oscar = await actor(cast, 'oscar', { anchor: [0, 500] });
+bruno.place(240, 1010, 1.12); bruno.p.apply({ expression: 'sad', pose: 'cup-tired', mouth: 'O', look: [0.5, 0] });
+oscar.place(1070, 1020, 1.12); oscar.p.apply({ expression: 'surprised', pose: 'panic', mouth: 'O', look: [-0.6, 0] });
 window.__ep = { duration: 1, fps: 30, seek() { return true; } };
 document.title = 'ready';
 </script>

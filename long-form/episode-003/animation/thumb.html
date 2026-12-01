@@ -2,36 +2,48 @@
 <html lang="tl">
 <head><meta charset="utf-8"><title>Kapihan ni Bruno Ep. 3 · thumbnail</title>
 <style>
+  /* Variant C, "baha": rainy night, flood water in front of the cast, case folder on the left. Text left, cast right. */
   html, body { margin: 0; background: #000; }
   #t { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif;
-       background: radial-gradient(80% 90% at 30% 40%, #8A5A36 0%, #4A2E1E 60%, #20140E 100%); }
-  .rays { position: absolute; inset: 0; background: repeating-conic-gradient(from 0deg at 28% 55%, rgba(255,214,107,.10) 0 8deg, transparent 8deg 18deg); }
+       background: radial-gradient(70% 90% at 72% 35%, #3B5C86 0%, #1C2F4E 55%, #0B1526 100%); }
+  .rain { position: absolute; inset: -40px; background: repeating-linear-gradient(105deg, rgba(190,220,255,.16) 0 2px, transparent 2px 26px); }
+  .rain2 { position: absolute; inset: -40px; background: repeating-linear-gradient(105deg, rgba(190,220,255,.09) 0 1px, transparent 1px 11px); }
   #cast { position: absolute; inset: 0; }
-  .h1 { position: absolute; right: 36px; top: 40px; width: 690px; text-align: right; font-size: 92px; line-height: .95; color: #FFF8EC;
-        -webkit-text-stroke: 14px #1A1210; paint-order: stroke fill; transform: rotate(-2deg); }
-  .h1 em { font-style: normal; color: #FFD66B; }
-  .h2 { position: absolute; right: 40px; top: 400px; background: #C0392B; color: #fff; font-size: 74px; padding: 6px 26px 12px; border: 8px solid #1A1210;
-        border-radius: 18px; box-shadow: 0 10px 0 #1A1210; transform: rotate(2deg); }
-  .h2 small { display: block; font-size: 32px; color: #FFD66B; letter-spacing: 2px; }
-  .show { position: absolute; left: 30px; top: 26px; background: #FFD66B; color: #1A1210; font-size: 30px; padding: 6px 16px; border: 6px solid #1A1210; border-radius: 12px;
-          box-shadow: 0 6px 0 #1A1210; transform: rotate(-3deg); }
-  .mic { position: absolute; }
-  .ep { position: absolute; right: 44px; bottom: 24px; color: #FFF8EC; font-size: 30px; -webkit-text-stroke: 6px #1A1210; paint-order: stroke fill; }
+  .water { position: absolute; left: 0; bottom: 0; width: 1280px; height: 230px; }
+  .h1 { position: absolute; left: 34px; top: 28px; font-size: 84px; line-height: .98; color: #FFF8EC; -webkit-text-stroke: 14px #0B1526; paint-order: stroke fill; transform: rotate(-2deg); }
+  .h1 .big { display: block; font-size: 112px; color: #FFD66B; }
+  .file { position: absolute; left: 52px; top: 268px; width: 420px; height: 200px; transform: rotate(-4deg); }
+  .file .tab { position: absolute; left: 0; top: 0; width: 150px; height: 40px; background: #E9C27A; border: 6px solid #1A1210; border-bottom: 0; border-radius: 12px 12px 0 0; }
+  .file .body { position: absolute; left: 0; top: 34px; width: 410px; height: 212px; background: #F2D08E; border: 6px solid #1A1210; border-radius: 0 12px 12px 12px;
+                box-shadow: 10px 12px 0 rgba(0,0,0,.4); }
+  .file .lab { position: absolute; left: 24px; top: 18px; font-size: 22px; color: #6B4A1E; letter-spacing: 2px; }
+  .file .num { position: absolute; left: 22px; top: 44px; font-size: 76px; color: #1A1210; line-height: 1; white-space: nowrap; }
+  .stamp { position: absolute; left: 30px; top: 178px; padding: 4px 14px; border: 6px solid #D23A2C; color: #D23A2C; font-size: 30px; border-radius: 8px;
+           transform: rotate(-5deg); background: rgba(255,255,255,.35); letter-spacing: 1px; }
+  .show { position: absolute; right: 26px; top: 24px; background: #FFD66B; color: #1A1210; font-size: 26px; padding: 5px 14px; border: 6px solid #1A1210; border-radius: 12px;
+          box-shadow: 0 6px 0 #1A1210; transform: rotate(2deg); }
+  .ep { position: absolute; left: 36px; bottom: 24px; color: #FFF8EC; font-size: 28px; -webkit-text-stroke: 6px #0B1526; paint-order: stroke fill; }
 </style></head>
 <body>
-<div id="t"><div class="rays"></div><div id="cast"></div>
+<div id="t"><div class="rain2"></div><div class="rain"></div><div id="cast"></div>
+  <svg class="water" viewBox="0 0 1280 230" preserveAspectRatio="none">
+    <path d="M0 70 Q80 40 160 70 T320 70 T480 70 T640 70 T800 70 T960 70 T1120 70 T1280 70 V230 H0Z" fill="#2F7FC9" opacity=".88"/>
+    <path d="M0 70 Q80 40 160 70 T320 70 T480 70 T640 70 T800 70 T960 70 T1120 70 T1280 70" fill="none" stroke="#BFE3FF" stroke-width="8" stroke-linecap="round"/>
+    <path d="M0 120 Q60 100 120 120 T240 120 T360 120 T480 120 T600 120 T720 120 T840 120 T960 120 T1080 120 T1200 120 T1320 120 V230 H0Z" fill="#1D5E9E" opacity=".9"/>
+  </svg>
+  <div class="h1">SAAN NAPUNTA<span class="big">ANG BUWIS?</span></div>
+  <div class="file"><div class="tab"></div><div class="body"><div class="lab">FLOOD CONTROL</div><div class="num">79 KASO</div></div>
+    <div class="stamp">NASA KORTE PA</div></div>
   <div class="show">KAPIHAN NI BRUNO · PODCAST</div>
-  <div class="h1">SAAN NAPUNTA<br>ANG <em>BUWIS</em>?</div>
-  <div class="h2"><small>FLOOD CONTROL:</small>79 KASO NA</div>
   <div class="ep">EP. 3 · MAY FACT-CHECK</div>
 </div>
 <script type="module">
 import { actor } from '/studio/engine.js';
 const cast = document.getElementById('cast');
+const vince = await actor(cast, 'vince', { anchor: [0, 500] });
 const bruno = await actor(cast, 'bruno', { anchor: [0, 500] });
-const kevin = await actor(cast, 'kevin', { anchor: [0, 500] });
-kevin.place(95, 1000, 0.95); kevin.p.apply({ expression: 'thinking', pose: 'think', mouth: 'O', look: [0.6, 0] });
-bruno.place(345, 1060, 1.15); bruno.p.apply({ expression: 'annoyed', pose: 'cup', mouth: 'O', look: [0, 0] });
+bruno.place(1130, 1080, 1.05); bruno.p.apply({ expression: 'annoyed', pose: 'cup', mouth: 'O', look: [-0.6, 0] });
+vince.place(800, 1040, 1.12); vince.p.apply({ expression: 'thinking', pose: 'point-l', look: [-0.7, 0] });
 window.__ep = { duration: 1, fps: 30, seek() { return true; } };
 document.title = 'ready';
 </script>
