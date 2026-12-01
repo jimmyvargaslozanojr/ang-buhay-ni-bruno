@@ -1,0 +1,73 @@
+// Kapihan ni Bruno, Ep. 4 "Dalawang Paglilitis" (the ICC trial and the impeachment trial): data only; the kit builds the rest.
+// Explainer only: cards say "paratang" / "alegasyon", carry both sides' denials, and never guess a verdict.
+import { createPodcast } from '../../kit/podcast-kit.js';
+
+const card = (k, h, p = '', src = '', big = false) => `<div class="k">${k}</div><div class="h${big ? ' big' : ''}">${h}</div>${p ? `<div class="p">${p}</div>` : ''}${src ? `<div class="src">${src}</div>` : ''}`;
+const count = (to, dec = 0, suf = '', pre = '') => `<b class="count" data-to="${to}" data-dec="${dec}" data-suf="${suf}" data-pre="${pre}"></b>`;
+const PENDING = '<div class="p" style="font-size:22px;color:#6b5a4e">Paratang pa lang. Itinatanggi ng akusado.</div>';
+
+await createPodcast({
+  code: 'bp04', ep: 4, props: { chips: false },
+  chapters: [['NGAYONG EPISODE', 'Dalawang Paglilitis'], ['ICC', 'Ano ang ICC?'], ['ICC', 'Ang kaso sa ICC'], ['SENADO', 'Ano ang impeachment?'],
+    ['SENADO', 'Ang kaso ni VP Sara'], ['EXPLAINER', "Inosente hangga't…"], ['IKAW', 'Paano pag-usapan?'], ['RECAP', 'Ang natutunan natin']],
+  hold: { '1.1': 0.8, '1.6': 0.5, '1.9': 0.6, '2.2': 0.5, '2.8': 0.6, '3.2': 0.4, '3.7': 0.4, '3.10': 0.7, '4.4': 0.4, '4.7': 0.7,
+    '5.3': 0.5, '5.8': 0.6, '6.3': 0.4, '6.7': 0.7, '7.5': 0.4, '7.7': 0.6, '8.9': 0.6 },
+  act: {
+    '1.1': ['neutral', 'cup'], '1.2': ['neutral', 'present'], '1.3': ['confident', 'salute'], '1.4': ['worried', 'phone'], '1.5': ['neutral', 'idle'],
+    '1.6': ['confident', 'present'], '1.7': ['happy', 'raise-cup'], '1.8': ['thinking', 'think'], '1.9': ['neutral', 'present'],
+    '2.1': ['excited', 'point'], '2.2': ['deadpan', 'sip'], '2.3': ['neutral', 'present'], '2.4': ['thinking', 'think'], '2.5': ['confident', 'present'],
+    '2.6': ['neutral', 'present'], '2.7': ['surprised', 'idle'], '2.8': ['neutral', 'present'],
+    '3.1': ['thinking', 'idle'], '3.2': ['neutral', 'present'], '3.3': ['neutral', 'present'], '3.4': ['neutral', 'present'], '3.5': ['thinking', 'present'],
+    '3.6': ['thinking', 'shrug'], '3.7': ['confident', 'point'], '3.8': ['worried', 'idle'], '3.9': ['neutral', 'cup-shrug'], '3.10': ['deadpan', 'cup-tired'],
+    '4.1': ['thinking', 'think'], '4.2': ['confident', 'present'], '4.3': ['neutral', 'present'], '4.4': ['confident', 'present'], '4.5': ['surprised', 'idle'],
+    '4.6': ['neutral', 'present'], '4.7': ['deadpan', 'raise-cup'],
+    '5.1': ['thinking', 'idle'], '5.2': ['neutral', 'present'], '5.3': ['neutral', 'present'], '5.4': ['neutral', 'present'], '5.5': ['neutral', 'present'],
+    '5.6': ['surprised', 'point'], '5.7': ['neutral', 'idle'], '5.8': ['confident', 'crossed'],
+    '6.1': ['worried', 'phone'], '6.2': ['confident', 'idle'], '6.3': ['confident', 'present'], '6.4': ['neutral', 'present'], '6.5': ['happy', 'point'],
+    '6.6': ['sad', 'shrug'], '6.7': ['happy', 'point-l'],
+    '7.1': ['worried', 'shrug'], '7.2': ['confident', 'point'], '7.3': ['confident', 'present'], '7.4': ['excited', 'point'], '7.5': ['happy', 'clap'],
+    '7.6': ['confident', 'present'], '7.7': ['happy', 'raise-cup'],
+    '8.1': ['neutral', 'present'], '8.2': ['excited', 'thumbs-up'], '8.3': ['confident', 'point'], '8.4': ['confident', 'present'], '8.5': ['neutral', 'cup'],
+    '8.6': ['neutral', 'present'], '8.7': ['happy', 'point'], '8.8': ['happy', 'wave'], '8.9': ['happy', 'raise-cup'],
+  },
+  react: {
+    '1.4': { vince: ['deadpan', 'crossed'] }, '2.1': { vince: ['deadpan', 'crossed'] }, '2.2': { oscar: ['happy', 'idle'], kevin: ['happy', 'idle'] },
+    '3.10': { kevin: ['happy', 'idle'], oscar: ['happy', 'idle'] }, '4.5': { kevin: ['thinking', 'idle'] }, '4.7': { vince: ['happy', 'idle'] },
+    '5.6': { kevin: ['surprised', 'idle'] }, '6.5': { kevin: ['annoyed', 'crossed'] }, '6.7': { bruno: ['happy', 'cup'], vince: ['happy', 'idle'] },
+    '7.4': { vince: ['happy', 'thumbs-up'] }, '7.5': { oscar: ['happy', 'idle'] }, '8.9': { kevin: ['happy', 'wave'], oscar: ['happy', 'wave'], vince: ['happy', 'thumbs-up'] },
+  },
+  cards: {
+    '1.6': `<div class="k">PAALALA</div><div class="h">Mga paratang pa lang. Itinatanggi nila ang mga ito.</div><div class="p">Explainer lang ito. Walang hula sa hatol, walang kinakampihan.</div>`,
+    '1.9': `<div class="k">DALAWANG PAGLILITIS</div><div class="list"><div><b>1</b>ICC · dating Pangulong Rodrigo Duterte</div><div><b>2</b>Senado · VP Sara Duterte (impeachment)</div></div>`,
+    '2.3': card('INTERNATIONAL CRIMINAL COURT (ICC)', 'The Hague, Netherlands', 'Para sa pinakamabibigat na krimen, tulad ng crimes against humanity'),
+    '2.5': card('2019', 'Umalis ang Pilipinas sa ICC', 'Pero ayon sa ICC, sakop pa rin ang mga krimen noong miyembro pa ang bansa.', 'AP, via PBS · Nov 30, 2026'),
+    '2.6': card('MARCH 2025', 'Nasa kustodiya ng ICC', 'si dating Pangulong Duterte', 'NPR, Mar 12, 2025'),
+    '2.8': card('NOVEMBER 30, 2026', 'Nagsimula ang paglilitis', '', 'ICC · AP'),
+    '3.2': `<div class="k">ANG MGA PARATANG (AYON SA PROSEKUSYON)</div><div class="h big">${count(3)} counts</div><div class="p">Crimes against humanity of murder at attempted murder · Nov 2011 – Mar 2019</div>${PENDING}<div class="src">ICC · AP, Nov 2026</div>`,
+    '3.3': `<div class="k">SAKOP DAW NG KASO</div><div class="list"><div><b>1</b>Davao City, noong mayor siya</div><div><b>2</b>Kampanya kontra droga, noong presidente siya</div></div><div class="src">Philstar · GMA, Dec 1, 2026</div>`,
+    '3.4': card('SAGOT NIYA SA KORTE', '"Not guilty" sa lahat ng tatlo', '', 'AP, via PBS · Boston Globe, Nov 30, 2026'),
+    '3.5': card('DEPENSA', 'Hindi raw umaabot sa crimes against humanity', 'kaya dapat daw ibasura ang kaso', 'GMA, Dec 1, 2026'),
+    '3.9': card('GAANO KATAGAL?', 'Walang takdang petsa', 'Unang bahagi ng hearings: hanggang Dec 18 (winter recess)', 'ICC · Philstar, Dec 2026'),
+    '4.2': card('IMPEACHMENT', 'Hindi kasong kriminal', 'Paraan ng Konstitusyon para panagutin ang matataas na opisyal', '1987 Constitution, Article XI'),
+    '4.3': `<div class="k">DALAWANG HAKBANG</div><div class="flow"><span>HOUSE · NAG-I-IMPEACH</span><i>➜</i><span>SENADO · NAGLILITIS</span></div>`,
+    '4.4': card('PARA MA-CONVICT', `${count(16)} / 24`, 'dalawang-katlo ng mga senador', 'Inquirer explainer, 2026', true),
+    '4.6': `<div class="k">KUNG MA-CONVICT</div><div class="row"><span class="tag live">TANGGAL SA PUWESTO</span><span class="tag live">BAWAL NANG HUMAWAK NG POSISYON</span></div><div class="row"><span class="tag dead">KULONG</span></div><div class="src">1987 Constitution, Art. XI Sec. 3(7)</div>`,
+    '5.2': card('MAY 11, 2026 · ARTICLES OF IMPEACHMENT', `${count(257)} boto`, 'mula sa mga miyembro ng House · pangalawang impeachment', 'Inquirer · Wikipedia', true),
+    '5.3': `<div class="k">APAT NA ARTICLES (MGA ALEGASYON)</div><div class="list"><div><b>1</b>Maling paggamit ng confidential funds</div><div><b>2</b>Unexplained wealth</div><div><b>3</b>Panunuhol umano sa ilang opisyal ng DepEd</div><div><b>4</b>Banta umano laban sa Pangulo</div></div><div class="src">Inquirer, 2026</div>`,
+    '5.4': card('SAGOT NI VP SARA', 'Itinatanggi ang lahat', 'Ayon sa kampo niya: pulitika, walang matibay na ebidensya', 'SunStar · Manila Bulletin, 2026'),
+    '5.5': card('DECEMBER 4 · 10 AM · DAY 49', 'Nakatakdang tumestigo si VP Sara', 'Trial sa Senado mula July 6, 2026', 'GMA · Mindanews, Nov 2026'),
+    '5.7': card('SENATE IMPEACHMENT COURT', 'Hindi na kailangan ng subpoena', 'Kusa raw siyang haharap.', 'GMA · Inquirer, Nov 2026'),
+    '6.3': card('PRESUMPTION OF INNOCENCE', "Inosente hangga't hindi napapatunayang guilty", 'Ang prosekusyon ang magpapatunay, hindi ang akusado.', '1987 Constitution, Art. III Sec. 14(2)'),
+    '6.4': `<div class="k">SINO ANG MAGPAPASYA?</div><div class="list"><div><span class="tag">ICC</span>Mga hukom · beyond reasonable doubt</div><div><span class="tag">SENADO</span>Boto ng mga senador, batay sa ebidensya</div></div>`,
+    '7.2': card('TIP 1', 'Sa balita at opisyal na source kumuha ng info', 'Hindi sa screenshot na walang pinanggalingan.'),
+    '7.3': card('TIP 2', 'Opinyon ≠ facts', 'Puwedeng magkaiba ang opinyon. Iisa dapat ang facts.'),
+    '7.6': card('TIP 4', 'Igalang ang proseso', 'Hayaang magtrabaho ang korte at ang Senado.'),
+    '8.7': card('IKAW?', 'Paano kayo nag-uusap tungkol sa balita sa pamilya?', 'I-comment mo sa baba. Nang mahinahon.'),
+  },
+  cardClass: { '3.2': 'dark', '4.4': 'dark', '5.2': 'dark' },
+  recap: { at: '8.2', until: '8.6', items: [['8.2', 'ICC: trial mula Nov 30, "not guilty" ang sagot'], ['8.3', 'Impeachment: hindi kulong, 16 na boto'],
+    ['8.4', "Inosente hangga't hindi napatunayang guilty"], ['8.5', 'Facts: sa balita, hindi sa group chat']] },
+  snd: [['1.1', 0.2, 'tap'], ['2.2', 0.5, 'rimshot'], ['2.8', 0, 'hit'], ['3.10', 1.4, 'rimshot'], ['4.4', 0.4, 'ping'], ['4.7', 2.0, 'rimshot'],
+    ['5.2', 0.4, 'hit'], ['5.6', 0.2, 'ping'], ['6.7', 1.0, 'rimshot'], ['7.5', 0.5, 'applause'], ['8.9', 2.4, 'sparkle']],
+  music: [[1, 'dip'], [2, 'tense'], [4, 'warm'], [5, 'tense'], [6, 'warm'], [7, 'playful'], [8, 'playful']],
+});

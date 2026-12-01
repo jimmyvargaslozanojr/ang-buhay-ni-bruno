@@ -122,6 +122,8 @@ const CARDS = {
     bubble: 'If you know, you know.', question: 'Saan mapupunta ang 13th month mo?' },
   bp03: { n: 3, label: 'Kapihan ni Bruno Ep.', title: 'Saan Napunta ang Buwis?', kicker: 'FACT-CHECK NG BARKADA', head: 'Nakapagpiyansa na…<em>inosente na ba?</em>',
     bubble: 'If you know, you know.', question: 'May flood control project ba sa lugar ninyo?' },
+  bp04: { n: 4, label: 'Kapihan ni Bruno Ep.', title: 'Dalawang Paglilitis', kicker: 'FACT-CHECK NG BARKADA', head: 'May hatol na sa GC…<em>pero nasa korte pa.</em>',
+    bubble: 'If you know, you know.', question: 'Paano kayo nag-uusap tungkol sa balita?' },
 };
 
 // Ep. 3 onward: each card picks a style and colour theme so the feed doesn't repeat (Ep. 1-2 keep the memo).
@@ -153,6 +155,9 @@ const STYLES = {
   bp03: { style: 'vs', theme: { bg: 'linear-gradient(165deg,#2C4A72,#0B1526)', ink: '#FFF8EC', accent: '#FFD66B', sub: '#C9D8F0' }, bruno: { pose: 'think', expression: 'thinking' },
     vs: { left: { name: 'PIYANSA', color: '#2F7FC9' }, right: { name: 'HATOL', color: '#8A5A36' },
       rows: [['Ano ito?', 'PANSAMANTALANG PAGLAYA', 'DESISYON NG KORTE'], ['Inosente na?', 'HINDI PA', 'KUNG ABSUWELTO'], ['Guilty na?', 'HINDI', 'KUNG NAHATULAN'], ['Tuloy ang kaso?', 'OO', 'TAPOS ANG PAGLILITIS']] } },
+  bp04: { style: 'chat', theme: { bg: 'linear-gradient(160deg,#E6DDF5,#9C86C9)', accent: '#4B2E83' }, bruno: { pose: 'phone', expression: 'deadpan' },
+    chat: { name: 'Pamilya (GC)', sub: '12 members · online', av: 'P', color: '#4B2E83', msgs: [["GUILTY NA 'YAN!!", 0, 'Tito Boy'], ["INOSENTE 'YAN! FAKE NEWS!", 0, 'Tita Nena'],
+      ["Nasa korte pa po. Inosente hangga't hindi napapatunayan. Kape muna tayo.", 1, 'Bruno']] } },
 };
 const KEY = new URLSearchParams(location.search).get('ep') || 's01e01';
 const C = { style: 'memo', ...CARDS[KEY], ...(STYLES[KEY] || {}) };

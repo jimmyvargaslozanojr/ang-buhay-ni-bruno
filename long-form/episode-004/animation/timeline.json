@@ -1,0 +1,777 @@
+{
+  "code": "bp04",
+  "music_gain": 0.26,
+  "duration": 396.2709999999998,
+  "intro": 0,
+  "outro_start": 393.071,
+  "cues": [
+    {
+      "id": "bp04_scene01_line01",
+      "character": "bruno",
+      "start": 0.4,
+      "end": 3.964,
+      "wav": "audio/dialogue/temp/bp04_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "bp04_scene01_line02",
+      "character": "bruno",
+      "start": 5.144,
+      "end": 11.824,
+      "wav": "audio/dialogue/temp/bp04_scene01_line02_bruno.wav",
+      "text": "Ito ang Kapihan ni Bruno, Episode 4. At ngayong linggo, dalawang malaking paglilitis ang nasa balita."
+    },
+    {
+      "id": "bp04_scene01_line03",
+      "character": "kevin",
+      "start": 12.204,
+      "end": 14.608,
+      "wav": "audio/dialogue/temp/bp04_scene01_line03_kevin.wav",
+      "text": "Kevin here! Naka-seryoso mode ulit."
+    },
+    {
+      "id": "bp04_scene01_line04",
+      "character": "oscar",
+      "start": 14.988,
+      "end": 20.731,
+      "wav": "audio/dialogue/temp/bp04_scene01_line04_oscar.wav",
+      "text": "Oscar. Ang dami kong narinig sa group chat. Kaya nandito ako, para malaman kung alin ang totoo."
+    },
+    {
+      "id": "bp04_scene01_line05",
+      "character": "vince",
+      "start": 21.111,
+      "end": 29.758,
+      "wav": "audio/dialogue/temp/bp04_scene01_line05_vince.wav",
+      "text": "Vince. Paalala muna. Explainer lang ito. Hindi kami huhula ng hatol, at wala kaming kinakampihan."
+    },
+    {
+      "id": "bp04_scene01_line06",
+      "character": "vince",
+      "start": 30.138,
+      "end": 38.056,
+      "wav": "audio/dialogue/temp/bp04_scene01_line06_vince.wav",
+      "text": "Sa parehong kaso, mga paratang pa lang ang lahat. Itinatanggi nila ang mga ito, at may karapatan silang ipagtanggol ang sarili."
+    },
+    {
+      "id": "bp04_scene01_line07",
+      "character": "bruno",
+      "start": 38.936,
+      "end": 47.128,
+      "wav": "audio/dialogue/temp/bp04_scene01_line07_bruno.wav",
+      "text": "Kaya ngayon, hindi tayo magde-debate. Mag-aaral tayo. Parang training sa opisina. Pero may kape."
+    },
+    {
+      "id": "bp04_scene01_line08",
+      "character": "kevin",
+      "start": 47.508,
+      "end": 48.441,
+      "wav": "audio/dialogue/temp/bp04_scene01_line08_kevin.wav",
+      "text": "Ano'ng dalawang kaso?"
+    },
+    {
+      "id": "bp04_scene01_line09",
+      "character": "bruno",
+      "start": 48.821,
+      "end": 56.308,
+      "wav": "audio/dialogue/temp/bp04_scene01_line09_bruno.wav",
+      "text": "Ang kaso ni dating Pangulong Rodrigo Duterte sa ICC. At ang impeachment trial ni Vice President Sara Duterte sa Senado."
+    },
+    {
+      "id": "bp04_scene02_line01",
+      "character": "oscar",
+      "start": 59.188,
+      "end": 61.817,
+      "wav": "audio/dialogue/temp/bp04_scene02_line01_oscar.wav",
+      "text": "Ang ICC… International Coffee Council?"
+    },
+    {
+      "id": "bp04_scene02_line02",
+      "character": "bruno",
+      "start": 62.197,
+      "end": 62.78,
+      "wav": "audio/dialogue/temp/bp04_scene02_line02_bruno.wav",
+      "text": "Sana nga."
+    },
+    {
+      "id": "bp04_scene02_line03",
+      "character": "vince",
+      "start": 63.66,
+      "end": 73.493,
+      "wav": "audio/dialogue/temp/bp04_scene02_line03_vince.wav",
+      "text": "International Criminal Court. Nasa The Hague, sa Netherlands. Dinidinig nito ang pinakamabibigat na krimen, tulad ng crimes against humanity."
+    },
+    {
+      "id": "bp04_scene02_line04",
+      "character": "kevin",
+      "start": 73.873,
+      "end": 75.722,
+      "wav": "audio/dialogue/temp/bp04_scene02_line04_kevin.wav",
+      "text": "Pero 'di ba umalis na ang Pilipinas sa ICC?"
+    },
+    {
+      "id": "bp04_scene02_line05",
+      "character": "vince",
+      "start": 76.102,
+      "end": 83.832,
+      "wav": "audio/dialogue/temp/bp04_scene02_line05_vince.wav",
+      "text": "Oo, noong 2019. Pero ayon sa ICC, may hurisdiksyon pa rin ito sa mga krimeng nangyari habang miyembro pa ang bansa."
+    },
+    {
+      "id": "bp04_scene02_line06",
+      "character": "vince",
+      "start": 84.212,
+      "end": 89.521,
+      "wav": "audio/dialogue/temp/bp04_scene02_line06_vince.wav",
+      "text": "Nasa kustodiya ng ICC si dating Pangulong Duterte mula pa noong March 2025."
+    },
+    {
+      "id": "bp04_scene02_line07",
+      "character": "oscar",
+      "start": 89.901,
+      "end": 90.647,
+      "wav": "audio/dialogue/temp/bp04_scene02_line07_oscar.wav",
+      "text": "Matagal na pala."
+    },
+    {
+      "id": "bp04_scene02_line08",
+      "character": "vince",
+      "start": 91.027,
+      "end": 94.07,
+      "wav": "audio/dialogue/temp/bp04_scene02_line08_vince.wav",
+      "text": "At noong November 30, nagsimula na ang paglilitis."
+    },
+    {
+      "id": "bp04_scene03_line01",
+      "character": "kevin",
+      "start": 96.95,
+      "end": 97.875,
+      "wav": "audio/dialogue/temp/bp04_scene03_line01_kevin.wav",
+      "text": "Ano ba ang mga kaso?"
+    },
+    {
+      "id": "bp04_scene03_line02",
+      "character": "vince",
+      "start": 98.255,
+      "end": 107.498,
+      "wav": "audio/dialogue/temp/bp04_scene03_line02_vince.wav",
+      "text": "Tatlong counts ng crimes against humanity of murder at attempted murder, mula November 2011 hanggang March 2019, ayon sa prosekusyon."
+    },
+    {
+      "id": "bp04_scene03_line03",
+      "character": "vince",
+      "start": 108.278,
+      "end": 116.162,
+      "wav": "audio/dialogue/temp/bp04_scene03_line03_vince.wav",
+      "text": "Sakop daw nito ang mga pagpatay sa Davao City noong mayor pa siya, at mga pagpatay sa kampanya kontra droga noong presidente na siya."
+    },
+    {
+      "id": "bp04_scene03_line04",
+      "character": "vince",
+      "start": 116.542,
+      "end": 121.114,
+      "wav": "audio/dialogue/temp/bp04_scene03_line04_vince.wav",
+      "text": "Sa unang araw ng paglilitis, not guilty ang sagot niya sa lahat ng tatlong kaso."
+    },
+    {
+      "id": "bp04_scene03_line05",
+      "character": "vince",
+      "start": 121.494,
+      "end": 128.766,
+      "wav": "audio/dialogue/temp/bp04_scene03_line05_vince.wav",
+      "text": "Ayon naman sa kanyang abogado, hindi umaabot ang kaso sa antas ng crimes against humanity, kaya dapat daw itong ibasura."
+    },
+    {
+      "id": "bp04_scene03_line06",
+      "character": "oscar",
+      "start": 129.146,
+      "end": 129.964,
+      "wav": "audio/dialogue/temp/bp04_scene03_line06_oscar.wav",
+      "text": "So sino ang tama?"
+    },
+    {
+      "id": "bp04_scene03_line07",
+      "character": "vince",
+      "start": 130.344,
+      "end": 138.986,
+      "wav": "audio/dialogue/temp/bp04_scene03_line07_vince.wav",
+      "text": "'Yan ang trabaho ng mga hukom. Sila ang makikinig sa ebidensya at sa mga testigo. Hindi tayo, at hindi ang comment section."
+    },
+    {
+      "id": "bp04_scene03_line08",
+      "character": "kevin",
+      "start": 139.766,
+      "end": 140.662,
+      "wav": "audio/dialogue/temp/bp04_scene03_line08_kevin.wav",
+      "text": "Gaano katagal 'yan?"
+    },
+    {
+      "id": "bp04_scene03_line09",
+      "character": "vince",
+      "start": 141.042,
+      "end": 146.601,
+      "wav": "audio/dialogue/temp/bp04_scene03_line09_vince.wav",
+      "text": "Walang petsa ang ICC kung kailan matatapos. Maaaring ilang buwan, o ilang taon."
+    },
+    {
+      "id": "bp04_scene03_line10",
+      "character": "bruno",
+      "start": 146.981,
+      "end": 149.213,
+      "wav": "audio/dialogue/temp/bp04_scene03_line10_bruno.wav",
+      "text": "Mas matagal pa sa probationary period ko."
+    },
+    {
+      "id": "bp04_scene04_line01",
+      "character": "kevin",
+      "start": 152.193,
+      "end": 156.375,
+      "wav": "audio/dialogue/temp/bp04_scene04_line01_kevin.wav",
+      "text": "Okay, sunod. Ano naman ang impeachment? Kulungan ba 'yan?"
+    },
+    {
+      "id": "bp04_scene04_line02",
+      "character": "vince",
+      "start": 156.755,
+      "end": 165.054,
+      "wav": "audio/dialogue/temp/bp04_scene04_line02_vince.wav",
+      "text": "Hindi. Ang impeachment, paraan ng Konstitusyon para panagutin ang matataas na opisyal. Hindi ito kasong kriminal."
+    },
+    {
+      "id": "bp04_scene04_line03",
+      "character": "vince",
+      "start": 165.434,
+      "end": 174.13,
+      "wav": "audio/dialogue/temp/bp04_scene04_line03_vince.wav",
+      "text": "Dalawang hakbang. Una, ang House ang nag-i-impeach, parang nagsasampa ng kaso. Pangalawa, ang Senado ang naglilitis."
+    },
+    {
+      "id": "bp04_scene04_line04",
+      "character": "vince",
+      "start": 174.51,
+      "end": 182.753,
+      "wav": "audio/dialogue/temp/bp04_scene04_line04_vince.wav",
+      "text": "Ang mga senador ang nagsisilbing hukom. Kailangan ng dalawang-katlo, labing-anim sa dalawampu't apat na senador, para ma-convict."
+    },
+    {
+      "id": "bp04_scene04_line05",
+      "character": "oscar",
+      "start": 183.533,
+      "end": 184.18,
+      "wav": "audio/dialogue/temp/bp04_scene04_line05_oscar.wav",
+      "text": "At kung ma-convict?"
+    },
+    {
+      "id": "bp04_scene04_line06",
+      "character": "vince",
+      "start": 184.56,
+      "end": 190.993,
+      "wav": "audio/dialogue/temp/bp04_scene04_line06_vince.wav",
+      "text": "Matatanggal sa puwesto, at hindi na puwedeng humawak ng posisyon sa gobyerno. Pero hindi ito kulong."
+    },
+    {
+      "id": "bp04_scene04_line07",
+      "character": "bruno",
+      "start": 191.373,
+      "end": 196.999,
+      "wav": "audio/dialogue/temp/bp04_scene04_line07_bruno.wav",
+      "text": "Parang performance review ng buong bansa. Pero ang HR, dalawampu't apat na senador."
+    },
+    {
+      "id": "bp04_scene05_line01",
+      "character": "kevin",
+      "start": 199.979,
+      "end": 201.397,
+      "wav": "audio/dialogue/temp/bp04_scene05_line01_kevin.wav",
+      "text": "So ano ang nangyari kay VP Sara?"
+    },
+    {
+      "id": "bp04_scene05_line02",
+      "character": "vince",
+      "start": 201.777,
+      "end": 213.066,
+      "wav": "audio/dialogue/temp/bp04_scene05_line02_vince.wav",
+      "text": "Noong May 11, 2026, inaprubahan ng 257 na miyembro ng House ang Articles of Impeachment laban sa kanya. Pangalawang beses na ito."
+    },
+    {
+      "id": "bp04_scene05_line03",
+      "character": "vince",
+      "start": 213.446,
+      "end": 224.606,
+      "wav": "audio/dialogue/temp/bp04_scene05_line03_vince.wav",
+      "text": "Apat ang articles. Ang alegasyon ng maling paggamit ng confidential funds, unexplained wealth, panunuhol daw sa ilang opisyal ng DepEd, at mga banta raw laban sa Pangulo."
+    },
+    {
+      "id": "bp04_scene05_line04",
+      "character": "vince",
+      "start": 225.486,
+      "end": 232.678,
+      "wav": "audio/dialogue/temp/bp04_scene05_line04_vince.wav",
+      "text": "Itinatanggi ni VP Sara ang lahat ng ito. Ayon sa kanyang kampo, pulitika lang ito, at walang matibay na ebidensya."
+    },
+    {
+      "id": "bp04_scene05_line05",
+      "character": "vince",
+      "start": 233.058,
+      "end": 241.288,
+      "wav": "audio/dialogue/temp/bp04_scene05_line05_vince.wav",
+      "text": "Nagsimula ang paglilitis sa Senado noong July 6. At sa December 4, nakatakda siyang tumestigo para ipagtanggol ang sarili."
+    },
+    {
+      "id": "bp04_scene05_line06",
+      "character": "oscar",
+      "start": 241.668,
+      "end": 242.64,
+      "wav": "audio/dialogue/temp/bp04_scene05_line06_oscar.wav",
+      "text": "Sa Friday na 'yon, ah!"
+    },
+    {
+      "id": "bp04_scene05_line07",
+      "character": "vince",
+      "start": 243.02,
+      "end": 246.067,
+      "wav": "audio/dialogue/temp/bp04_scene05_line07_vince.wav",
+      "text": "Oo. Kusa raw siyang haharap, kaya hindi na kailangan ng subpoena."
+    },
+    {
+      "id": "bp04_scene05_line08",
+      "character": "kevin",
+      "start": 246.447,
+      "end": 249.328,
+      "wav": "audio/dialogue/temp/bp04_scene05_line08_kevin.wav",
+      "text": "Kaya abangan natin. Pero huwag munang manghula."
+    },
+    {
+      "id": "bp04_scene06_line01",
+      "character": "oscar",
+      "start": 252.208,
+      "end": 257.462,
+      "wav": "audio/dialogue/temp/bp04_scene06_line01_oscar.wav",
+      "text": "Pero pare, sa Facebook, may hatol na ang lahat. Guilty na raw. O inosente na raw."
+    },
+    {
+      "id": "bp04_scene06_line02",
+      "character": "vince",
+      "start": 257.842,
+      "end": 262.806,
+      "wav": "audio/dialogue/temp/bp04_scene06_line02_vince.wav",
+      "text": "'Yan ang problema. Sa batas, may tinatawag na presumption of innocence."
+    },
+    {
+      "id": "bp04_scene06_line03",
+      "character": "vince",
+      "start": 263.186,
+      "end": 271.634,
+      "wav": "audio/dialogue/temp/bp04_scene06_line03_vince.wav",
+      "text": "Ibig sabihin, inosente ang akusado hangga't hindi napapatunayang guilty. Ang prosekusyon ang kailangang magpatunay, hindi ang akusado."
+    },
+    {
+      "id": "bp04_scene06_line04",
+      "character": "vince",
+      "start": 272.414,
+      "end": 281.095,
+      "wav": "audio/dialogue/temp/bp04_scene06_line04_vince.wav",
+      "text": "Sa ICC, kailangan itong mapatunayan beyond reasonable doubt. Sa impeachment naman, ang mga senador ang boboto batay sa ebidensya."
+    },
+    {
+      "id": "bp04_scene06_line05",
+      "character": "bruno",
+      "start": 281.475,
+      "end": 286.587,
+      "wav": "audio/dialogue/temp/bp04_scene06_line05_bruno.wav",
+      "text": "Kahit sa opisina. Kapag nawala ang stapler, hindi agad si Kevin ang may sala."
+    },
+    {
+      "id": "bp04_scene06_line06",
+      "character": "kevin",
+      "start": 286.967,
+      "end": 289.755,
+      "wav": "audio/dialogue/temp/bp04_scene06_line06_kevin.wav",
+      "text": "Salamat, Bruno. Kahit lagi akong suspek."
+    },
+    {
+      "id": "bp04_scene06_line07",
+      "character": "oscar",
+      "start": 290.135,
+      "end": 291.689,
+      "wav": "audio/dialogue/temp/bp04_scene06_line07_oscar.wav",
+      "text": "Kasi lagi kang may hawak na stapler."
+    },
+    {
+      "id": "bp04_scene07_line01",
+      "character": "kevin",
+      "start": 294.669,
+      "end": 298.252,
+      "wav": "audio/dialogue/temp/bp04_scene07_line01_kevin.wav",
+      "text": "Paano ba natin 'to pag-uusapan nang hindi nag-aaway ang pamilya sa Noche Buena?"
+    },
+    {
+      "id": "bp04_scene07_line02",
+      "character": "vince",
+      "start": 298.632,
+      "end": 305.389,
+      "wav": "audio/dialogue/temp/bp04_scene07_line02_vince.wav",
+      "text": "Una, sa balita at sa opisyal na source kumuha ng impormasyon. Hindi sa screenshot na walang pinanggalingan."
+    },
+    {
+      "id": "bp04_scene07_line03",
+      "character": "vince",
+      "start": 305.769,
+      "end": 313.778,
+      "wav": "audio/dialogue/temp/bp04_scene07_line03_vince.wav",
+      "text": "Pangalawa, ihiwalay ang opinyon sa facts. Puwede kang may opinyon. Pero ang facts, pareho dapat para sa lahat."
+    },
+    {
+      "id": "bp04_scene07_line04",
+      "character": "oscar",
+      "start": 314.158,
+      "end": 319.147,
+      "wav": "audio/dialogue/temp/bp04_scene07_line04_oscar.wav",
+      "text": "Pangatlo! Huwag mag-share ng edited na video. Natuto na ako sa Episode 3."
+    },
+    {
+      "id": "bp04_scene07_line05",
+      "character": "bruno",
+      "start": 319.527,
+      "end": 320.837,
+      "wav": "audio/dialogue/temp/bp04_scene07_line05_bruno.wav",
+      "text": "Character development ulit."
+    },
+    {
+      "id": "bp04_scene07_line06",
+      "character": "vince",
+      "start": 321.617,
+      "end": 328.129,
+      "wav": "audio/dialogue/temp/bp04_scene07_line06_vince.wav",
+      "text": "At pang-apat. Igalang ang proseso. Hayaang magtrabaho ang korte at ang Senado."
+    },
+    {
+      "id": "bp04_scene07_line07",
+      "character": "bruno",
+      "start": 328.509,
+      "end": 333.309,
+      "wav": "audio/dialogue/temp/bp04_scene07_line07_bruno.wav",
+      "text": "Puwedeng magkaiba ang paniniwala natin. Pero iisa pa rin ang kape sa mesa."
+    },
+    {
+      "id": "bp04_scene08_line01",
+      "character": "bruno",
+      "start": 336.189,
+      "end": 339.275,
+      "wav": "audio/dialogue/temp/bp04_scene08_line01_bruno.wav",
+      "text": "Okay, recap. Ano'ng natutunan natin?"
+    },
+    {
+      "id": "bp04_scene08_line02",
+      "character": "kevin",
+      "start": 339.655,
+      "end": 349.275,
+      "wav": "audio/dialogue/temp/bp04_scene08_line02_kevin.wav",
+      "text": "Isa! Ang ICC, korte para sa pinakamabibigat na krimen. Nagsimula ang paglilitis noong November 30, at not guilty ang sagot ni dating Pangulong Duterte."
+    },
+    {
+      "id": "bp04_scene08_line03",
+      "character": "oscar",
+      "start": 349.655,
+      "end": 356.515,
+      "wav": "audio/dialogue/temp/bp04_scene08_line03_oscar.wav",
+      "text": "Dalawa! Ang impeachment, hindi kulungan. Pagtanggal sa puwesto ang puwedeng parusa, at kailangan ng labing-anim na boto."
+    },
+    {
+      "id": "bp04_scene08_line04",
+      "character": "vince",
+      "start": 356.895,
+      "end": 363.58,
+      "wav": "audio/dialogue/temp/bp04_scene08_line04_vince.wav",
+      "text": "Tatlo. Inosente ang akusado hangga't hindi napapatunayang guilty. Sa parehong kaso."
+    },
+    {
+      "id": "bp04_scene08_line05",
+      "character": "bruno",
+      "start": 363.96,
+      "end": 369.002,
+      "wav": "audio/dialogue/temp/bp04_scene08_line05_bruno.wav",
+      "text": "At apat. Sa balita kumuha ng facts. Hindi sa group chat."
+    },
+    {
+      "id": "bp04_scene08_line06",
+      "character": "vince",
+      "start": 369.382,
+      "end": 374.338,
+      "wav": "audio/dialogue/temp/bp04_scene08_line06_vince.wav",
+      "text": "Lahat ng nabanggit, mga paratang pa lang. Basahin ang mga source sa description."
+    },
+    {
+      "id": "bp04_scene08_line07",
+      "character": "bruno",
+      "start": 374.718,
+      "end": 381.957,
+      "wav": "audio/dialogue/temp/bp04_scene08_line07_bruno.wav",
+      "text": "Ikaw, paano kayo nag-uusap tungkol sa balita sa pamilya ninyo? I-comment mo sa baba. Nang mahinahon."
+    },
+    {
+      "id": "bp04_scene08_line08",
+      "character": "kevin",
+      "start": 382.337,
+      "end": 385.496,
+      "wav": "audio/dialogue/temp/bp04_scene08_line08_kevin.wav",
+      "text": "Salamat sa pakikinig! Hanggang sa susunod na kwentuhan!"
+    },
+    {
+      "id": "bp04_scene08_line09",
+      "character": "bruno",
+      "start": 385.876,
+      "end": 390.991,
+      "wav": "audio/dialogue/temp/bp04_scene08_line09_bruno.wav",
+      "text": "Ako si Bruno. Ito ang Kapihan ni Bruno. If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 57.688,
+      "name": "whoosh"
+    },
+    {
+      "t": 95.45,
+      "name": "whoosh"
+    },
+    {
+      "t": 150.693,
+      "name": "whoosh"
+    },
+    {
+      "t": 198.479,
+      "name": "whoosh"
+    },
+    {
+      "t": 250.708,
+      "name": "whoosh"
+    },
+    {
+      "t": 293.169,
+      "name": "whoosh"
+    },
+    {
+      "t": 334.689,
+      "name": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "name": "tap"
+    },
+    {
+      "t": 62.697,
+      "name": "rimshot"
+    },
+    {
+      "t": 91.027,
+      "name": "hit"
+    },
+    {
+      "t": 148.381,
+      "name": "rimshot"
+    },
+    {
+      "t": 174.91,
+      "name": "ping"
+    },
+    {
+      "t": 193.373,
+      "name": "rimshot"
+    },
+    {
+      "t": 202.177,
+      "name": "hit"
+    },
+    {
+      "t": 241.868,
+      "name": "ping"
+    },
+    {
+      "t": 291.135,
+      "name": "rimshot"
+    },
+    {
+      "t": 320.027,
+      "name": "applause"
+    },
+    {
+      "t": 388.276,
+      "name": "sparkle"
+    },
+    {
+      "t": 30.288,
+      "name": "pop"
+    },
+    {
+      "t": 48.971,
+      "name": "pop"
+    },
+    {
+      "t": 63.81,
+      "name": "pop"
+    },
+    {
+      "t": 76.252,
+      "name": "pop"
+    },
+    {
+      "t": 84.362,
+      "name": "pop"
+    },
+    {
+      "t": 91.177,
+      "name": "pop"
+    },
+    {
+      "t": 98.405,
+      "name": "pop"
+    },
+    {
+      "t": 108.428,
+      "name": "pop"
+    },
+    {
+      "t": 116.692,
+      "name": "pop"
+    },
+    {
+      "t": 121.644,
+      "name": "pop"
+    },
+    {
+      "t": 141.192,
+      "name": "pop"
+    },
+    {
+      "t": 156.905,
+      "name": "pop"
+    },
+    {
+      "t": 165.584,
+      "name": "pop"
+    },
+    {
+      "t": 174.66,
+      "name": "pop"
+    },
+    {
+      "t": 184.71,
+      "name": "pop"
+    },
+    {
+      "t": 201.927,
+      "name": "pop"
+    },
+    {
+      "t": 213.596,
+      "name": "pop"
+    },
+    {
+      "t": 225.636,
+      "name": "pop"
+    },
+    {
+      "t": 233.208,
+      "name": "pop"
+    },
+    {
+      "t": 243.17,
+      "name": "pop"
+    },
+    {
+      "t": 263.336,
+      "name": "pop"
+    },
+    {
+      "t": 272.564,
+      "name": "pop"
+    },
+    {
+      "t": 298.782,
+      "name": "pop"
+    },
+    {
+      "t": 305.919,
+      "name": "pop"
+    },
+    {
+      "t": 321.767,
+      "name": "pop"
+    },
+    {
+      "t": 374.868,
+      "name": "pop"
+    },
+    {
+      "t": 339.755,
+      "name": "ping"
+    },
+    {
+      "t": 349.755,
+      "name": "ping"
+    },
+    {
+      "t": 356.995,
+      "name": "ping"
+    },
+    {
+      "t": 364.06,
+      "name": "ping"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "dip"
+    },
+    {
+      "t": 57.588,
+      "mood": "tense"
+    },
+    {
+      "t": 150.593,
+      "mood": "warm"
+    },
+    {
+      "t": 198.379,
+      "mood": "tense"
+    },
+    {
+      "t": 250.608,
+      "mood": "warm"
+    },
+    {
+      "t": 293.069,
+      "mood": "playful"
+    },
+    {
+      "t": 334.589,
+      "mood": "playful"
+    },
+    {
+      "t": 393.071,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 393.071,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {
+    "NGAYONG EPISODE · Dalawang Paglilitis": 0,
+    "ICC · Ano ang ICC?": 57.59,
+    "ICC · Ang kaso sa ICC": 95.35,
+    "SENADO · Ano ang impeachment?": 150.59,
+    "SENADO · Ang kaso ni VP Sara": 198.38,
+    "EXPLAINER · Inosente hangga't…": 250.61,
+    "IKAW · Paano pag-usapan?": 293.07,
+    "RECAP · Ang natutunan natin": 334.59
+  }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Kapihan ni Bruno Ep. 4 · thumbnail</title>
+<style>
+  /* Variant D, "korte": light legal-pad background, scales of justice, two court chips. Text left, cast right. No likeness of real people. */
+  html, body { margin: 0; background: #000; }
+  #t { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif;
+       background: radial-gradient(80% 100% at 75% 40%, #FFF6DD 0%, #F3E2B8 60%, #E2C98F 100%); }
+  .lines { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(60,90,160,.13) 0 2px, transparent 2px 46px); }
+  .margin { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; }
+  .scale { position: absolute; left: 640px; top: 40px; width: 600px; opacity: .9; }
+  #cast { position: absolute; inset: 0; }
+  .h1 { position: absolute; left: 40px; top: 36px; font-size: 92px; line-height: .95; color: #1A1210; transform: rotate(-2deg);
+        -webkit-text-stroke: 12px #FFF8EC; paint-order: stroke fill; }
+  .h1 em { font-style: normal; display: block; font-size: 112px; color: #B23A2E; }
+  .chip { position: absolute; left: 46px; display: flex; align-items: center; gap: 16px; padding: 10px 24px 14px 14px; border: 7px solid #1A1210; border-radius: 18px;
+          box-shadow: 0 8px 0 #1A1210; color: #FFF8EC; font-size: 50px; }
+  .chip b { background: #FFF8EC; color: #1A1210; font-size: 40px; padding: 2px 14px 6px; border-radius: 10px; }
+  .chip.icc { top: 300px; background: #2D5DA1; transform: rotate(-2deg); }
+  .chip.sen { top: 420px; background: #7E2233; transform: rotate(1.5deg); }
+  .ask { position: absolute; left: 60px; top: 548px; background: #FFD66B; color: #1A1210; font-size: 46px; padding: 6px 22px 10px; border: 7px solid #1A1210; border-radius: 16px;
+         box-shadow: 0 8px 0 #1A1210; transform: rotate(-3deg); }
+  .show { position: absolute; right: 26px; top: 24px; background: #1A1210; color: #FFD66B; font-size: 26px; padding: 5px 14px; border: 6px solid #1A1210; border-radius: 12px; transform: rotate(2deg); }
+  .ep { position: absolute; left: 66px; bottom: 20px; color: #1A1210; font-size: 28px; -webkit-text-stroke: 6px #FFF8EC; paint-order: stroke fill; }
+</style></head>
+<body>
+<div id="t"><div class="lines"></div>
+  <svg class="margin" viewBox="0 0 1280 720"><line x1="24" y1="0" x2="24" y2="720" stroke="#D9534F" stroke-width="4" opacity=".55"/></svg>
+  <svg class="scale" viewBox="0 0 600 520">
+    <g fill="none" stroke="#8A6A2E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".55">
+      <line x1="300" y1="40" x2="300" y2="470"/><line x1="200" y1="480" x2="400" y2="480"/>
+      <line x1="80" y1="110" x2="520" y2="90"/><circle cx="300" cy="40" r="18" fill="#8A6A2E"/>
+      <path d="M80 110 L30 250 M80 110 L130 250"/><path d="M520 90 L470 230 M520 90 L570 230"/>
+      <path d="M20 250 Q80 300 140 250 Z" fill="#C9A85C"/><path d="M460 230 Q520 280 580 230 Z" fill="#C9A85C"/>
+    </g>
+  </svg>
+  <div id="cast"></div>
+  <div class="h1">DALAWANG<em>PAGLILITIS</em></div>
+  <div class="chip icc"><b>ICC</b>THE HAGUE</div>
+  <div class="chip sen"><b>SENADO</b>IMPEACHMENT</div>
+  <div class="ask">ANO 'YAN? EXPLAINED</div>
+  <div class="show">KAPIHAN NI BRUNO · PODCAST</div>
+  <div class="ep">EP. 4 · MAY FACT-CHECK</div>
+</div>
+<script type="module">
+import { actor } from '/studio/engine.js';
+const cast = document.getElementById('cast');
+const oscar = await actor(cast, 'oscar', { anchor: [0, 500] });
+const vince = await actor(cast, 'vince', { anchor: [0, 500] });
+oscar.place(1150, 1080, 1.0); oscar.p.apply({ expression: 'thinking', pose: 'think', look: [-0.6, 0] });
+vince.place(860, 1030, 1.12); vince.p.apply({ expression: 'confident', pose: 'present', mouth: 'O', look: [-0.5, 0] });
+window.__ep = { duration: 1, fps: 30, seek() { return true; } };
+document.title = 'ready';
+</script>
+</body>
+</html>
