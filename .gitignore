@@ -1,0 +1,15 @@
+# Rendered media and audio (rebuild with studio/tools/produce_episode.sh and make_temp_voices.py)
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+# frame dumps / temp
+**/frames/
+**/.cache/
+node_modules/
+__pycache__/
+*.pyc
+# local Claude settings
+.claude/settings.local.json

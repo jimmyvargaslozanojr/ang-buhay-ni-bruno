@@ -1,0 +1,201 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 1,
+  "title": "Ang Promotion",
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "lines": [
+    {
+      "id": "s01e01_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako.",
+      "say": "Ah-ko see Broo-no. Nine to five... aht my kah-peh, pah ah-ko.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e01_scene01_line01_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Akala ko promotion na ako… eh dagdag-trabaho lang pala.",
+      "say": "Ah-kah-lah ko, promotion nah ah-ko... eh, dahg-dahg trah-bah-ho lahng pah-lah.",
+      "start_sec": 3.36,
+      "end_sec": 7.34,
+      "filename": "s01e01_scene02_line01_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene03_line01",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Tinawag ako ni Sir Ramos.",
+      "say": "Tee-nah-wahg ah-ko nee Sir, Rah-mos.",
+      "start_sec": 7.64,
+      "end_sec": 9.66,
+      "filename": "s01e01_scene03_line01_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene03_line02",
+      "scene_id": 3,
+      "character": "sir-ramos",
+      "text": "Congratulations! Ikaw na ang Head of Everything!",
+      "say": "Congratulations! Ee-cow nah, ahng Head of Everything!",
+      "start_sec": 9.96,
+      "end_sec": 13.48,
+      "filename": "s01e01_scene03_line02_sir-ramos.wav"
+    },
+    {
+      "id": "s01e01_scene03_line03",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Sir, may budget po ba?",
+      "say": "Sir, my budget po bah?",
+      "start_sec": 13.78,
+      "end_sec": 15.61,
+      "filename": "s01e01_scene03_line03_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene03_line04",
+      "scene_id": 3,
+      "character": "sir-ramos",
+      "text": "Wala… pero may recognition.",
+      "say": "Wah-lah... peh-ro, my recognition.",
+      "start_sec": 15.91,
+      "end_sec": 18.07,
+      "filename": "s01e01_scene03_line04_sir-ramos.wav"
+    },
+    {
+      "id": "s01e01_scene03_line05",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Dito sa Pinoy opisina, ang recognition ang pambayad sa dagdag-trabaho.",
+      "say": "Dee-toh sah Pee-noy oh-pee-see-nah, ahng recognition, ahng pahm-bah-yahd sah dahg-dahg trah-bah-ho.",
+      "start_sec": 18.37,
+      "end_sec": 23.32,
+      "filename": "s01e01_scene03_line05_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene04_line01",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Umuwi akong proud. May text si Nanay.",
+      "say": "Oo-moo-wee ah-kong proud. My text see Nah-nigh.",
+      "start_sec": 23.62,
+      "end_sec": 26.43,
+      "filename": "s01e01_scene04_line01_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene04_line02",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Sabi ko, \"Wala, Nanay.\"",
+      "say": "Sah-bee ko... wah-lah, Nah-nigh.",
+      "start_sec": 26.73,
+      "end_sec": 28.63,
+      "filename": "s01e01_scene04_line02_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene05_line01",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Kinaumagahan, nasa board na ang pangalan ko.",
+      "say": "Kee-nah-oo-mah-gah-hahn, nah-sah board nah, ahng pahng-ah-lahn ko.",
+      "start_sec": 28.93,
+      "end_sec": 32.19,
+      "filename": "s01e01_scene05_line01_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene05_line02",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Sa ilalim: \"For accepting extra work without complaining.\"",
+      "say": "Sah ee-lah-leem... For accepting extra work, without complaining.",
+      "start_sec": 32.49,
+      "end_sec": 36.66,
+      "filename": "s01e01_scene05_line02_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene05_line03",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Sinubukan kong i-frame…",
+      "say": "See-noo-boo-kahn kong ee-frame...",
+      "start_sec": 36.96,
+      "end_sec": 38.86,
+      "filename": "s01e01_scene05_line03_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene05_line04",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Basag ang frame. Pati salamin, ayaw makisabay.",
+      "say": "Bah-sahg ahng frame. Pah-tee sah-lah-meen, ah-yow mah-kee-sah-bye.",
+      "start_sec": 39.16,
+      "end_sec": 42.55,
+      "filename": "s01e01_scene05_line04_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene06_line01",
+      "scene_id": 6,
+      "character": "sir-ramos",
+      "text": "Since Head of Everything ka na, ikaw na rin ang mag-aalaga kay Steve.",
+      "say": "Since Head of Everything kah nah, ee-cow nah reen, ahng mahg-ah-ah-lah-gah kye Steve.",
+      "start_sec": 42.85,
+      "end_sec": 47.74,
+      "filename": "s01e01_scene06_line01_sir-ramos.wav"
+    },
+    {
+      "id": "s01e01_scene06_line02",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Sir, kahit ang halaman, may tubig araw-araw.",
+      "say": "Sir. Kah-heet ahng hah-lah-mahn, my too-big ah-row ah-row.",
+      "start_sec": 48.04,
+      "end_sec": 51.3,
+      "filename": "s01e01_scene06_line02_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene06_line03",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Ako? Kahit weekend, O.T. na.",
+      "say": "Ah-ko? Kah-heet weekend... oh tee nah.",
+      "start_sec": 51.6,
+      "end_sec": 53.82,
+      "filename": "s01e01_scene06_line03_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Kaya oo… hindi ako midlife crisis.",
+      "say": "Kah-yah oh-oh... heen-dee ah-ko, midlife crisis.",
+      "start_sec": 54.12,
+      "end_sec": 56.73,
+      "filename": "s01e01_scene07_line01_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene07_line02",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Hindi ko pa nga naabot ang midlife… pero O.T. na ako.",
+      "say": "Heen-dee ko pah ngah nah-ah-bot ahng midlife... peh-ro, oh tee nah ah-ko.",
+      "start_sec": 57.03,
+      "end_sec": 60.88,
+      "filename": "s01e01_scene07_line02_bruno.wav"
+    },
+    {
+      "id": "s01e01_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "say": "If you know... you know.",
+      "start_sec": 61.18,
+      "end_sec": 63.01,
+      "filename": "s01e01_scene08_line01_bruno.wav"
+    }
+  ]
+}

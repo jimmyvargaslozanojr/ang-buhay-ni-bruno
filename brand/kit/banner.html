@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bruno banner</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #frame { position: relative; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif; color: #fff; }
+  .abs { position: absolute; }
+  .tag { text-align: center; color: #1A1210; white-space: nowrap; }
+  .tag span { display: inline-block; background: #FFD66B; border: 6px solid #1A1210; border-radius: 16px; padding: 4px 26px 8px; transform: rotate(-1.5deg); box-shadow: 0 8px 0 #1A1210; }
+  .sub { text-align: center; font-family: "Segoe UI", Arial, sans-serif; font-weight: 800; color: #1A1210; white-space: nowrap; }
+  .guide { position: absolute; border: 4px dashed #FF4FD8; box-sizing: border-box; }
+  .guide span { position: absolute; left: 8px; top: 4px; font: 700 22px Arial; color: #FF4FD8; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script type="module">
+// ?kind=youtube|facebook  (&guides=1 draws the platform safe areas)
+import { actor, el } from '/studio/engine.js';
+import { logoSVG } from './brand.js';
+import { steveSVG, officeBackdrop, cubicle } from './props.js';
+
+const q = new URLSearchParams(location.search);
+const kind = q.get('kind') || 'youtube';
+
+// YouTube 2560x1440: text/logo safe area 1546x423 centred (what every device shows); desktop shows the full-width band.
+// Facebook Page cover 1640x624: mobile shows about the middle 1110 px; the profile photo can overlap the lower-left corner.
+const SPEC = {
+  youtube: { W: 2560, H: 1440, guides: [{ x: 507, y: 508, w: 1546, h: 423, label: 'safe area: all devices (1546×423)' }, { x: 0, y: 508, w: 2560, h: 423, label: 'desktop (2560×423)' }],
+    horizon: 0.6, desk: 965, logo: { cx: 1330, top: 498, w: 600 }, tag: { cx: 1330, top: 852, size: 38 },
+    cast: [['sir-ramos', 190, 1110, 0.72, 'confident', 'hold', [0.5, 0]], ['kevin', 450, 1110, 0.7, 'surprised', 'panic', [0.6, -0.2]],
+           ['ms-leng', 2290, 1110, 0.72, 'happy', 'hold', [-0.5, 0]], ['bruno', 790, 1120, 0.82, 'deadpan', 'cup', [0.3, 0.1]]],
+    steve: { x: 1860, y: 965, k: 1.15 } },
+  facebook: { W: 1640, H: 624, guides: [{ x: 265, y: 0, w: 1110, h: 624, label: 'mobile view' }, { x: 0, y: 380, w: 420, h: 244, label: 'profile photo may overlap' }],
+    horizon: 0.55, desk: 520,
+    cast: [['bruno', 1230, 735, 0.56, 'deadpan', 'cup', [-0.3, 0.1]]],
+    logo: { cx: 700, top: 34, w: 520 }, tag: { cx: 700, top: 340, size: 30 }, sub: { cx: 700, top: 412, size: 26, text: 'Pinoy office comedy para sa lahat ng 9-to-5' },
+    steve: { x: 1500, y: 520, k: 0.8 } },
+}[kind];
+const { W, H } = SPEC;
+const frame = document.getElementById('frame');
+frame.style.width = W + 'px'; frame.style.height = H + 'px';
+
+// ---- background: office with a golden-hour window, cubicles, desk front ----
+const deskY = SPEC.desk;
+frame.insertAdjacentHTML('beforeend', `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${officeBackdrop(W, H, { horizon: SPEC.horizon, id: 'bn' })}
+  ${cubicle(-20, W * 0.3, H * 0.66, H, 'bn')}${cubicle(W * 0.7, W + 20, H * 0.66, H, 'bn')}
+  <g transform="translate(${W * 0.06} ${H * 0.2})"><rect width="${H * 0.16}" height="${H * 0.21}" rx="8" fill="#B88A5A" stroke="#1A1210" stroke-width="6"/>
+    <rect x="${H * 0.02}" y="${H * 0.02}" width="${H * 0.12}" height="${H * 0.17}" fill="#FFF8EC"/><text x="${H * 0.08}" y="${H * 0.07}" text-anchor="middle" font-family="Arial Black" font-size="${H * 0.014}" fill="#C0392B">EMPLOYEE</text>
+    <text x="${H * 0.08}" y="${H * 0.095}" text-anchor="middle" font-family="Arial Black" font-size="${H * 0.014}" fill="#C0392B">OF THE MONTH</text><circle cx="${H * 0.08}" cy="${H * 0.14}" r="${H * 0.028}" fill="#4E9A3A"/></g>
+</svg>`);
+const cast = el('div', 'abs', frame); cast.style.inset = '0';
+const front = `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  <rect x="-20" y="${deskY}" width="${W + 40}" height="${H * 0.03}" rx="8" fill="#B07A4A" stroke="#1A1210" stroke-width="6"/>
+  <rect x="0" y="${deskY + H * 0.03}" width="${W}" height="${H}" fill="#7A5034"/><path d="M 0 ${deskY + H * 0.06} H ${W}" stroke="#5A3A24" stroke-width="5"/>
+  ${[...Array(Math.ceil(W / 640))].map((_, i) => `<g transform="translate(${i * 640 + 60} ${deskY + H * 0.09})"><rect width="520" height="${H * 0.13}" rx="10" fill="#875A3C" stroke="#4A2E1E" stroke-width="5"/>
+    <rect x="200" y="${H * 0.05}" width="120" height="${H * 0.018}" rx="${H * 0.009}" fill="#D9C2A0" stroke="#4A2E1E" stroke-width="4"/>
+    <rect y="${H * 0.15}" width="520" height="${H * 0.13}" rx="10" fill="#875A3C" stroke="#4A2E1E" stroke-width="5"/>
+    <rect x="200" y="${H * 0.2}" width="120" height="${H * 0.018}" rx="${H * 0.009}" fill="#D9C2A0" stroke="#4A2E1E" stroke-width="4"/></g>`).join('')}
+  <g transform="translate(${SPEC.steve.x} ${deskY + 4}) scale(${SPEC.steve.k})">${steveSVG({ id: 'bs' })}</g>
+  <g transform="translate(${W * 0.43} ${deskY + 2})"><rect x="0" y="-${H * 0.012}" width="${H * 0.1}" height="${H * 0.012}" fill="#FFF" stroke="#1A1210" stroke-width="3"/><rect x="${H * 0.01}" y="-${H * 0.022}" width="${H * 0.1}" height="${H * 0.012}" fill="#F7F2EA" stroke="#1A1210" stroke-width="3"/></g>
+  <g transform="translate(${W * 0.53} ${deskY}) rotate(-6)"><rect x="0" y="-${H * 0.05}" width="${H * 0.05}" height="${H * 0.05}" fill="#FFD66B" stroke="#8A6A10" stroke-width="3"/></g>
+</svg>`;
+
+const logo = el('div', 'abs', frame, logoSVG({ id: 'bn' }));
+logo.style.width = SPEC.logo.w + 'px'; logo.style.left = (SPEC.logo.cx - SPEC.logo.w / 2) + 'px'; logo.style.top = SPEC.logo.top + 'px';
+logo.style.filter = 'drop-shadow(0 10px 0 rgba(26,18,16,.35))';
+const tag = el('div', 'abs tag', frame, '<span>9-to-5… at may kape pa ako.</span>');
+tag.style.fontSize = SPEC.tag.size + 'px'; tag.style.left = '0'; tag.style.width = (SPEC.tag.cx * 2) + 'px'; tag.style.top = SPEC.tag.top + 'px';
+
+for (const [name, x, feet, k, expression, pose, look] of SPEC.cast) {
+  const a = await actor(cast, name, { anchor: [0, 500] });
+  a.place(x, feet, k);
+  a.p.apply({ pose, expression, mouth: 'X', blink: 0, look });
+}
+frame.insertAdjacentHTML('beforeend', front);
+frame.appendChild(logo); frame.appendChild(tag);
+if (SPEC.sub) { const s = el('div', 'abs sub', frame, `<span style="background:rgba(255,248,236,.92);border:4px solid #1A1210;border-radius:12px;padding:2px 16px">${SPEC.sub.text}</span>`); s.style.fontSize = SPEC.sub.size + 'px'; s.style.left = '0'; s.style.width = (SPEC.sub.cx * 2) + 'px'; s.style.top = SPEC.sub.top + 'px'; }
+
+if (q.has('guides')) for (const g of SPEC.guides) el('div', 'guide', frame, `<span>${g.label}</span>`).setAttribute('style', `left:${g.x}px;top:${g.y}px;width:${g.w}px;height:${g.h}px`);
+window.__ep = { duration: 0, seek() { return true; } };
+await document.fonts.ready;
+document.title = 'ready';
+</script>
+</body>
+</html>

@@ -4,7 +4,7 @@
   "episode": 1,
   "type": "episode",
   "title": "Ang Promotion",
-  "duration": 55,
+  "duration": 63,
   "format": "9:16",
   "resolution": "1080x1920",
   "fps": 30,
@@ -15,201 +15,298 @@
     "nanay",
     "steve"
   ],
-  "locations": [],
+  "locations": [
+    "bruno_desk",
+    "office",
+    "jeepney",
+    "board"
+  ],
   "arc": "Work / career",
   "outro_question": "Ano'ng 'promotion' ninyo na walang increase?",
-  "status": "script",
+  "status": "animation",
   "script": "script/episode-001-script.md",
   "scenes": [
     {
       "scene_id": 1,
-      "name": "",
-      "location": "",
-      "start_sec": 0,
-      "duration_sec": 3,
-      "characters": [],
-      "camera": "",
-      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "name": "Fixed Intro",
+      "location": "bruno_desk",
+      "start_sec": 0.0,
+      "duration_sec": 3.36,
+      "characters": [
+        "bruno"
+      ],
+      "camera": "closeup_bruno",
+      "action": "Bruno fixes his lanyard, taps his coffee cup twice, looks at camera. Logo title card.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
         }
       ],
-      "sfx": "2 taps sa cup + \"da-da\" sting"
+      "sfx": "2 cup taps + \"da-da\" sting",
+      "on_screen_text": [
+        "ANG BUHAY NI BRUNO ☕ · Ep. 1"
+      ]
     },
     {
       "scene_id": 2,
-      "name": "",
-      "location": "",
-      "start_sec": 3,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno, coffee in hand, deadpan",
+      "name": "Akala Ko",
+      "location": "bruno_desk",
+      "start_sec": 3.36,
+      "duration_sec": 4.28,
+      "characters": [
+        "bruno"
+      ],
+      "camera": "medium_bruno",
+      "action": "Bruno, coffee in hand, deadpan.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "Akala ko promotion na ako… eh dagdag-trabaho lang pala."
         }
       ],
-      "sfx": "Soft \"boing\" sa \"dagdag-trabaho\""
+      "sfx": "soft boing on \"dagdag-trabaho\"",
+      "on_screen_text": [
+        "AKALA KO PROMOTION 😩"
+      ]
     },
     {
       "scene_id": 3,
-      "name": "",
-      "location": "",
-      "start_sec": 8,
-      "duration_sec": 10,
-      "characters": [],
-      "camera": "",
-      "action": "Desk shot, laptop, lanyard",
+      "name": "Head of Everything",
+      "location": "office",
+      "start_sec": 7.64,
+      "duration_sec": 15.98,
+      "characters": [
+        "bruno",
+        "sir-ramos"
+      ],
+      "camera": "two_shot_then_push",
+      "action": "Sir Ramos congratulates Bruno; no budget, but recognition.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Tinawag ako ni Sir Ramos. 'Congratulations!' Ikaw na ang Head of Everything.' Sabi ko, 'Sir, may budget po ba?' Wala… pero may recognition. Dito sa Pinoy opisina, ang recognition ang pambayad sa dagdag-trabaho."
+          "text": "Tinawag ako ni Sir Ramos."
+        },
+        {
+          "character": "sir-ramos",
+          "text": "Congratulations! Ikaw na ang Head of Everything!"
+        },
+        {
+          "character": "bruno",
+          "text": "Sir, may budget po ba?"
+        },
+        {
+          "character": "sir-ramos",
+          "text": "Wala… pero may recognition."
+        },
+        {
+          "character": "bruno",
+          "text": "Dito sa Pinoy opisina, ang recognition ang pambayad sa dagdag-trabaho."
         }
       ],
-      "sfx": "Camera click + record scratch sa \"Wala\""
+      "sfx": "camera click + record scratch on \"Wala\"",
+      "on_screen_text": [
+        "HEAD OF EVERYTHING 💼",
+        "WALA PERO MAY RECOGNITION 💀"
+      ]
     },
     {
       "scene_id": 4,
-      "name": "",
-      "location": "",
-      "start_sec": 18,
-      "duration_sec": 10,
-      "characters": [],
-      "camera": "",
-      "action": "Jeepney, Bruno papauwi; phone buzz",
+      "name": "Text ni Nanay",
+      "location": "jeepney",
+      "start_sec": 23.62,
+      "duration_sec": 5.31,
+      "characters": [
+        "bruno"
+      ],
+      "camera": "medium_then_phone_insert",
+      "action": "Jeepney ride home; Nanay texts (text only, never on camera).",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Umuwi akong proud. May text si Nanay: 'Anak, promoted ka? Ilang increase?' Sabi ko, 'Wala, Nanay.' Sabi niya, 'Eh di ikaw pala ay promoted to… walang dala.'"
+          "text": "Umuwi akong proud. May text si Nanay."
+        },
+        {
+          "character": "bruno",
+          "text": "Sabi ko, \"Wala, Nanay.\""
         }
       ],
-      "sfx": "Jeepney horn + rimshot 🥁"
+      "sfx": "jeepney horn, phone pings, rimshot",
+      "on_screen_text": [
+        "INCREASE: WALA",
+        "PROMOTED TO: WALANG DALA 🍼"
+      ]
     },
     {
       "scene_id": 5,
-      "name": "",
-      "location": "",
-      "start_sec": 28,
-      "duration_sec": 10,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno holding \"Employee of the Month\" cert, zoom sa text; tinangkang i-frame, basag ang frame",
+      "name": "Employee of the Month",
+      "location": "board",
+      "start_sec": 28.93,
+      "duration_sec": 13.92,
+      "characters": [
+        "bruno"
+      ],
+      "camera": "board_insert_then_medium",
+      "action": "Bruno's name on the board; he tries to frame the certificate and the frame cracks.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Kinaumagahan, name ko sa board. Sa ilalim: 'For accepting extra work without complaining.' Pati recognition ko, may redeemable value — CD lang, hindi cash. Sinubukan kong i-frame… basag ang frame. Pati salamin, ayaw makisabay."
+          "text": "Kinaumagahan, nasa board na ang pangalan ko."
+        },
+        {
+          "character": "bruno",
+          "text": "Sa ilalim: \"For accepting extra work without complaining.\""
+        },
+        {
+          "character": "bruno",
+          "text": "Sinubukan kong i-frame…"
+        },
+        {
+          "character": "bruno",
+          "text": "Basag ang frame. Pati salamin, ayaw makisabay."
         }
       ],
-      "sfx": "Sad trombone 🎺 + frame crack"
+      "sfx": "sad trombone + glass crack",
+      "on_screen_text": [
+        "FOR ACCEPTING EXTRA WORK WITHOUT COMPLAINING",
+        "BASAG ANG FRAME, BUO ANG PAGOD 😩"
+      ]
     },
     {
       "scene_id": 6,
-      "name": "",
-      "location": "",
-      "start_sec": 38,
-      "duration_sec": 7,
-      "characters": [],
-      "camera": "",
-      "action": "Back at desk, Steve ang halaman",
+      "name": "Plant Caretaker",
+      "location": "bruno_desk",
+      "start_sec": 42.85,
+      "duration_sec": 11.27,
+      "characters": [
+        "bruno",
+        "sir-ramos"
+      ],
+      "camera": "two_shot_steve_insert",
+      "action": "Sir Ramos makes Bruno Steve's caretaker; Steve gets water every day.",
       "dialogue": [
         {
+          "character": "sir-ramos",
+          "text": "Since Head of Everything ka na, ikaw na rin ang mag-aalaga kay Steve."
+        },
+        {
           "character": "bruno",
-          "text": "Tanghali, sabi ni Sir Ramos, 'Since Head of Everything ka na, ikaw na rin ang nag-aalaga kay Steve.' Sabi ko, 'Sir, kahit ang halaman, binibigyan ng tubig araw-araw. Ako, kahit weekend nag-O.O.T. na.'"
+          "text": "Sir, kahit ang halaman, may tubig araw-araw."
+        },
+        {
+          "character": "bruno",
+          "text": "Ako? Kahit weekend, O.T. na."
         }
       ],
-      "sfx": "Watering can sound"
+      "sfx": "watering can",
+      "on_screen_text": [
+        "PROMOTED: PLANT CARETAKER 🌱",
+        "PLANT: MAY TUBIG. AKO: MAY O.T. 💧"
+      ]
     },
     {
       "scene_id": 7,
-      "name": "",
-      "location": "",
-      "start_sec": 45,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno to camera, shrug",
+      "name": "Hindi Pa Midlife",
+      "location": "bruno_desk",
+      "start_sec": 54.12,
+      "duration_sec": 7.06,
+      "characters": [
+        "bruno"
+      ],
+      "camera": "closeup_bruno",
+      "action": "Bruno to camera, shrug.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Kaya oo… hindi ako midlife crisis. Hindi ko pa nga naabot ang midlife, pero O.T. na ako."
+          "text": "Kaya oo… hindi ako midlife crisis."
+        },
+        {
+          "character": "bruno",
+          "text": "Hindi ko pa nga naabot ang midlife… pero O.T. na ako."
         }
       ],
-      "sfx": "Music swell"
+      "sfx": "music swell",
+      "on_screen_text": [
+        "HINDI PA MIDLIFE, PERO O.T. NA ☕😩"
+      ]
     },
     {
       "scene_id": 8,
-      "name": "",
-      "location": "",
-      "start_sec": 50,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno itinaas ang cup, tipid na ngiti",
+      "name": "Fixed Outro",
+      "location": "bruno_desk",
+      "start_sec": 61.18,
+      "duration_sec": 2.13,
+      "characters": [
+        "bruno"
+      ],
+      "camera": "closeup_bruno",
+      "action": "Bruno raises his cup, small smile.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "If you know, you know."
         }
       ],
-      "sfx": "Cup tap + outro sting 🎵"
+      "sfx": "cup tap + outro sting",
+      "on_screen_text": [
+        "IF YOU KNOW, YOU KNOW ☕",
+        "Ano'ng promotion mo na walang increase? 👇"
+      ]
     }
   ],
   "on_screen_text": [
     {
-      "start_sec": 0,
-      "text": "ANG BUHAY NI BRUNO ☕"
+      "scene_id": 1,
+      "text": "ANG BUHAY NI BRUNO ☕ · Ep. 1"
     },
     {
-      "start_sec": 3,
+      "scene_id": 2,
       "text": "AKALA KO PROMOTION 😩"
     },
     {
-      "start_sec": 8,
+      "scene_id": 3,
       "text": "HEAD OF EVERYTHING 💼"
     },
     {
-      "start_sec": 8,
+      "scene_id": 3,
       "text": "WALA PERO MAY RECOGNITION 💀"
     },
     {
-      "start_sec": 18,
+      "scene_id": 4,
       "text": "INCREASE: WALA"
     },
     {
-      "start_sec": 18,
+      "scene_id": 4,
       "text": "PROMOTED TO: WALANG DALA 🍼"
     },
     {
-      "start_sec": 28,
-      "text": "RECOGNITION = CD, HINDI CASH 💿"
+      "scene_id": 5,
+      "text": "FOR ACCEPTING EXTRA WORK WITHOUT COMPLAINING"
     },
     {
-      "start_sec": 28,
+      "scene_id": 5,
       "text": "BASAG ANG FRAME, BUO ANG PAGOD 😩"
     },
     {
-      "start_sec": 38,
+      "scene_id": 6,
       "text": "PROMOTED: PLANT CARETAKER 🌱"
     },
     {
-      "start_sec": 38,
+      "scene_id": 6,
       "text": "PLANT: MAY TUBIG. AKO: MAY O.T. 💧"
     },
     {
-      "start_sec": 45,
+      "scene_id": 7,
       "text": "HINDI PA MIDLIFE, PERO O.T. NA ☕😩"
     },
     {
-      "start_sec": 50,
+      "scene_id": 8,
       "text": "IF YOU KNOW, YOU KNOW ☕"
     },
     {
-      "start_sec": 50,
-      "text": "Ano'ng promotion mo na walang increase? 👇 COMMENT"
+      "scene_id": 8,
+      "text": "Ano'ng promotion mo na walang increase? 👇"
     }
-  ]
+  ],
+  "notes": "Nanay is text only (phone). Dialogue split by speaker from the script; the script file stays the source for the jokes."
 }

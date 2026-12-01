@@ -1,0 +1,545 @@
+{
+  "character": "ms-leng",
+  "version": "puppet_v001",
+  "design_source": "Ms. Leng, early 30s: shoulder-length black hair with bangs, lilac cardigan over a white blouse, lanyard + ID, sticky notes",
+  "svg": "ms-leng-puppet.svg",
+  "view": "front",
+  "units": "character space; feet on y=500, head top about y=-200",
+  "pivots": {
+    "root": [
+      0,
+      500
+    ],
+    "torso": [
+      0,
+      210
+    ],
+    "head": [
+      0,
+      8
+    ]
+  },
+  "eyes": {
+    "lookRange": [
+      6,
+      4
+    ]
+  },
+  "expressions": [
+    "neutral",
+    "deadpan",
+    "happy",
+    "excited",
+    "confident",
+    "thinking",
+    "surprised",
+    "worried",
+    "annoyed",
+    "sad",
+    "kilig"
+  ],
+  "visemes": {
+    "X": "rest",
+    "A": "open",
+    "E": "wide",
+    "O": "round",
+    "U": "small round",
+    "M": "closed",
+    "F": "lip tuck"
+  },
+  "arms_help": "Each arm is [shoulder, elbow, hand]. l/r = screen sides. hand: open | fist | point | thumb. Cup poses keep elbow - shoulder = 82.",
+  "poses": {
+    "idle": {
+      "arms": {
+        "r": [
+          8,
+          6,
+          "open"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 0,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      }
+    },
+    "cup": {
+      "arms": {
+        "r": [
+          12,
+          94,
+          "fist"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 0,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      },
+      "props": {
+        "cup": true
+      }
+    },
+    "cup-tired": {
+      "arms": {
+        "r": [
+          6,
+          88,
+          "fist"
+        ],
+        "l": [
+          4,
+          4,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 5,
+        "dy": 8
+      },
+      "torso": {
+        "lean": 3,
+        "slump": 0.03
+      },
+      "props": {
+        "cup": true
+      }
+    },
+    "sip": {
+      "arms": {
+        "r": [
+          40,
+          122,
+          "fist"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": -4,
+        "dy": 0
+      },
+      "torso": {
+        "lean": -1,
+        "slump": 0
+      },
+      "props": {
+        "cup": true
+      }
+    },
+    "raise-cup": {
+      "arms": {
+        "r": [
+          108,
+          190,
+          "fist"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 4,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 2,
+        "slump": 0
+      },
+      "props": {
+        "cup": true
+      }
+    },
+    "cup-shrug": {
+      "arms": {
+        "r": [
+          12,
+          94,
+          "fist"
+        ],
+        "l": [
+          55,
+          -70,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 7,
+        "dy": 2
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      },
+      "props": {
+        "cup": true
+      }
+    },
+    "collar": {
+      "arms": {
+        "r": [
+          12,
+          94,
+          "fist"
+        ],
+        "l": [
+          14,
+          152,
+          "fist"
+        ]
+      },
+      "head": {
+        "tilt": 6,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      },
+      "props": {
+        "cup": true
+      }
+    },
+    "lanyard": {
+      "arms": {
+        "r": [
+          12,
+          94,
+          "fist"
+        ],
+        "l": [
+          20,
+          100,
+          "fist"
+        ]
+      },
+      "head": {
+        "tilt": -3,
+        "dy": 4
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      },
+      "props": {
+        "cup": true
+      }
+    },
+    "point": {
+      "arms": {
+        "r": [
+          118,
+          -22,
+          "point"
+        ],
+        "l": [
+          8,
+          8,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 5,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 3,
+        "slump": 0
+      }
+    },
+    "point-l": {
+      "arms": {
+        "r": [
+          8,
+          8,
+          "open"
+        ],
+        "l": [
+          118,
+          -22,
+          "point"
+        ]
+      },
+      "head": {
+        "tilt": -5,
+        "dy": 0
+      },
+      "torso": {
+        "lean": -3,
+        "slump": 0
+      }
+    },
+    "present": {
+      "arms": {
+        "r": [
+          24,
+          92,
+          "fist"
+        ],
+        "l": [
+          100,
+          -30,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": -4,
+        "dy": 0
+      },
+      "torso": {
+        "lean": -2,
+        "slump": 0
+      },
+      "props": {
+        "item": true
+      }
+    },
+    "hold": {
+      "arms": {
+        "r": [
+          24,
+          92,
+          "fist"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 6,
+        "dy": 4
+      },
+      "torso": {
+        "lean": 2,
+        "slump": 0
+      },
+      "props": {
+        "item": true
+      }
+    },
+    "phone": {
+      "arms": {
+        "r": [
+          3,
+          85,
+          "fist"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 6,
+        "dy": 6
+      },
+      "torso": {
+        "lean": 2,
+        "slump": 0.01
+      },
+      "props": {
+        "phone": true
+      }
+    },
+    "wave": {
+      "arms": {
+        "r": [
+          130,
+          -60,
+          "open"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 6,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 2,
+        "slump": 0
+      }
+    },
+    "thumbs-up": {
+      "arms": {
+        "r": [
+          30,
+          -150,
+          "thumb"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 4,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      }
+    },
+    "crossed": {
+      "arms": {
+        "r": [
+          20,
+          112,
+          "fist"
+        ],
+        "l": [
+          24,
+          104,
+          "fist"
+        ]
+      },
+      "head": {
+        "tilt": -3,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      }
+    },
+    "think": {
+      "arms": {
+        "r": [
+          8,
+          6,
+          "open"
+        ],
+        "l": [
+          -42,
+          104,
+          "fist"
+        ]
+      },
+      "head": {
+        "tilt": -7,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      }
+    },
+    "shrug": {
+      "arms": {
+        "r": [
+          55,
+          -70,
+          "open"
+        ],
+        "l": [
+          55,
+          -70,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 6,
+        "dy": 2
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      }
+    },
+    "panic": {
+      "arms": {
+        "r": [
+          144,
+          -59,
+          "open"
+        ],
+        "l": [
+          144,
+          -59,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 0,
+        "dy": 4
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0.01
+      }
+    },
+    "celebrate": {
+      "arms": {
+        "r": [
+          150,
+          -25,
+          "fist"
+        ],
+        "l": [
+          150,
+          -25,
+          "fist"
+        ]
+      },
+      "head": {
+        "tilt": 0,
+        "dy": -4
+      },
+      "torso": {
+        "lean": 0,
+        "slump": -0.02
+      }
+    },
+    "defeated": {
+      "arms": {
+        "r": [
+          2,
+          2,
+          "open"
+        ],
+        "l": [
+          2,
+          2,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 4,
+        "dy": 16
+      },
+      "torso": {
+        "lean": 5,
+        "slump": 0.05
+      }
+    }
+  }
+}

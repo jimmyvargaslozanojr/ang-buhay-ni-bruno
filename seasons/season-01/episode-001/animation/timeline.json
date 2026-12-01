@@ -1,0 +1,286 @@
+{
+  "duration": 83.612,
+  "intro": 0,
+  "outro_start": 80.412,
+  "cues": [
+    {
+      "id": "s01e01_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 5.017,
+      "wav": "audio/dialogue/temp/s01e01_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e01_scene02_line01",
+      "character": "bruno",
+      "start": 5.517,
+      "end": 9.68,
+      "wav": "audio/dialogue/temp/s01e01_scene02_line01_bruno.wav",
+      "text": "Akala ko promotion na ako… eh dagdag-trabaho lang pala."
+    },
+    {
+      "id": "s01e01_scene03_line01",
+      "character": "bruno",
+      "start": 10.38,
+      "end": 12.474,
+      "wav": "audio/dialogue/temp/s01e01_scene03_line01_bruno.wav",
+      "text": "Tinawag ako ni Sir Ramos."
+    },
+    {
+      "id": "s01e01_scene03_line02",
+      "character": "sir-ramos",
+      "start": 12.774,
+      "end": 16.025,
+      "wav": "audio/dialogue/temp/s01e01_scene03_line02_sir-ramos.wav",
+      "text": "Congratulations! Ikaw na ang Head of Everything!"
+    },
+    {
+      "id": "s01e01_scene03_line03",
+      "character": "bruno",
+      "start": 16.575,
+      "end": 17.987,
+      "wav": "audio/dialogue/temp/s01e01_scene03_line03_bruno.wav",
+      "text": "Sir, may budget po ba?"
+    },
+    {
+      "id": "s01e01_scene03_line04",
+      "character": "sir-ramos",
+      "start": 18.787,
+      "end": 20.976,
+      "wav": "audio/dialogue/temp/s01e01_scene03_line04_sir-ramos.wav",
+      "text": "Wala… pero may recognition."
+    },
+    {
+      "id": "s01e01_scene03_line05",
+      "character": "bruno",
+      "start": 21.776,
+      "end": 26.476,
+      "wav": "audio/dialogue/temp/s01e01_scene03_line05_bruno.wav",
+      "text": "Dito sa Pinoy opisina, ang recognition ang pambayad sa dagdag-trabaho."
+    },
+    {
+      "id": "s01e01_scene04_line01",
+      "character": "bruno",
+      "start": 27.676,
+      "end": 30.407,
+      "wav": "audio/dialogue/temp/s01e01_scene04_line01_bruno.wav",
+      "text": "Umuwi akong proud. May text si Nanay."
+    },
+    {
+      "id": "s01e01_scene04_line02",
+      "character": "bruno",
+      "start": 32.607,
+      "end": 34.576,
+      "wav": "audio/dialogue/temp/s01e01_scene04_line02_bruno.wav",
+      "text": "Sabi ko, \"Wala, Nanay.\""
+    },
+    {
+      "id": "s01e01_scene05_line01",
+      "character": "bruno",
+      "start": 37.976,
+      "end": 41.394,
+      "wav": "audio/dialogue/temp/s01e01_scene05_line01_bruno.wav",
+      "text": "Kinaumagahan, nasa board na ang pangalan ko."
+    },
+    {
+      "id": "s01e01_scene05_line02",
+      "character": "bruno",
+      "start": 41.794,
+      "end": 45.586,
+      "wav": "audio/dialogue/temp/s01e01_scene05_line02_bruno.wav",
+      "text": "Sa ilalim: \"For accepting extra work without complaining.\""
+    },
+    {
+      "id": "s01e01_scene05_line03",
+      "character": "bruno",
+      "start": 46.386,
+      "end": 47.836,
+      "wav": "audio/dialogue/temp/s01e01_scene05_line03_bruno.wav",
+      "text": "Sinubukan kong i-frame…"
+    },
+    {
+      "id": "s01e01_scene05_line04",
+      "character": "bruno",
+      "start": 49.736,
+      "end": 53.417,
+      "wav": "audio/dialogue/temp/s01e01_scene05_line04_bruno.wav",
+      "text": "Basag ang frame. Pati salamin, ayaw makisabay."
+    },
+    {
+      "id": "s01e01_scene06_line01",
+      "character": "sir-ramos",
+      "start": 54.717,
+      "end": 58.641,
+      "wav": "audio/dialogue/temp/s01e01_scene06_line01_sir-ramos.wav",
+      "text": "Since Head of Everything ka na, ikaw na rin ang mag-aalaga kay Steve."
+    },
+    {
+      "id": "s01e01_scene06_line02",
+      "character": "bruno",
+      "start": 59.241,
+      "end": 62.624,
+      "wav": "audio/dialogue/temp/s01e01_scene06_line02_bruno.wav",
+      "text": "Sir, kahit ang halaman, may tubig araw-araw."
+    },
+    {
+      "id": "s01e01_scene06_line03",
+      "character": "bruno",
+      "start": 63.324,
+      "end": 65.891,
+      "wav": "audio/dialogue/temp/s01e01_scene06_line03_bruno.wav",
+      "text": "Ako? Kahit weekend, O.T. na."
+    },
+    {
+      "id": "s01e01_scene07_line01",
+      "character": "bruno",
+      "start": 67.491,
+      "end": 70.277,
+      "wav": "audio/dialogue/temp/s01e01_scene07_line01_bruno.wav",
+      "text": "Kaya oo… hindi ako midlife crisis."
+    },
+    {
+      "id": "s01e01_scene07_line02",
+      "character": "bruno",
+      "start": 70.777,
+      "end": 74.572,
+      "wav": "audio/dialogue/temp/s01e01_scene07_line02_bruno.wav",
+      "text": "Hindi ko pa nga naabot ang midlife… pero O.T. na ako."
+    },
+    {
+      "id": "s01e01_scene08_line01",
+      "character": "bruno",
+      "start": 75.772,
+      "end": 76.812,
+      "wav": "audio/dialogue/temp/s01e01_scene08_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 8.017,
+      "name": "boing"
+    },
+    {
+      "t": 12.924,
+      "name": "shutter"
+    },
+    {
+      "t": 13.874,
+      "name": "sparkle"
+    },
+    {
+      "t": 18.737,
+      "name": "scratch"
+    },
+    {
+      "t": 27.176,
+      "name": "horn"
+    },
+    {
+      "t": 30.507,
+      "name": "ping"
+    },
+    {
+      "t": 33.107,
+      "name": "pop"
+    },
+    {
+      "t": 35.176,
+      "name": "ping"
+    },
+    {
+      "t": 35.576,
+      "name": "rimshot"
+    },
+    {
+      "t": 37.576,
+      "name": "whoosh"
+    },
+    {
+      "t": 46.186,
+      "name": "whoosh"
+    },
+    {
+      "t": 48.386,
+      "name": "crack"
+    },
+    {
+      "t": 48.836,
+      "name": "trombone"
+    },
+    {
+      "t": 54.217,
+      "name": "whoosh"
+    },
+    {
+      "t": 57.741,
+      "name": "pop"
+    },
+    {
+      "t": 59.441,
+      "name": "water"
+    },
+    {
+      "t": 66.041,
+      "name": "rimshot"
+    },
+    {
+      "t": 75.422,
+      "name": "tap"
+    },
+    {
+      "t": 76.912,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 48.286,
+      "mood": "dip"
+    },
+    {
+      "t": 53.817,
+      "mood": "playful"
+    },
+    {
+      "t": 67.091,
+      "mood": "warm"
+    },
+    {
+      "t": 75.072,
+      "mood": "end"
+    },
+    {
+      "t": 80.412,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 80.412,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

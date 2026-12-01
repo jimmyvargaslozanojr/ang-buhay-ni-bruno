@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Cast Lineup</title>
+<style>
+  html, body { margin: 0; background: #1b2430; font-family: "Segoe UI", Arial; color: #fff; }
+  #grid { display: grid; grid-template-columns: repeat(var(--cols, 8), 1fr); gap: 0; width: 100vw; }
+  .cell { position: relative; height: calc(100vh / var(--rows, 2)); overflow: hidden; border: 1px solid #2c3a4a; box-sizing: border-box; }
+  .cell svg { position: absolute; left: 50%; bottom: 34px; height: calc(100% - 60px); width: auto; transform: translateX(-50%); }
+  .cell b { position: absolute; left: 0; right: 0; bottom: 6px; text-align: center; font: 800 20px "Segoe UI"; color: #cfe; }
+</style></head>
+<body>
+<div id="grid"></div>
+<script type="module">
+// ?cast=a,b,c&row2=expr:pose,expr:pose  -> first row neutral/idle, extra rows per state
+import { loadPuppet } from '/studio/puppet-kit/puppet.js';
+const q = new URLSearchParams(location.search);
+const cast = (q.get('cast') || 'bruno,sir-ramos,ms-leng,kevin').split(',');
+const states = (q.get('states') || 'neutral:idle').split(',').map(s => { const [expression, pose, mouth] = s.split(':'); return { expression, pose, mouth: mouth || 'X' }; });
+const grid = document.getElementById('grid');
+const one = cast.length === 1, cols = one ? Math.min(states.length, 4) : cast.length; grid.style.setProperty('--cols', cols); grid.style.setProperty('--rows', one ? Math.ceil(states.length / cols) : states.length);
+for (const st of states) for (const n of cast) {
+  const cell = document.createElement('div'); cell.className = 'cell'; grid.appendChild(cell);
+  const p = await loadPuppet(cell, `/projects/ang-buhay-ni-bruno/characters/${n}/puppet/`, n);
+  p.apply({ ...st, look: [0.3, 0.1] });
+  const b = document.createElement('b'); b.textContent = `${n} · ${st.expression}/${st.pose}`; cell.appendChild(b);
+}
+window.__ep = { duration: 1, seek() {} }; document.title = 'ready';
+</script>
+</body>
+</html>
