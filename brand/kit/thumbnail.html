@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bruno thumbnail</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #frame { position: relative; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif; color: #fff; }
+  .abs { position: absolute; }
+  .big { color: #FFD66B; -webkit-text-stroke: 20px #1A1210; paint-order: stroke fill; line-height: .92; white-space: nowrap; text-shadow: 0 10px 0 #1A1210; text-align: center; }
+  .sticker { background: #FFF8EC; color: #1A1210; border: 7px solid #1A1210; border-radius: 16px; padding: 4px 20px 8px; white-space: nowrap; box-shadow: 0 8px 0 #1A1210; }
+  .sticker s { text-decoration: none; position: relative; color: #C0392B; }
+  .strike { position: absolute; left: -6%; right: -6%; top: 52%; height: 8px; background: #C0392B; border-radius: 4px; transform: rotate(-6deg); box-shadow: 0 0 0 2px #1A1210; }
+  .ep { background: #C0392B; color: #FFF8EC; border: 6px solid #1A1210; border-radius: 14px; padding: 2px 18px 6px; white-space: nowrap; box-shadow: 0 6px 0 #1A1210; }
+  .vig { inset: 0; background: radial-gradient(90% 80% at 50% 45%, transparent 55%, rgba(26,18,16,.45) 100%); }
+  .guide { position: absolute; border: 4px dashed #FF4FD8; box-sizing: border-box; }
+  .guide span { position: absolute; left: 8px; top: 4px; font: 700 20px Arial; color: #FF4FD8; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script type="module">
+// Episode thumbnail.  ?ep=s01e01  &kind=youtube (1280x720, custom thumbnail) | shorts (1080x1920, Shorts / Reels cover)
+// &guides=1 marks the corner YouTube covers with the video length (youtube) or the feed crop (shorts).
+// Keep the text to two short phrases so it still reads at phone size. No emoji in rendered text (headless Chrome swaps some for odd glyphs).
+import { actor, el } from '/studio/engine.js';
+import { logoSVG } from './brand.js';
+import { steveSVG, officeBackdrop, cubicle } from './props.js';
+
+const q = new URLSearchParams(location.search);
+const kind = q.get('kind') || 'youtube';
+const epKey = q.get('ep') || 's01e01';
+
+// Per episode: big text lines, sticker (strike = red line through the struck word), cast with pose per format.
+const EPISODES = {
+  s01e01: { n: 1, big: ['HEAD OF', 'EVERYTHING'], sticker: { pre: 'BUDGET: ', word: 'MERON', post: ' WALA' },
+    youtube: { big: { cx: 690, top: 46, size: 118, rot: -4 }, sticker: { cx: 690, top: 330, size: 50, rot: 3 }, ep: { left: 36, top: 30, size: 34 } },
+    shorts: { big: { cx: 540, top: 470, size: 150, rot: -4 }, sticker: { cx: 540, top: 820, size: 66, rot: 3 }, ep: { left: 60, top: 70, size: 44 }, logo: { cx: 540, top: 120, w: 520 } },
+    cast: [
+      { name: 'sir-ramos', state: { pose: 'present', expression: 'happy', mouth: 'A', look: [-0.6, 0.1] }, youtube: { x: 1100, y: 1060, k: 1.02 }, shorts: { x: 820, y: 2060, k: 1.3 } },
+      { name: 'bruno', state: { pose: 'cup', expression: 'deadpan', mouth: 'X', look: [0.15, 0.05] }, youtube: { x: 250, y: 1130, k: 1.22 }, shorts: { x: 360, y: 2240, k: 1.62 } },
+    ] },
+};
+const E = EPISODES[epKey], L = E[kind];
+const [W, H] = kind === 'shorts' ? [1080, 1920] : [1280, 720];
+const frame = document.getElementById('frame');
+frame.style.width = W + 'px'; frame.style.height = H + 'px';
+
+frame.insertAdjacentHTML('beforeend', `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${officeBackdrop(W, H, { horizon: kind === 'shorts' ? 0.5 : 0.62, id: 'th' })}
+  ${cubicle(-20, W * 0.28, H * 0.72, H, 'th')}${cubicle(W * 0.72, W + 20, H * 0.72, H, 'th')}
+</svg>`);
+el('div', 'abs vig', frame);
+const cast = el('div', 'abs', frame); cast.style.inset = '0';
+for (const c of E.cast) {
+  const a = await actor(cast, c.name, { anchor: [0, 500] });
+  a.place(c[kind].x, c[kind].y, c[kind].k);
+  a.p.apply({ blink: 0, ...c.state });
+}
+// Steve the office plant peeks in on the Shorts cover (on the 16:9 thumbnail his corner is under YouTube's time badge)
+const sv = { x: 960, y: 1920, k: 1.35 };
+if (kind === 'shorts') frame.insertAdjacentHTML('beforeend', `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g transform="translate(${sv.x} ${sv.y}) scale(${sv.k})">${steveSVG({ id: 'ts' })}</g></svg>`);
+
+function place(node, p) { node.style.fontSize = p.size + 'px'; node.style.top = p.top + 'px'; node.style.transform = `translateX(-50%) rotate(${p.rot || 0}deg)`; node.style.left = p.cx + 'px'; }
+const big = el('div', 'abs big', frame, E.big.join('<br>')); place(big, L.big);
+const st = el('div', 'abs sticker', frame, `${E.sticker.pre}<s>${E.sticker.word}<i class="strike"></i></s>${E.sticker.post}`); place(st, L.sticker);
+const ep = el('div', 'abs ep', frame, `EP. ${E.n}`); ep.style.cssText += `left:${L.ep.left}px;top:${L.ep.top}px;font-size:${L.ep.size}px`;
+if (L.logo) { const lg = el('div', 'abs', frame, logoSVG({ id: 'tl' })); lg.style.cssText += `width:${L.logo.w}px;left:${L.logo.cx - L.logo.w / 2}px;top:${L.logo.top}px;filter:drop-shadow(0 10px 0 rgba(26,18,16,.35))`; }
+else { const lg = el('div', 'abs', frame, logoSVG({ id: 'tl' })); lg.style.cssText += 'width:210px;right:24px;top:18px;filter:drop-shadow(0 6px 0 rgba(26,18,16,.35))'; }
+
+if (q.has('guides')) {
+  const g = kind === 'shorts' ? [{ x: 0, y: 285, w: 1080, h: 1350, label: 'feed crop 4:5' }] : [{ x: 1100, y: 640, w: 170, h: 70, label: 'time' }];
+  for (const b of g) el('div', 'guide', frame, `<span>${b.label}</span>`).setAttribute('style', `left:${b.x}px;top:${b.y}px;width:${b.w}px;height:${b.h}px`);
+}
+window.__ep = { duration: 0, seek() { return true; } };
+await document.fonts.ready;
+document.title = 'ready';
+</script>
+</body>
+</html>

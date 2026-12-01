@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bruno post card</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #frame { position: relative; width: 1080px; height: 1350px; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif; color: #1A1210;
+    background: radial-gradient(110% 70% at 80% 0%, #FFE7B8 0%, #F6EBD9 55%, #EAD7B8 100%); }
+  .abs { position: absolute; }
+  .dots { inset: 0; background-image: radial-gradient(#1A121010 3px, transparent 3px); background-size: 44px 44px; }
+  .kicker { left: 56px; top: 222px; font-size: 32px; letter-spacing: 4px; color: #C0392B; }
+  .head { left: 56px; top: 268px; width: 968px; font-size: 62px; line-height: 1.04; }
+  .head em { font-style: normal; display: block; color: #C0392B; }
+  .memo { left: 70px; top: 500px; width: 940px; box-sizing: border-box; background: #FFFDF7; border: 6px solid #1A1210; border-radius: 18px; padding: 26px 40px 18px;
+    box-shadow: 0 12px 0 #1A1210; transform: rotate(-1.2deg); }
+  .memo h4 { margin: 0 0 6px; font-size: 30px; letter-spacing: 3px; color: #7A5034; display: flex; justify-content: space-between; }
+  .memo h4 small { font: 700 24px "Segoe UI", Arial; letter-spacing: 0; color: #9A8066; }
+  .row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-top: 3px dashed #1A121022; font: 800 36px "Segoe UI", Arial; }
+  .row b { font: 900 34px "Segoe UI Black", "Arial Black"; padding: 2px 18px 4px; border-radius: 10px; border: 4px solid #1A1210; white-space: nowrap; }
+  .row b.y { background: #BFE3A8; } .row b.n { background: #F4B3A8; color: #8E1F14; } .row b.m { background: #FFD66B; }
+  .stamp { right: 92px; top: 492px; font-size: 34px; color: #C0392B; border: 7px solid #C0392B; border-radius: 12px; padding: 2px 18px 6px; transform: rotate(12deg); background: #FFFDF7cc; letter-spacing: 2px; }
+  .bubble { background: #fff; border: 6px solid #1A1210; border-radius: 28px; padding: 12px 26px 16px; font-size: 42px; box-shadow: 0 8px 0 #1A1210; white-space: nowrap; }
+  .bubble::after { content: ""; position: absolute; left: -26px; bottom: 24px; border: 16px solid transparent; border-right: 26px solid #1A1210; }
+  .watch { font-size: 34px; white-space: nowrap; }
+  .watch small { display: block; font: 800 25px "Segoe UI", Arial; color: #7A5034; margin-top: 6px; }
+  .q { font: 800 27px "Segoe UI", Arial; color: #5A3A24; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script type="module">
+// Feed post card (Facebook / Instagram, 1080x1350, 4:5).  ?ep=s01e01
+// A "relatable" card: quote headline + an office memo whose rows are the joke. No emoji in rendered text.
+import { actor, el } from '/studio/engine.js';
+import { logoSVG } from './brand.js';
+
+const CARDS = {
+  s01e01: { n: 1, title: 'Ang Promotion', kicker: 'RELATE KA BA?', head: 'Akala ko promotion na ako…<em>eh dagdag-trabaho lang pala.</em>',
+    memo: { title: 'PROMOTION PACKAGE', note: 'Para kay: Bruno', stamp: 'APPROVED',
+      rows: [['Bagong title', 'HEAD OF EVERYTHING', 'm'], ['Budget', 'WALA', 'n'], ['Increase', 'WALA', 'n'], ['Recognition', 'MERON', 'y'], ['Bonus duty', 'MAG-ALAGA KAY STEVE', 'm']] },
+    bubble: 'If you know, you know.', question: "Ano'ng promotion mo na walang increase?" },
+};
+const C = CARDS[new URLSearchParams(location.search).get('ep') || 's01e01'];
+const frame = document.getElementById('frame');
+el('div', 'abs dots', frame);
+const logo = el('div', 'abs', frame, logoSVG({ id: 'pc' })); logo.style.cssText += 'left:44px;top:30px;width:300px;filter:drop-shadow(0 6px 0 rgba(26,18,16,.25))';
+el('div', 'abs kicker', frame, C.kicker);
+el('div', 'abs head', frame, C.head);
+const M = C.memo;
+el('div', 'abs memo', frame, `<h4>${M.title}</h4><div style="font:700 24px 'Segoe UI',Arial;color:#9A8066;margin:-4px 0 6px">${M.note}</div>` + M.rows.map(([k, v, c]) => `<div class="row"><span>${k}</span><b class="${c}">${v}</b></div>`).join(''));
+el('div', 'abs stamp', frame, M.stamp);
+
+// Bruno bottom-left with his cup; bubble, watch line and the comment question beside him
+const cast = el('div', 'abs', frame); cast.style.inset = '0';
+const a = await actor(cast, 'bruno', { anchor: [0, 500] });
+a.place(175, 1640, 0.78); a.p.apply({ pose: 'raise-cup', expression: 'deadpan', mouth: 'X', blink: 0, look: [0.4, 0] });
+const bub = el('div', 'abs bubble', frame, C.bubble); bub.style.cssText += 'left:350px;top:1070px';
+const w = el('div', 'abs watch', frame, `Panoorin: Ep. ${C.n} "${C.title}"<small>Link sa comments · Ang Buhay ni Bruno</small>`);
+w.style.cssText += `left:356px;top:${bub.offsetTop + bub.offsetHeight + 22}px`;
+const qn = el('div', 'abs q', frame, C.question); qn.style.cssText += `left:356px;top:${w.offsetTop + w.offsetHeight + 14}px`;
+window.__ep = { duration: 0, seek() { return true; } };
+await document.fonts.ready;
+document.title = 'ready';
+</script>
+</body>
+</html>
