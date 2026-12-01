@@ -69,6 +69,7 @@ Si **Bruno**, 32, isang ordinaryong Pinoy 9-to-5 employee na paulit-ulit na "pro
 7. **"Oscar's idea"** → *"Wait, may idea ako!"* tapos palpak ang execution; **chichirya** ang prop. Si Vince ang kadalasang nag-correct. Debut: S5B01.
 8. **"Vince's technically"** → *"Technically…"* / *"Based on the memo…"*; deadpan at sobrang precise. Minsan siya na rin ang napapagod sa sariling explanation. Debut: S5B01.
 9. **Ang barkada** → Bruno (pagod pero may sagot) + Oscar (nagpapasaya) + Vince (may solusyon). *"Noong bata tayo…"* ang shared language nila.
+10. **Pantry politics** → may magtatanong ng *"Sino iboboto ninyo?"*; si Oscar may opinion mula sa campaign jingle, si Vince ang fact-checker, si Bruno kumakain lang at *"Pwede na."* Si Nanay: *"Huwag kang makipag-away sa group chat."* Debut: Bonus "Ang Pulitika sa Pantry."
 
 ---
 
@@ -286,3 +287,34 @@ Bawat episode ay may **isang dedicated comic beat** — hindi lang "magandang pu
 - **"Noong bata tayo…"** — pwedeng mag-open ng flashback joke, pero huwag gawing full flashback episode (short-form pa rin).
 
 **Debut:** [`Season5/Episodes/S5B01_Ang_Barkada.md`](Season5/Episodes/S5B01_Ang_Barkada.md).
+
+---
+
+## 17. Political Humor (safe rules)
+
+Pwede ang **light na usapang pulitika** — pero **non-partisan** at **observational** lang. Ang target ay ang **karanasan ng eleksyon**, hindi ang tao.
+
+**Pwede (safe targets):**
+- Campaign jingle na LSS buong linggo
+- Tarpaulin sa bawat poste, may ngiti pero hindi kilala
+- "Trapo" bilang generic na biro (walang pangalan)
+- Pila, pawis, ballpen na may tali, defective na makina
+- "Ayuda" at election-season fever — basta generic
+- Barangay-level politics: kapitan, SK, clearance, "palista"
+
+**Bawal:**
+- **Tunay na pangalan** ng pulitiko, partido, o kandidato
+- **Endorsement** o partisan attack
+- Historical revisionism, EJK, o anumang trahedya
+- Pambabastos sa grupo, rehiyon, o relihiyon
+- Fake news o maling quote na ipinapataw kay Bruno
+
+**Character roles sa usapan:**
+| Tauhan | Take |
+|---|---|
+| **Oscar** | Opinion mula sa **campaign jingle o hearsay** — *"LSS ako, eh di iboto ko na."* |
+| **Vince** | **Fact-checker** — *"Technically, campaign material 'yon, hindi music."* |
+| **Bruno** | *"Pwede na."* Kumakain lang; minsan may dry na huli. |
+| **Nanay** | Text: *"Huwag kang makipag-away sa group chat. Baka ma-screenshot ka."* |
+
+**Rule:** **1–2 lines lang** sa regular episode; kung buong episode, gawing **standalone bonus** (tulad ng *"Ang Pulitika sa Pantry"*) at lagyan ng disclaimer. Huwag gawing personality ang isang partido — ang joke ay ang **absurdity ng election season**, para sa lahat.

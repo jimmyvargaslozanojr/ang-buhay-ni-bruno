@@ -22,6 +22,8 @@ Gamitin para sa Season 2 (at reusable sa lahat ng episode).
 | **Chichirya / boy bawang** | Oscar's "brain food"; inaalok kahit sa meeting | S5E02, S5B01 |
 | **Planner + highlighter** | Vince's memo; *"Based on the memo…"* | S5E02, S5B01 |
 | **Salamin (Vince)** | Wardrobe; deadpan look | S5B01 |
+| **Generic na tarpaulin / poster** | Election-season satire; **walang tunay na pangalan** | Bonus "Pulitika sa Pantry" |
+| **Ballpen na may tali + indelible ink** | Voting-day detail | Bonus "Pulitika sa Pantry" |
 
 ---
 
@@ -86,6 +88,16 @@ Gamitin para sa Season 2 (at reusable sa lahat ng episode).
 - [ ] "Noong bata tayo… tatlo pa rin" + music swell
 - [ ] Punchline + outro (Oscar at Vince sumaludo sa likod)
 
+### Bonus — Ang Pulitika sa Pantry
+- [ ] Intro: cup tap-tap
+- [ ] Pantry: Oscar may chichirya, biglang "Sino iboboto ninyo?"
+- [ ] Oscar naka-LSS sa campaign jingle; Vince fact-check *(generic jingle lang)*
+- [ ] Kevin + **generic na tarpaulin** (walang tunay na pangalan o mukha)
+- [ ] Ms. Leng: "May kape" = public service
+- [ ] Nanay text: "Baka ma-screenshot ka"
+- [ ] Punchline: "Nag-participate lang ako… sa pantry"
+- [ ] Outro + disclaimer card
+
 ---
 
 ## 3. SFX Library
@@ -104,6 +116,9 @@ Gamitin para sa Season 2 (at reusable sa lahat ng episode).
 | Chichirya crunch | Oscar's snack beat |
 | Tight record scratch | *"Wait, may idea ako!"* → palpak |
 | Highlighter squeak | Vince's memo beat |
+| **Generic campaign jingle sting** | Pulitika bonus; **walang tunay na kanta** |
+| **Vote-counting stamp / ballot rustle** | Election-season satire |
+| **Group-chat ping ×3** | *"Baka ma-screenshot ka"* beat |
 
 ---
 
@@ -114,6 +129,7 @@ Gamitin para sa Season 2 (at reusable sa lahat ng episode).
 - **Mabilisang cuts:** 2–4 sec bawat shot.
 - **Captions sa Tagalog** laging naka-on.
 - **Isang heart lang** sa kilig moments — wholesome, hindi melodrama.
+- **Pulitika:** light, **non-partisan**, observational lang. Kung election topic, maglagay ng **disclaimer card** sa dulo: *"Katha lang ito. Walang tunay na tao, partido, o kandidato ang tinutukoy."*
 - **Palitan ang [question]** sa outro bago i-post.
 
 ---
