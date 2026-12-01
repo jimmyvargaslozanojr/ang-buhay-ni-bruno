@@ -113,6 +113,15 @@ const CARDS = {
   s01b02: { n: 2, label: "Bonus", title: "Ang Pulitika sa Pantry", kicker: 'RELATE KA BA?', head: "Eleksyon sa pantry…<em>\"haha\" lang ako.</em>",
     memo: {"title": "PANTRY MINUTES", "note": "Agenda: kumain lang sana", "stamp": "HAHA", "rows": [["Oscar", "MAY LSS SA JINGLE", "m"], ["Vince", "\"TECHNICALLY…\"", "m"], ["Kevin", "MAY PICTURE NG TARPAULIN", "m"], ["Ms. Leng", "MAY KAPE. WALANG AWAY.", "y"], ["Bruno", "\"HAHA\"", "y"]]},
     bubble: 'If you know, you know.', question: "Sino ang \"Oscar\" sa pantry ninyo?" },
+  // --- Kapihan ni Bruno (long-form podcast). Kicker is the fact-check, not the "relate" line. ---
+  bp01: { n: 1, label: 'Kapihan ni Bruno Ep.', title: 'Kape, Utang, at ₱170K', kicker: 'FACT-CHECK NG BARKADA', head: 'Bubuwisan ang kape?<em>Fact-check muna.</em>',
+    memo: { title: 'FACT-CHECK', note: 'Kapihan ni Bruno · Ep. 1 · Dec 2026', stamp: 'NA-CHECK NA',
+      rows: [['Tax sa kape', 'PATAY NA', 'y'], ['Tax sa asukal ng 3-in-1', 'PINAG-AARALAN PA', 'm'], ['₱170K bawat isa', 'AVERAGE LANG', 'm'], ['Ambagan sa utang', 'SUGGESTION PA LANG', 'm'], ['I-share agad?', 'BASAHIN MUNA', 'n']] },
+    bubble: 'If you know, you know.', question: 'Kung voluntary, mag-aambag ka ba?' },
+  bp02: { n: 2, label: 'Kapihan ni Bruno Ep.', title: 'Sweldo vs. Grocery', kicker: 'FACT-CHECK NG BARKADA', head: 'Pareho ang sweldo…<em>pero bakit kulang na?</em>',
+    bubble: 'If you know, you know.', question: 'Saan mapupunta ang 13th month mo?' },
+  bp03: { n: 3, label: 'Kapihan ni Bruno Ep.', title: 'Saan Napunta ang Buwis?', kicker: 'FACT-CHECK NG BARKADA', head: 'Nakapagpiyansa na…<em>inosente na ba?</em>',
+    bubble: 'If you know, you know.', question: 'May flood control project ba sa lugar ninyo?' },
 };
 
 // Ep. 3 onward: each card picks a style and colour theme so the feed doesn't repeat (Ep. 1-2 keep the memo).
@@ -138,6 +147,12 @@ const STYLES = {
   s01b01: { style: 'chat', theme: { bg: 'linear-gradient(160deg,#D6E6F7,#6FA8DC)', accent: '#1F5F9E' }, bruno: { pose: 'phone', expression: 'deadpan' },
     chat: { name: 'Comments', sub: 'Ang Buhay ni Bruno', av: 'B', color: '#C0392B', msgs: [['Sino si L?? Si Ms. Leng ba talaga?', 0, '@kapeplease'], ['Hindi ko pa alam. Pero may kape, may note, may pangalan.', 1, 'Bruno'], ['Si Steve, promoted. Ikaw, hindi. Masakit?', 0, '@titosaHR']] } },
   s01b02: { style: 'memo', theme: { bg: 'linear-gradient(160deg,#FFF6D8,#F6E3A6)', accent: '#8A5A12' }, bruno: { pose: 'cup', expression: 'deadpan' } },
+  bp01: { style: 'memo', theme: { bg: 'linear-gradient(165deg,#7A4B2A,#2E1C12)', ink: '#FFF8EC', accent: '#FFD66B', sub: '#F2D9BE' }, bruno: { pose: 'raise-cup', expression: 'surprised' } },
+  bp02: { style: 'receipt', theme: { bg: 'linear-gradient(160deg,#E0503F,#8E1F14)', ink: '#FFF8EC', accent: '#FFD66B', sub: '#FFE1DC' }, bruno: { pose: 'cup-tired', expression: 'sad' },
+    receipt: { store: 'GROCERY · PASKO 2026', sub: 'PSA (Oct 2026, Q3) · PD 851', rows: [['INFLATION', '7.8%'], ['BIGAS', '+20.7%'], ['PAGKAIN', '+6.4%'], ['GDP Q3', '2.1%'], ['13TH MONTH', 'DEC 24']], total: ['SWELDO', 'PAREHO', true], ok: 'ABANGAN: NOVEMBER INFLATION' } },
+  bp03: { style: 'vs', theme: { bg: 'linear-gradient(165deg,#2C4A72,#0B1526)', ink: '#FFF8EC', accent: '#FFD66B', sub: '#C9D8F0' }, bruno: { pose: 'think', expression: 'thinking' },
+    vs: { left: { name: 'PIYANSA', color: '#2F7FC9' }, right: { name: 'HATOL', color: '#8A5A36' },
+      rows: [['Ano ito?', 'PANSAMANTALANG PAGLAYA', 'DESISYON NG KORTE'], ['Inosente na?', 'HINDI PA', 'KUNG ABSUWELTO'], ['Guilty na?', 'HINDI', 'KUNG NAHATULAN'], ['Tuloy ang kaso?', 'OO', 'TAPOS ANG PAGLILITIS']] } },
 };
 const KEY = new URLSearchParams(location.search).get('ep') || 's01e01';
 const C = { style: 'memo', ...CARDS[KEY], ...(STYLES[KEY] || {}) };
@@ -176,7 +191,7 @@ if (C.style === 'memo') {
 } else if (C.style === 'receipt') {
   const R = C.receipt;
   el('div', 'abs receipt', frame, `<h4>${R.store}</h4><div class="c">${R.sub}</div><hr>` + R.rows.map(([k, v]) => `<div class="r"><span>${k}</span><span>${v}</span></div>`).join('') +
-    `<hr><div class="r tot"><span>${R.total[0]}</span><span>₱${R.total[1]}</span></div><div class="ok">${R.ok}</div>`);
+    `<hr><div class="r tot"><span>${R.total[0]}</span><span>${R.total[2] ? '' : '₱'}${R.total[1]}</span></div><div class="ok">${R.ok}</div>`);
 } else if (C.style === 'note') {
   const N = C.note;
   el('div', 'abs bignote', frame, `${N.text}<small>${N.by}</small>`);
