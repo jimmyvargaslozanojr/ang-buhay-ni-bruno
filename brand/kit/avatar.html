@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bruno avatar</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #frame { position: relative; width: 800px; height: 800px; overflow: hidden; }
+  .abs { position: absolute; }
+  .guide { position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 800px rgba(0,0,0,.65); border: 4px dashed #FF4FD8; box-sizing: border-box; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script type="module">
+// YouTube / Facebook profile picture: 800x800 PNG, shown as a circle (as small as 98 px).
+// Keep everything important inside the circle; the corners are cut off.  ?guides=1 shows the circle crop.
+// ?expr=deadpan|kilig|happy  &pose=cup|sip|raise-cup  &y= &k=  to try variations.
+import { actor, el } from '/studio/engine.js';
+const q = new URLSearchParams(location.search);
+const frame = document.getElementById('frame');
+// golden-hour office window behind Bruno, same palette as the banner and episodes
+const blds = [[0, 330, 120], [110, 250, 90], [190, 300, 130], [310, 210, 80], [380, 280, 120], [490, 230, 100], [580, 300, 110], [680, 240, 130]];
+frame.insertAdjacentHTML('beforeend', `<svg class="abs" style="left:0;top:0" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6B26B"/><stop offset="0.6" stop-color="#F9D58B"/><stop offset="1" stop-color="#FCE6B5"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <circle cx="610" cy="300" r="90" fill="#FFF3C9" opacity="0.8"/>
+  ${blds.map(([x, top, w]) => `<rect x="${x}" y="${top}" width="${w}" height="${800 - top}" fill="#8E6A8C" opacity="0.55"/>` +
+    [...Array(6)].map((_, r) => [...Array(Math.floor(w / 34))].map((_, c) => `<rect x="${x + 12 + c * 34}" y="${top + 20 + r * 44}" width="16" height="22" fill="#FFE29A" opacity="${(r + c + x) % 3 ? 0.55 : 0.15}"/>`).join('')).join('')).join('')}
+  <path d="M 0 560 H 800" stroke="#D9C9B0" stroke-width="16"/><rect x="0" y="568" width="800" height="232" fill="#E9DCC6"/>
+  <rect x="0" y="600" width="800" height="200" fill="#5B8DB8"/>
+  ${[0, 1, 2, 3].map(i => `<path d="M ${i * 230} 0 V 560" stroke="#D9C9B0" stroke-width="16"/>`).join('')}
+</svg>`);
+const cast = el('div', 'abs', frame); cast.style.inset = '0';
+const bruno = await actor(cast, 'bruno', { anchor: [0, 500] });
+bruno.place(400, +(q.get('y') || 1180), +(q.get('k') || 1.75));
+bruno.p.apply({ pose: q.get('pose') || 'cup', expression: q.get('expr') || 'deadpan', mouth: 'X', blink: 0, look: [0, 0.05] });
+if (q.has('guides')) el('div', 'guide', frame);
+window.__ep = { duration: 0, seek() { return true; } };
+document.title = 'ready';
+</script>
+</body>
+</html>

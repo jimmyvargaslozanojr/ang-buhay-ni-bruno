@@ -4,7 +4,7 @@
   "episode": 10,
   "type": "episode",
   "title": "Ang Evaluation",
-  "duration": 55,
+  "duration": 52,
   "format": "9:16",
   "resolution": "1080x1920",
   "fps": 30,
@@ -16,189 +16,272 @@
     "ms-leng",
     "steve"
   ],
-  "locations": [],
+  "locations": [
+    "bruno_desk",
+    "office"
+  ],
   "arc": "Finale / reflection",
   "outro_question": "Ano'ng self-rating ninyo sa work ninyo ngayong taon?",
-  "status": "script",
+  "status": "animation",
   "script": "script/episode-010-script.md",
   "scenes": [
     {
       "scene_id": 1,
-      "name": "",
-      "location": "",
-      "start_sec": 0,
-      "duration_sec": 3,
-      "characters": [],
-      "camera": "",
-      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "name": "Fixed Intro",
+      "location": "bruno_desk",
+      "start_sec": 0.0,
+      "duration_sec": 3.36,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno fixes his lanyard, taps his coffee cup twice, looks at camera. Logo title card.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
         }
       ],
-      "sfx": "2 taps sa cup + \"da-da\" sting"
+      "sfx": "2 cup taps + \"da-da\" sting",
+      "on_screen_text": [
+        "ANG BUHAY NI BRUNO · Ep. 10"
+      ]
     },
     {
       "scene_id": 2,
-      "name": "",
-      "location": "",
-      "start_sec": 3,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno, evaluation form, deadpan",
+      "name": "Rate Yourself",
+      "location": "bruno_desk",
+      "start_sec": 3.36,
+      "duration_sec": 8.68,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno with the evaluation form, deadpan.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Evaluation day. Sabi ni Sir Ramos, 'Rate yourself.' Sabi ko, 'Exceeds expectations.' Sarili kong expectations. Parang report card ng elementary — sarili ko ang nagbigay ng grade."
+          "text": "Evaluation day. Sabi ni Sir Ramos, \"Rate yourself.\""
+        },
+        {
+          "character": "bruno",
+          "text": "Sinulat ko: \"Exceeds expectations.\" Sarili kong expectations."
         }
       ],
-      "sfx": "Light sting"
+      "sfx": "light sting",
+      "on_screen_text": [
+        "EXCEEDS (SARILI) 📈😅"
+      ]
     },
     {
       "scene_id": 3,
-      "name": "",
-      "location": "",
-      "start_sec": 8,
-      "duration_sec": 10,
-      "characters": [],
-      "camera": "",
-      "action": "Kevin summing sa form; isinulat ang sariling rating, ikina-blush",
+      "name": "Head of Exceeds",
+      "location": "bruno_desk",
+      "start_sec": 12.04,
+      "duration_sec": 14.76,
+      "characters": [
+        "bruno",
+        "kevin"
+      ],
+      "action": "Kevin writes his own rating, proud.",
       "dialogue": [
         {
+          "character": "kevin",
+          "text": "Bruno, ang taas ng rating mo!"
+        },
+        {
           "character": "bruno",
-          "text": "Kevin: 'Bruno, ang taas ng rating mo!' Sabi ko, 'Sa sarili lang, Kevin. Kay Sir, \"meets.\"' Kevin: 'Pwede ba 'ko ring i-self-rate?' 'Sige.' 'Exceeds din.' 'Kevin, ikaw nga Head of Staplers.' 'Eh di Head of Exceeds.'"
+          "text": "Sa sarili lang, Kevin. Kay Sir, \"meets\" lang."
+        },
+        {
+          "character": "kevin",
+          "text": "Pwede rin ba akong mag-self-rate? Exceeds din!"
+        },
+        {
+          "character": "bruno",
+          "text": "Kevin, Head of Stapler ka lang."
+        },
+        {
+          "character": "kevin",
+          "text": "Eh di Head of Exceeds!"
         }
       ],
-      "sfx": "Rimshot ×2 🥁🥁"
+      "sfx": "rimshot x2",
+      "on_screen_text": [
+        "SA SARILI LANG 🙋",
+        "HEAD OF EXCEEDS 📈😂"
+      ]
     },
     {
       "scene_id": 4,
-      "name": "",
-      "location": "",
-      "start_sec": 18,
-      "duration_sec": 8,
-      "characters": [],
-      "camera": "",
-      "action": "Sir Ramos, deadpan",
+      "name": "Recognition",
+      "location": "office",
+      "start_sec": 26.8,
+      "duration_sec": 7.37,
+      "characters": [
+        "bruno",
+        "sir-ramos"
+      ],
+      "action": "Sir Ramos, deadpan.",
       "dialogue": [
         {
+          "character": "sir-ramos",
+          "text": "Bruno, ang rating mo: Recognition."
+        },
+        {
           "character": "bruno",
-          "text": "Sir Ramos: 'Bruno, rating mo: Recognition.' Sabi ko, 'Sir, hindi po 'yan rating.' Sabi niya, 'Pero may certificate.'"
+          "text": "Sir, hindi po rating 'yan."
+        },
+        {
+          "character": "sir-ramos",
+          "text": "Pero may certificate!"
         }
       ],
-      "sfx": "Record scratch"
+      "sfx": "record scratch",
+      "on_screen_text": [
+        "RATING: RECOGNITION 💀"
+      ]
     },
     {
       "scene_id": 5,
-      "name": "",
-      "location": "",
-      "start_sec": 26,
-      "duration_sec": 8,
-      "characters": [],
-      "camera": "",
-      "action": "Ms. Leng, folder, ngiti",
+      "name": "Please Don't Leave",
+      "location": "office",
+      "start_sec": 34.17,
+      "duration_sec": 5.95,
+      "characters": [
+        "bruno",
+        "ms-leng"
+      ],
+      "action": "Ms. Leng with a folder, smiling.",
       "dialogue": [
         {
+          "character": "ms-leng",
+          "text": "Bruno, may note sa file mo."
+        },
+        {
           "character": "bruno",
-          "text": "Ms. Leng: 'Bruno, may note sa file mo.' Sabi ko, 'Anong note?' Sabi niya, \"'Please don't leave.'\""
+          "text": "Anong note?"
+        },
+        {
+          "character": "ms-leng",
+          "text": "\"Please don't leave.\""
         }
       ],
-      "sfx": "Sparkle + 1 heart 💗"
+      "sfx": "sparkle + heart",
+      "on_screen_text": [
+        "'PLEASE DON'T LEAVE' 💌"
+      ]
     },
     {
       "scene_id": 6,
-      "name": "",
-      "location": "",
-      "start_sec": 34,
-      "duration_sec": 9,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno hinila ang kwelyo; Kevin nakatitig",
+      "name": "Hindi Na Kape",
+      "location": "office",
+      "start_sec": 40.12,
+      "duration_sec": 4.46,
+      "characters": [
+        "bruno",
+        "kevin",
+        "ms-leng"
+      ],
+      "action": "Bruno tugs his collar; Kevin stares.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Sabi ko, 'Mainit lang ang kape.' Kevin: 'Bruno, hindi na kape 'yan.'"
+          "text": "Mainit lang ang kape."
+        },
+        {
+          "character": "kevin",
+          "text": "Bruno… hindi na kape 'yan."
         }
       ],
-      "sfx": "Soft music"
+      "sfx": "soft music",
+      "on_screen_text": [
+        "HINDI NA KAPE 😳💗"
+      ]
     },
     {
       "scene_id": 7,
-      "name": "",
-      "location": "",
-      "start_sec": 43,
-      "duration_sec": 7,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno to camera, tipid na ngiti",
+      "name": "Note sa File",
+      "location": "bruno_desk",
+      "start_sec": 44.58,
+      "duration_sec": 5.25,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno to camera, small smile.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "Hindi ako na-promote. Hindi ako na-increase. Pero may note sa file ko."
         }
       ],
-      "sfx": "Music swell"
+      "sfx": "music swell",
+      "on_screen_text": [
+        "MAY NOTE SA FILE KO 📁💗"
+      ]
     },
     {
       "scene_id": 8,
-      "name": "",
-      "location": "",
-      "start_sec": 50,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno itinaas ang cup, shrug",
+      "name": "Fixed Outro",
+      "location": "bruno_desk",
+      "start_sec": 49.83,
+      "duration_sec": 2.13,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno raises his cup, small smile.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "If you know, you know."
         }
       ],
-      "sfx": "Cup tap + outro sting 🎵"
+      "sfx": "cup tap + outro sting",
+      "on_screen_text": [
+        "IF YOU KNOW, YOU KNOW",
+        "Ano'ng self-rating ninyo sa trabaho ngayong taon? 👇"
+      ]
     }
   ],
   "on_screen_text": [
     {
-      "start_sec": 0,
-      "text": "ANG BUHAY NI BRUNO ☕"
+      "scene_id": 1,
+      "text": "ANG BUHAY NI BRUNO · Ep. 10"
     },
     {
-      "start_sec": 3,
+      "scene_id": 2,
       "text": "EXCEEDS (SARILI) 📈😅"
     },
     {
-      "start_sec": 8,
-      "text": "SA SARILI LANG 🙋‍♂️"
+      "scene_id": 3,
+      "text": "SA SARILI LANG 🙋"
     },
     {
-      "start_sec": 8,
+      "scene_id": 3,
       "text": "HEAD OF EXCEEDS 📈😂"
     },
     {
-      "start_sec": 18,
-      "text": "RATING: RECOGNITION 💿"
+      "scene_id": 4,
+      "text": "RATING: RECOGNITION 💀"
     },
     {
-      "start_sec": 26,
+      "scene_id": 5,
       "text": "'PLEASE DON'T LEAVE' 💌"
     },
     {
-      "start_sec": 34,
+      "scene_id": 6,
       "text": "HINDI NA KAPE 😳💗"
     },
     {
-      "start_sec": 43,
+      "scene_id": 7,
       "text": "MAY NOTE SA FILE KO 📁💗"
     },
     {
-      "start_sec": 50,
-      "text": "IF YOU KNOW, YOU KNOW ☕"
+      "scene_id": 8,
+      "text": "IF YOU KNOW, YOU KNOW"
     },
     {
-      "start_sec": 50,
-      "text": "Ano'ng self-rating ninyo sa work ninyo ngayong taon? 👇 COMMENT"
+      "scene_id": 8,
+      "text": "Ano'ng self-rating ninyo sa trabaho ngayong taon? 👇"
     }
-  ]
+  ],
+  "notes": "Dialogue split by speaker from the script (typos fixed, Nanay text-only); the script file stays the source for the jokes."
 }

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Ang Buhay ni Bruno S01E10 · Ang Evaluation</title></head>
+<body>
+<script type="module">
+import { createEpisode, camTrack, ease, prog, track } from '../../../../brand/kit/episode-kit.js';
+
+const K = await createEpisode({ code: 's01e10', set: 'desk' });
+const { id } = K;
+const S = K.scheduler();
+
+const a1 = S.say(id(1, 1), { pre: 1.0 });
+const T2 = S.t + 0.1;
+const b1 = S.say(id(2, 1), { pre: 1.2 });                 // Evaluation day. "Rate yourself."
+const b2 = S.say(id(2, 2), { pre: 0.5 });                 // "Exceeds expectations." Sarili kong expectations.
+const T3 = S.t + 0.5;
+const c1 = S.say(id(3, 1), { pre: 0.9 });                 // Kevin: ang taas ng rating mo!
+const c2 = S.say(id(3, 2), { pre: 0.3 });                 // Kay Sir, "meets" lang.
+const c3 = S.say(id(3, 3), { pre: 0.4 });                 // Kevin: Exceeds din!
+const c4 = S.say(id(3, 4), { pre: 0.3 });                 // Head of Stapler ka lang.
+const c5 = S.say(id(3, 5), { pre: 0.3 });                 // Eh di Head of Exceeds!
+const T4 = S.t + 0.6;
+const d1 = S.say(id(4, 1), { pre: 1.2 });                 // Ramos: Recognition.
+const d2 = S.say(id(4, 2), { pre: 0.4 });                 // hindi po rating 'yan.
+const d3 = S.say(id(4, 3), { pre: 0.4 });                 // Pero may certificate!
+const T5 = S.t + 0.6;
+const e1 = S.say(id(5, 1), { pre: 1.1 });                 // Leng: may note sa file mo.
+const e2 = S.say(id(5, 2), { pre: 0.3 });                 // Anong note?
+const e3 = S.say(id(5, 3), { pre: 0.9 });                 // "Please don't leave."
+const T6 = S.t + 0.3;
+const f1 = S.say(id(6, 1), { pre: 0.8 });                 // Mainit lang ang kape.
+const f2 = S.say(id(6, 2), { pre: 0.4 });                 // Kevin: hindi na kape 'yan.
+const T7 = S.t + 0.9;
+const g1 = S.say(id(7, 1), { pre: 0.9 });
+const T8 = S.t + 0.3;
+const h1 = S.say(id(8, 1), { pre: 0.9 });
+const END = h1.end + 3.0;
+
+const bruno = await K.cast('bruno');
+const kevin = await K.cast('kevin');
+const ramos = await K.cast('sir-ramos');
+const leng = await K.cast('ms-leng');
+const sceneAt = t => (t > T4 - 0.05 && t < T7 ? 'office' : 'desk');
+
+K.pop('EVALUATION DAY 📋', 'note', T2 + 0.2, b1.end - T2, 230);
+K.pop('SELF-RATING: EXCEEDS ✅', 'green', c1.start + 0.3, c1.end - c1.start + 0.2, 230);
+K.pop('KAY SIR: MEETS 😐', 'note', c2.start + 0.8, c2.end - c2.start, 230);
+K.pop('HEAD OF EXCEEDS 📎👑', 'note', c5.start + 0.4, c5.end - c5.start + 0.5, 230);
+K.pop('RATING: RECOGNITION 🏅', 'note', d1.start + 0.8, d2.end - d1.start - 0.6, 230);
+K.pop('HINDI NA KAPE \'YAN 😳', 'red', f2.start + 0.5, f2.end - f2.start + 0.4, 230);
+K.pop('NOTE SA FILE KO 💗', 'note', g1.start + 3.4, g1.end - g1.start - 3.0, 240);
+K.show(K.sticky('IF YOU KNOW, YOU KNOW.', 230), h1.start + 0.2, END, { anim: 'drop', rot: -2 });
+K.show(K.sticky('Ano\'ng self-rating ninyo<br>ngayong taon? 👇', 1180, 'cta'), h1.end + 0.5, END, { anim: 'drop', rot: 2 });
+
+// the evaluation form (screen-space insert)
+const form = K.overlay('', `<div style="width:640px;background:#FFF;border:7px solid #1A1210;border-radius:18px;padding:30px 36px;font:700 30px Arial;color:#1A1210;box-shadow:0 10px 0 #0003">
+  <div style="font:900 40px 'Arial Black';text-align:center;margin-bottom:6px">PERFORMANCE EVALUATION</div>
+  <div style="text-align:center;color:#777;font-size:24px;margin-bottom:22px">Employee: Bruno · Self-rating</div>
+  ${['Exceeds expectations', 'Meets expectations', 'Needs improvement'].map((r, i) => `<div style="display:flex;align-items:center;gap:20px;margin:16px 0"><div style="width:52px;height:52px;border:5px solid #1A1210;border-radius:8px;display:grid;place-items:center;font:900 44px Arial;color:#27AE60">${i === 0 ? '<span class=chk>✓</span>' : ''}</div>${r}</div>`).join('')}
+  <div class="scrawl" style="margin-top:20px;font:italic 700 30px 'Comic Sans MS',cursive;color:#2F7DD1;transform:rotate(-3deg)">(sarili kong expectations)</div></div>`, 'insert');
+form.style.cssText += 'position:absolute;left:0;right:0;top:420px;display:flex;justify-content:center';
+K.show(form, b2.start - 0.2, b2.end + 0.5, { anim: 'pop' });
+const chk = form.querySelector('.chk'), scrawl = form.querySelector('.scrawl');
+// Ms. Leng's file with the note
+const file = K.overlay('', `<svg width="520" height="420" viewBox="0 0 520 420"><path d="M 20 60 h 170 l 30 -36 h 280 v 380 h -480 Z" fill="#E8B04A" stroke="#1A1210" stroke-width="8"/>
+  <text x="60" y="140" font-family="Arial Black" font-size="34" fill="#7A4A10">FILE: BRUNO</text>
+  <g transform="rotate(-5 300 280)"><rect x="170" y="180" width="270" height="200" fill="#FFE27A" stroke="#1A1210" stroke-width="6"/>
+  <text x="305" y="265" text-anchor="middle" font-family="Arial Black" font-size="32" fill="#1A1210">Please</text><text x="305" y="310" text-anchor="middle" font-family="Arial Black" font-size="32" fill="#1A1210">don't leave.</text>
+  <text x="305" y="355" text-anchor="middle" font-size="34">💗</text></g></svg>`, 'insert');
+file.style.cssText += 'position:absolute;left:0;right:0;top:360px;display:flex;justify-content:center';
+K.show(file, e3.start - 0.2, e3.end + 0.9, { anim: 'pop' });
+// certificate
+const cert = K.overlay('', `<svg width="560" height="380" viewBox="0 0 560 380"><rect x="10" y="10" width="540" height="360" rx="12" fill="#FFF8E6" stroke="#C49A2A" stroke-width="14"/>
+  <text x="280" y="110" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="44" fill="#1A1210" textLength="420" lengthAdjust="spacingAndGlyphs">CERTIFICATE</text>
+  <text x="280" y="160" text-anchor="middle" font-family="Georgia" font-style="italic" font-size="28" fill="#555">of Recognition</text>
+  <text x="280" y="236" text-anchor="middle" font-family="Arial Black" font-size="40" fill="#C0392B">BRUNO</text>
+  <text x="280" y="290" text-anchor="middle" font-family="Arial" font-size="22" fill="#555">for being there. lagi.</text>
+  <circle cx="470" cy="300" r="40" fill="#E74C3C" stroke="#1A1210" stroke-width="5"/><text x="470" y="312" text-anchor="middle" font-size="34">🏅</text></svg>`, 'insert');
+cert.style.cssText += 'position:absolute;left:0;right:0;top:420px;display:flex;justify-content:center';
+K.show(cert, d3.start + 0.2, d3.end + 0.6, { anim: 'pop' });
+
+const keys = {
+  bruno: [{ t: 0, expr: 'deadpan', pose: 'lanyard', look: [0, 0.1] }, { t: 0.7, expr: 'deadpan', pose: 'cup', look: [0, 0.1] }],
+  kevin: [{ t: 0, expr: 'excited', pose: 'point', look: [-0.6, 0] }],
+  'sir-ramos': [{ t: 0, expr: 'neutral', pose: 'hold', look: [-0.6, 0] }],
+  'ms-leng': [{ t: 0, expr: 'happy', pose: 'hold', look: [-0.6, 0] }],
+};
+const dir = [
+  ['bruno', a1, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', b1, 'neutral', 'hold', [0, 0.3]],
+  ['bruno', b2, 'confident', 'hold', [0, 0.1]],
+  ['kevin', c1, 'excited', 'point', [-0.6, 0]],
+  ['bruno', c1, 'neutral', 'cup', [0.6, 0]],
+  ['bruno', c2, 'deadpan', 'cup-shrug', [0.6, 0]],
+  ['kevin', c3, 'excited', 'celebrate', [-0.6, 0]],
+  ['bruno', c3, 'deadpan', 'cup', [0.6, 0]],
+  ['bruno', c4, 'deadpan', 'cup', [0.6, 0]],
+  ['kevin', c4, 'worried', 'hold', [-0.6, 0]],
+  ['kevin', c5, 'confident', 'thumbs-up', [-0.6, 0]],
+  ['bruno', c5, 'sad', 'cup-tired', [0.3, 0.2]],
+  ['sir-ramos', d1, 'neutral', 'hold', [-0.6, 0]],
+  ['bruno', d1, 'neutral', 'idle', [0.6, 0]],
+  ['bruno', d2, 'deadpan', 'shrug', [0.6, 0]],
+  ['sir-ramos', d3, 'happy', 'thumbs-up', [-0.6, 0]],
+  ['bruno', d3, 'sad', 'idle', [0.6, 0.2]],
+  ['ms-leng', e1, 'happy', 'hold', [-0.6, 0]],
+  ['bruno', e1, 'surprised', 'idle', [0.6, 0]],
+  ['bruno', e2, 'thinking', 'idle', [0.6, 0]],
+  ['ms-leng', e3, 'kilig', 'hold', [-0.6, 0.2]],
+  ['bruno', f1, 'kilig', 'collar', [0.6, 0]],
+  ['kevin', f2, 'surprised', 'point', [0.8, -0.2]],
+  ['bruno', f2, 'kilig', 'collar', [-0.6, 0.3]],
+  ['bruno', g1, 'kilig', 'cup', [0, 0.1]],
+  ['bruno', h1, 'confident', 'raise-cup', [0, 0]],
+];
+keys['sir-ramos'].push({ t: d3.end + 0.3, expr: 'happy', pose: 'wave', look: [-0.6, 0] });
+keys['ms-leng'].push({ t: f1.start, expr: 'kilig', pose: 'wave', look: [-0.6, 0] });
+keys.bruno.push({ t: h1.end + 0.3, expr: 'happy', pose: 'raise-cup', look: [0, 0] });
+
+const OFF = [0, 0, 1, 0];
+const kevinIn = track([{ t: c1.start - 0.8, v: 1400 }, { t: c1.start - 0.1, v: 750, e: 'out' }, { t: c5.end + 0.4, v: 750 }, { t: c5.end + 1.0, v: 1400, e: 'in' }]);
+const kevinUp = track([{ t: f2.start - 0.6, v: 2300 }, { t: f2.start - 0.1, v: 1800, e: 'back' }]);
+const brunoPos = t => (sceneAt(t) === 'office' ? [330, 1820, 1.3] : [430, 1900, 1.45]);
+const kevinPos = t => (t > c1.start - 0.8 && t < c5.end + 1.0 ? [kevinIn(t), 1915, 1.38] : t > f2.start - 0.6 && t < T7 ? [110, kevinUp(t), 1.15] : OFF);
+const ramosPos = t => (sceneAt(t) === 'office' && t < T5 ? [770, 1820, 1.32] : OFF);
+const lengPos = t => (sceneAt(t) === 'office' && t >= T5 ? [770, 1825, 1.3] : OFF);
+
+const cam = camTrack([
+  { t: 0, v: [470, 1040, 1.75] }, { t: a1.end, v: [470, 1080, 1.6] },
+  { t: T2, v: [440, 1090, 1.65], cut: true }, { t: b2.start, v: [440, 1100, 1.4], cut: true }, { t: b2.end + 0.5, v: [440, 1090, 1.6] },
+  { t: T3, v: [580, 1150, 1.2], cut: true }, { t: c2.start, v: [430, 1090, 1.7], cut: true }, { t: c3.start, v: [770, 1110, 1.65], cut: true }, { t: c4.start, v: [430, 1090, 1.75], cut: true }, { t: c5.start, v: [770, 1110, 1.7], cut: true },
+  { t: T4, v: [550, 1080, 1.15], cut: true }, { t: d1.start, v: [770, 1030, 1.6], cut: true }, { t: d2.start, v: [330, 1020, 1.65], cut: true }, { t: d3.start, v: [550, 1080, 1.2], cut: true },
+  { t: T5, v: [550, 1080, 1.15], cut: true }, { t: e1.start, v: [770, 1030, 1.6], cut: true }, { t: e2.start, v: [330, 1020, 1.7], cut: true }, { t: e3.start - 0.2, v: [550, 1080, 1.2], cut: true },
+  { t: T6, v: [330, 1020, 1.8], cut: true }, { t: f2.start - 0.6, v: [260, 1060, 1.45], cut: true }, { t: f2.end + 0.3, v: [260, 1060, 1.55] },
+  { t: T7, v: [470, 1080, 1.55], cut: true }, { t: g1.end, v: [470, 1050, 1.8] },
+  { t: T8, v: [470, 1120, 1.4], cut: true }, { t: END, v: [470, 1150, 1.3] },
+]);
+
+const sfx = [
+  { t: 0.3, name: 'tap' }, { t: 0.75, name: 'dada' }, { t: 0.25, name: 'sparkle' },
+  { t: T2 + 0.2, name: 'pop' }, { t: b2.start - 0.2, name: 'pop' }, { t: b2.start + 0.9, name: 'scratch' },
+  { t: c1.start - 0.7, name: 'whoosh' }, { t: c3.start + 0.3, name: 'chunk' }, { t: c5.end + 0.1, name: 'rimshot' },
+  { t: T4 + 0.05, name: 'whoosh' }, { t: d3.start + 0.2, name: 'sparkle' }, { t: d3.end + 0.1, name: 'rimshot' },
+  { t: e3.start - 0.2, name: 'pop' }, { t: e3.start + 0.4, name: 'sparkle' },
+  { t: f2.start - 0.5, name: 'boing' },
+  { t: h1.start - 0.35, name: 'tap' }, { t: h1.end + 0.1, name: 'dada' },
+];
+const music = [{ t: 0, mood: 'playful' }, { t: T5, mood: 'warm' }, { t: T6, mood: 'playful' }, { t: T7, mood: 'warm' }, { t: T8, mood: 'end' }];
+
+K.run({
+  end: END,
+  cast: {
+    bruno: { actor: bruno, pos: brunoPos, seed: 3 },
+    kevin: { actor: kevin, pos: kevinPos, seed: 5 },
+    'sir-ramos': { actor: ramos, pos: ramosPos, seed: 7 },
+    'ms-leng': { actor: leng, pos: lengPos, seed: 9 },
+  },
+  keys, dir,
+  shots: [{ t: 0, shot: 'room' }],
+  scene(t) { K.setScene(sceneAt(t)); const st = K.steve(); if (st) st.setAttribute('transform', 'translate(1000 1446) scale(1.05)'); },
+  cam,
+  tint: t => ((t > b2.start - 0.2 && t < b2.end + 0.5) || (t > d3.start + 0.2 && t < d3.end + 0.6) || (t > e3.start - 0.2 && t < e3.end + 0.9) ? 'rgba(10,8,6,.4)' : ''),
+  frame(t) {
+    chk.style.opacity = t > b2.start + 0.6 ? 1 : 0;
+    scrawl.style.opacity = t > b2.start + 1.6 ? 1 : 0;
+  },
+  sfx, music,
+  subsTop: () => 1610,
+});
+</script>
+</body>
+</html>

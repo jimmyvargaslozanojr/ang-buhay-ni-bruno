@@ -4,155 +4,185 @@
   "episode": 1,
   "type": "bonus",
   "title": "Bruno Responds to Your Comments",
-  "duration": 40,
+  "duration": 43,
   "format": "9:16",
   "resolution": "1080x1920",
   "fps": 30,
   "language": "Tagalog",
   "characters": [
-    "bruno"
+    "bruno",
+    "kevin"
   ],
-  "locations": [],
+  "locations": [
+    "bruno_desk"
+  ],
   "arc": "",
   "outro_question": "Ano'ng gusto ninyong makita next?",
-  "status": "script",
+  "status": "animation",
   "script": "script/bonus-001-script.md",
   "scenes": [
     {
       "scene_id": 1,
-      "name": "",
-      "location": "",
-      "start_sec": 0,
-      "duration_sec": 3,
-      "characters": [],
-      "camera": "",
-      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "name": "Fixed Intro",
+      "location": "bruno_desk",
+      "start_sec": 0.0,
+      "duration_sec": 3.36,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno fixes his lanyard, taps his coffee cup twice, looks at camera. Logo title card.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
         }
       ],
-      "sfx": "2 taps + \"da-da\" sting"
+      "sfx": "2 cup taps + \"da-da\" sting",
+      "on_screen_text": [
+        "ANG BUHAY NI BRUNO · Bonus"
+      ]
     },
     {
       "scene_id": 2,
-      "name": "",
-      "location": "",
-      "start_sec": 3,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno hawak phone, basa ang comment",
+      "name": "Comment 1",
+      "location": "bruno_desk",
+      "start_sec": 3.36,
+      "duration_sec": 12.76,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno reads a comment on his phone (quote card).",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "May comment dito… sabi niya, '[COMMENT].'"
+          "text": "May comment dito. Sabi niya, \"Sino si L? Si Ms. Leng ba talaga?\""
+        },
+        {
+          "character": "bruno",
+          "text": "Hindi ko pa alam. Pero may kape. May note. May pangalan."
+        },
+        {
+          "character": "bruno",
+          "text": "Hayaan na nating si Steve ang mag-imbestiga."
         }
       ],
-      "sfx": "Notification ping"
+      "sfx": "ping + sparkle",
+      "on_screen_text": [
+        "SI STEVE ANG DETECTIVE 🌱🔍"
+      ]
     },
     {
       "scene_id": 3,
-      "name": "",
-      "location": "",
-      "start_sec": 8,
-      "duration_sec": 12,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno reaction, dry delivery",
+      "name": "Comment 2",
+      "location": "bruno_desk",
+      "start_sec": 16.12,
+      "duration_sec": 19.95,
+      "characters": [
+        "bruno",
+        "kevin"
+      ],
+      "action": "Second comment; Kevin pops in with his stapler.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "[Bruno's reply — 1–2 one-liners, see samples]"
+          "text": "Sabi naman ng isa, \"Si Steve, promoted. Ikaw, hindi. Masakit?\""
+        },
+        {
+          "character": "bruno",
+          "text": "Hindi masakit. Si Steve, may tubig. Ako, may kape. Pareho kaming walang budget."
+        },
+        {
+          "character": "kevin",
+          "text": "Bruno, pwede ko bang i-staple ang comment?"
+        },
+        {
+          "character": "bruno",
+          "text": "Kevin, i-staple mo na lang ang sarili mo."
+        },
+        {
+          "character": "kevin",
+          "text": "Done, Bruno. Approved na ako!"
         }
       ],
-      "sfx": "Rimshot / sparkle"
+      "sfx": "ping + ka-chunk",
+      "on_screen_text": [
+        "PAREHONG WALANG BUDGET 🌱",
+        "APPROVED SI KEVIN 📎😂"
+      ]
     },
     {
       "scene_id": 4,
-      "name": "",
-      "location": "",
-      "start_sec": 20,
-      "duration_sec": 10,
-      "characters": [],
-      "camera": "",
-      "action": "Pangalawang comment (optional); Kevin sumulpot, may stapler",
+      "name": "Salamat",
+      "location": "bruno_desk",
+      "start_sec": 36.07,
+      "duration_sec": 5.25,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno to camera.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "\"Sabi naman ni [name], '[COMMENT].'\" → reply. Kevin pala 'yon: 'Bruno, pwede ba 'ko ring i-staple ang comment?' Sabi ko, 'Kevin, i-staple mo na lang ang sarili mo.' 'Done, Bruno. Approved na ako.'"
+          "text": "Salamat sa comments. Kayo ang nagpapa-O.T. sa akin… pero may note, eh."
         }
       ],
-      "sfx": "Ping + KA-CHUNK 📱📎"
+      "sfx": "music swell",
+      "on_screen_text": [
+        "KAYO ANG MAY NOTE 💌"
+      ]
     },
     {
       "scene_id": 5,
-      "name": "",
-      "location": "",
-      "start_sec": 30,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno to camera",
-      "dialogue": [
-        {
-          "character": "bruno",
-          "text": "Salamat sa comments. Kayo ang nagpapa-O.T. sa akin — pero may note, eh."
-        }
+      "name": "Fixed Outro",
+      "location": "bruno_desk",
+      "start_sec": 41.32,
+      "duration_sec": 2.13,
+      "characters": [
+        "bruno"
       ],
-      "sfx": "Music swell"
-    },
-    {
-      "scene_id": 6,
-      "name": "",
-      "location": "",
-      "start_sec": 35,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Fixed outro: cup raised, shrug",
+      "action": "Bruno raises his cup, small smile.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "If you know, you know."
         }
       ],
-      "sfx": "Cup tap + outro sting 🎵"
+      "sfx": "cup tap + outro sting",
+      "on_screen_text": [
+        "IF YOU KNOW, YOU KNOW",
+        "Ano'ng gusto ninyong makita next? 👇"
+      ]
     }
   ],
   "on_screen_text": [
     {
-      "start_sec": 0,
-      "text": "ANG BUHAY NI BRUNO ☕"
+      "scene_id": 1,
+      "text": "ANG BUHAY NI BRUNO · Bonus"
     },
     {
-      "start_sec": 3,
-      "text": "[COMMENT]\" 📱"
+      "scene_id": 2,
+      "text": "SI STEVE ANG DETECTIVE 🌱🔍"
     },
     {
-      "start_sec": 8,
-      "text": "Punchline text"
+      "scene_id": 3,
+      "text": "PAREHONG WALANG BUDGET 🌱"
     },
     {
-      "start_sec": 20,
-      "text": "Quote card"
-    },
-    {
-      "start_sec": 20,
+      "scene_id": 3,
       "text": "APPROVED SI KEVIN 📎😂"
     },
     {
-      "start_sec": 30,
+      "scene_id": 4,
       "text": "KAYO ANG MAY NOTE 💌"
     },
     {
-      "start_sec": 35,
-      "text": "IF YOU KNOW, YOU KNOW ☕"
+      "scene_id": 5,
+      "text": "IF YOU KNOW, YOU KNOW"
     },
     {
-      "start_sec": 35,
-      "text": "Ano'ng gusto ninyong makita next? 👇 COMMENT"
+      "scene_id": 5,
+      "text": "Ano'ng gusto ninyong makita next? 👇"
     }
-  ]
+  ],
+  "notes": "Dialogue split by speaker from the script (typos fixed, Nanay text-only); the script file stays the source for the jokes."
 }

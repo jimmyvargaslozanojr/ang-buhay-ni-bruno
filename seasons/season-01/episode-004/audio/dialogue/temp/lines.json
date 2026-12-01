@@ -1,0 +1,247 @@
+{
+  "episode": "S01E04",
+  "lines": [
+    {
+      "id": "s01e04_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5\u2026 at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e04_scene01_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene01_line01_bruno.wav",
+      "duration": 3.564
+    },
+    {
+      "id": "s01e04_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "May bagong manager sa opisina. Hindi siya tao. Hindi si Sir Ramos.",
+      "start_sec": 3.36,
+      "end_sec": 8.05,
+      "filename": "s01e04_scene02_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene02_line01_bruno.wav",
+      "duration": 5.63
+    },
+    {
+      "id": "s01e04_scene02_line02",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Siya ay\u2026 halaman.",
+      "start_sec": 8.35,
+      "end_sec": 9.85,
+      "filename": "s01e04_scene02_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene02_line02_bruno.wav",
+      "duration": 0.923
+    },
+    {
+      "id": "s01e04_scene03_line01",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "May nameplate si Steve: \"Steve, Operations Manager.\"",
+      "start_sec": 10.15,
+      "end_sec": 13.93,
+      "filename": "s01e04_scene03_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene03_line01_bruno.wav",
+      "duration": 2.945
+    },
+    {
+      "id": "s01e04_scene03_line02",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Ako? \"Head of Everything.\" Walang budget.",
+      "start_sec": 14.23,
+      "end_sec": 17.29,
+      "filename": "s01e04_scene03_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene03_line02_bruno.wav",
+      "duration": 4.061
+    },
+    {
+      "id": "s01e04_scene03_line03",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "'Yung nameplate niya, galing Divisoria. May tape pa sa likod.",
+      "start_sec": 17.59,
+      "end_sec": 21.96,
+      "filename": "s01e04_scene03_line03_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene03_line03_bruno.wav",
+      "duration": 3.924
+    },
+    {
+      "id": "s01e04_scene04_line01",
+      "scene_id": 4,
+      "character": "sir-ramos",
+      "text": "Bruno, si Steve na ang bahala sa morale.",
+      "start_sec": 22.26,
+      "end_sec": 25.26,
+      "filename": "s01e04_scene04_line01_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene04_line01_sir-ramos.wav",
+      "duration": 2.207
+    },
+    {
+      "id": "s01e04_scene04_line02",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Sir, ako nga, wala pang morale.",
+      "start_sec": 25.56,
+      "end_sec": 27.98,
+      "filename": "s01e04_scene04_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene04_line02_bruno.wav",
+      "duration": 1.796
+    },
+    {
+      "id": "s01e04_scene04_line03",
+      "scene_id": 4,
+      "character": "sir-ramos",
+      "text": "Kaya nga. Ikaw ang assistant ng morale.",
+      "start_sec": 28.28,
+      "end_sec": 31.22,
+      "filename": "s01e04_scene04_line03_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene04_line03_sir-ramos.wav",
+      "duration": 2.922
+    },
+    {
+      "id": "s01e04_scene05_line01",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Dumaan si Ms. Leng.",
+      "start_sec": 31.52,
+      "end_sec": 33.16,
+      "filename": "s01e04_scene05_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene05_line01_bruno.wav",
+      "duration": 1.285
+    },
+    {
+      "id": "s01e04_scene05_line02",
+      "scene_id": 5,
+      "character": "ms-leng",
+      "text": "Good morning, Manager!",
+      "start_sec": 33.46,
+      "end_sec": 35.29,
+      "filename": "s01e04_scene05_line02_ms-leng.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene05_line02_ms-leng.wav",
+      "duration": 1.173
+    },
+    {
+      "id": "s01e04_scene05_line03",
+      "scene_id": 5,
+      "character": "ms-leng",
+      "text": "Good morning, Bruno.",
+      "start_sec": 35.59,
+      "end_sec": 37.29,
+      "filename": "s01e04_scene05_line03_ms-leng.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene05_line03_ms-leng.wav",
+      "duration": 1.157
+    },
+    {
+      "id": "s01e04_scene05_line04",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Mainit lang ang kape.",
+      "start_sec": 37.59,
+      "end_sec": 39.36,
+      "filename": "s01e04_scene05_line04_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene05_line04_bruno.wav",
+      "duration": 1.188
+    },
+    {
+      "id": "s01e04_scene06_line01",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Si Kevin, nag-salute kay Steve.",
+      "start_sec": 39.66,
+      "end_sec": 42.08,
+      "filename": "s01e04_scene06_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene06_line01_bruno.wav",
+      "duration": 1.655
+    },
+    {
+      "id": "s01e04_scene06_line02",
+      "scene_id": 6,
+      "character": "kevin",
+      "text": "Sir! Ano po ang priority ninyo?",
+      "start_sec": 42.38,
+      "end_sec": 44.8,
+      "filename": "s01e04_scene06_line02_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene06_line02_kevin.wav",
+      "duration": 2.226
+    },
+    {
+      "id": "s01e04_scene06_line03",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Walang sagot si Steve. Umuga lang. Tumalsik ang tubig sa mukha ni Kevin.",
+      "start_sec": 45.1,
+      "end_sec": 50.18,
+      "filename": "s01e04_scene06_line03_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene06_line03_bruno.wav",
+      "duration": 5.804
+    },
+    {
+      "id": "s01e04_scene06_line04",
+      "scene_id": 6,
+      "character": "kevin",
+      "text": "Sagot na po 'yon, Sir!",
+      "start_sec": 50.48,
+      "end_sec": 52.31,
+      "filename": "s01e04_scene06_line04_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene06_line04_kevin.wav",
+      "duration": 1.098
+    },
+    {
+      "id": "s01e04_scene07_line01",
+      "scene_id": 7,
+      "character": "sir-ramos",
+      "text": "Unang desisyon ni Steve: Bruno, full-time plant care.",
+      "start_sec": 52.61,
+      "end_sec": 56.46,
+      "filename": "s01e04_scene07_line01_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene07_line01_sir-ramos.wav",
+      "duration": 2.819
+    },
+    {
+      "id": "s01e04_scene07_line02",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Sir, promoted po ba ako, o demoted?",
+      "start_sec": 56.76,
+      "end_sec": 59.43,
+      "filename": "s01e04_scene07_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene07_line02_bruno.wav",
+      "duration": 2.344
+    },
+    {
+      "id": "s01e04_scene07_line03",
+      "scene_id": 7,
+      "character": "sir-ramos",
+      "text": "Both. Recognition lang.",
+      "start_sec": 59.73,
+      "end_sec": 61.63,
+      "filename": "s01e04_scene07_line03_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene07_line03_sir-ramos.wav",
+      "duration": 2.15
+    },
+    {
+      "id": "s01e04_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "Hindi ako naiinggit. Naiinggit lang ako sa halaman na may budget sa tubig.",
+      "start_sec": 61.93,
+      "end_sec": 67.14,
+      "filename": "s01e04_scene08_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene08_line01_bruno.wav",
+      "duration": 4.689
+    },
+    {
+      "id": "s01e04_scene09_line01",
+      "scene_id": 9,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 67.44,
+      "end_sec": 69.27,
+      "filename": "s01e04_scene09_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e04_scene09_line01_bruno.wav",
+      "duration": 1.07
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "duration": 84.58199999999997,
+  "intro": 0,
+  "outro_start": 81.382,
+  "cues": [
+    {
+      "id": "s01e09_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01e09_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e09_scene02_line01",
+      "character": "bruno",
+      "start": 6.264,
+      "end": 10.457,
+      "wav": "audio/dialogue/temp/s01e09_scene02_line01_bruno.wav",
+      "text": "Christmas party. Secret Santa, budget: fifty pesos."
+    },
+    {
+      "id": "s01e09_scene02_line02",
+      "character": "sir-ramos",
+      "start": 11.157,
+      "end": 12.888,
+      "wav": "audio/dialogue/temp/s01e09_scene02_line02_sir-ramos.wav",
+      "text": "Pwede pang mag-increase… ang attachment."
+    },
+    {
+      "id": "s01e09_scene02_line03",
+      "character": "bruno",
+      "start": 13.788,
+      "end": 17.232,
+      "wav": "audio/dialogue/temp/s01e09_scene02_line03_bruno.wav",
+      "text": "May parol pa sa harap. Gawa sa papel ni Kevin."
+    },
+    {
+      "id": "s01e09_scene03_line01",
+      "character": "bruno",
+      "start": 18.332,
+      "end": 23.006,
+      "wav": "audio/dialogue/temp/s01e09_scene03_line01_bruno.wav",
+      "text": "Nabunot ko si Ms. Leng. Coffee sachet at sticky note ang regalo ko."
+    },
+    {
+      "id": "s01e09_scene03_line02",
+      "character": "kevin",
+      "start": 23.706,
+      "end": 25.287,
+      "wav": "audio/dialogue/temp/s01e09_scene03_line02_kevin.wav",
+      "text": "Fifty pesos lang, nag-wrap ka pa?"
+    },
+    {
+      "id": "s01e09_scene03_line03",
+      "character": "bruno",
+      "start": 25.887,
+      "end": 26.746,
+      "wav": "audio/dialogue/temp/s01e09_scene03_line03_bruno.wav",
+      "text": "May note pa 'yan."
+    },
+    {
+      "id": "s01e09_scene04_line01",
+      "character": "bruno",
+      "start": 27.846,
+      "end": 32.081,
+      "wav": "audio/dialogue/temp/s01e09_scene04_line01_bruno.wav",
+      "text": "Si Ms. Leng naman, binigyan ako ng mug. \"Head of Everything.\""
+    },
+    {
+      "id": "s01e09_scene04_line02",
+      "character": "ms-leng",
+      "start": 32.781,
+      "end": 33.739,
+      "wav": "audio/dialogue/temp/s01e09_scene04_line02_ms-leng.wav",
+      "text": "Basahin mo 'yung note."
+    },
+    {
+      "id": "s01e09_scene04_line03",
+      "character": "bruno",
+      "start": 34.739,
+      "end": 36.243,
+      "wav": "audio/dialogue/temp/s01e09_scene04_line03_bruno.wav",
+      "text": "\"Pwede mo nang sabihing pwede na.\""
+    },
+    {
+      "id": "s01e09_scene05_line01",
+      "character": "kevin",
+      "start": 37.143,
+      "end": 38.515,
+      "wav": "audio/dialogue/temp/s01e09_scene05_line01_kevin.wav",
+      "text": "Bruno, ang pula ng mukha mo!"
+    },
+    {
+      "id": "s01e09_scene05_line02",
+      "character": "bruno",
+      "start": 39.115,
+      "end": 40.303,
+      "wav": "audio/dialogue/temp/s01e09_scene05_line02_bruno.wav",
+      "text": "Mainit lang ang kape."
+    },
+    {
+      "id": "s01e09_scene05_line03",
+      "character": "kevin",
+      "start": 40.903,
+      "end": 41.953,
+      "wav": "audio/dialogue/temp/s01e09_scene05_line03_kevin.wav",
+      "text": "Eh mug 'yan, hindi kape!"
+    },
+    {
+      "id": "s01e09_scene06_line01",
+      "character": "sir-ramos",
+      "start": 43.253,
+      "end": 46.152,
+      "wav": "audio/dialogue/temp/s01e09_scene06_line01_sir-ramos.wav",
+      "text": "Intermission number! Bruno, sayaw ka."
+    },
+    {
+      "id": "s01e09_scene06_line02",
+      "character": "bruno",
+      "start": 46.752,
+      "end": 48.186,
+      "wav": "audio/dialogue/temp/s01e09_scene06_line02_bruno.wav",
+      "text": "Sir, hindi po ako dancer."
+    },
+    {
+      "id": "s01e09_scene06_line03",
+      "character": "sir-ramos",
+      "start": 48.786,
+      "end": 51.601,
+      "wav": "audio/dialogue/temp/s01e09_scene06_line03_sir-ramos.wav",
+      "text": "Pwede na 'yan. Lanyard lang ang galaw."
+    },
+    {
+      "id": "s01e09_scene06_line04",
+      "character": "kevin",
+      "start": 55.301,
+      "end": 56.367,
+      "wav": "audio/dialogue/temp/s01e09_scene06_line04_kevin.wav",
+      "text": "Sir, may sequel po ba?"
+    },
+    {
+      "id": "s01e09_scene07_line01",
+      "character": "bruno",
+      "start": 57.467,
+      "end": 61.518,
+      "wav": "audio/dialogue/temp/s01e09_scene07_line01_bruno.wav",
+      "text": "Hindi ako sumayaw. Nag-intermission lang ako… nang sapilitan."
+    },
+    {
+      "id": "s01e09_scene08_line01",
+      "character": "sir-ramos",
+      "start": 63.018,
+      "end": 66.056,
+      "wav": "audio/dialogue/temp/s01e09_scene08_line01_sir-ramos.wav",
+      "text": "And the Best Gift award goes to… Steve!"
+    },
+    {
+      "id": "s01e09_scene08_line02",
+      "character": "bruno",
+      "start": 66.756,
+      "end": 68.315,
+      "wav": "audio/dialogue/temp/s01e09_scene08_line02_bruno.wav",
+      "text": "Tubig lang ang binigay sa kanya."
+    },
+    {
+      "id": "s01e09_scene08_line03",
+      "character": "sir-ramos",
+      "start": 69.015,
+      "end": 69.786,
+      "wav": "audio/dialogue/temp/s01e09_scene08_line03_sir-ramos.wav",
+      "text": "He's more than that."
+    },
+    {
+      "id": "s01e09_scene09_line01",
+      "character": "bruno",
+      "start": 70.986,
+      "end": 75.512,
+      "wav": "audio/dialogue/temp/s01e09_scene09_line01_bruno.wav",
+      "text": "Hindi ako nakatanggap ng regalo. Nakatanggap ako ng note na may pangalan."
+    },
+    {
+      "id": "s01e09_scene10_line01",
+      "character": "bruno",
+      "start": 76.712,
+      "end": 77.782,
+      "wav": "audio/dialogue/temp/s01e09_scene10_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 5.064,
+      "name": "jingle"
+    },
+    {
+      "t": 12.988,
+      "name": "rimshot"
+    },
+    {
+      "t": 19.632,
+      "name": "crinkle"
+    },
+    {
+      "t": 26.846,
+      "name": "sparkle"
+    },
+    {
+      "t": 29.346,
+      "name": "pop"
+    },
+    {
+      "t": 34.939,
+      "name": "sparkle"
+    },
+    {
+      "t": 37.443,
+      "name": "boing"
+    },
+    {
+      "t": 42.053,
+      "name": "rimshot"
+    },
+    {
+      "t": 43.553,
+      "name": "sting"
+    },
+    {
+      "t": 52.101,
+      "name": "boing"
+    },
+    {
+      "t": 53.701,
+      "name": "boing"
+    },
+    {
+      "t": 56.467,
+      "name": "applause"
+    },
+    {
+      "t": 65.656,
+      "name": "applause"
+    },
+    {
+      "t": 65.756,
+      "name": "sparkle"
+    },
+    {
+      "t": 69.886,
+      "name": "rimshot"
+    },
+    {
+      "t": 76.362,
+      "name": "tap"
+    },
+    {
+      "t": 77.882,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 4.964,
+      "mood": "warm"
+    },
+    {
+      "t": 42.853,
+      "mood": "playful"
+    },
+    {
+      "t": 70.986,
+      "mood": "warm"
+    },
+    {
+      "t": 76.112,
+      "mood": "end"
+    },
+    {
+      "t": 81.382,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 81.382,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

@@ -1,0 +1,126 @@
+{
+  "episode": "S01E01",
+  "lines": [
+    {
+      "id": "s01b01_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5\u2026 at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01b01_scene01_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene01_line01_bruno.wav",
+      "duration": 3.564
+    },
+    {
+      "id": "s01b01_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "May comment dito. Sabi niya, \"Sino si L? Si Ms. Leng ba talaga?\"",
+      "start_sec": 3.36,
+      "end_sec": 7.92,
+      "filename": "s01b01_scene02_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene02_line01_bruno.wav",
+      "duration": 5.428
+    },
+    {
+      "id": "s01b01_scene02_line02",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Hindi ko pa alam. Pero may kape. May note. May pangalan.",
+      "start_sec": 8.22,
+      "end_sec": 12.26,
+      "filename": "s01b01_scene02_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene02_line02_bruno.wav",
+      "duration": 5.936
+    },
+    {
+      "id": "s01b01_scene02_line03",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Hayaan na nating si Steve ang mag-imbestiga.",
+      "start_sec": 12.56,
+      "end_sec": 15.82,
+      "filename": "s01b01_scene02_line03_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene02_line03_bruno.wav",
+      "duration": 2.342
+    },
+    {
+      "id": "s01b01_scene03_line01",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Sabi naman ng isa, \"Si Steve, promoted. Ikaw, hindi. Masakit?\"",
+      "start_sec": 16.12,
+      "end_sec": 20.55,
+      "filename": "s01b01_scene03_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene03_line01_bruno.wav",
+      "duration": 5.519
+    },
+    {
+      "id": "s01b01_scene03_line02",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Hindi masakit. Si Steve, may tubig. Ako, may kape. Pareho kaming walang budget.",
+      "start_sec": 20.85,
+      "end_sec": 26.39,
+      "filename": "s01b01_scene03_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene03_line02_bruno.wav",
+      "duration": 7.169
+    },
+    {
+      "id": "s01b01_scene03_line03",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Bruno, pwede ko bang i-staple ang comment?",
+      "start_sec": 26.69,
+      "end_sec": 29.82,
+      "filename": "s01b01_scene03_line03_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene03_line03_kevin.wav",
+      "duration": 1.796
+    },
+    {
+      "id": "s01b01_scene03_line04",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Kevin, i-staple mo na lang ang sarili mo.",
+      "start_sec": 30.12,
+      "end_sec": 33.18,
+      "filename": "s01b01_scene03_line04_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene03_line04_bruno.wav",
+      "duration": 2.159
+    },
+    {
+      "id": "s01b01_scene03_line05",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Done, Bruno. Approved na ako!",
+      "start_sec": 33.48,
+      "end_sec": 35.77,
+      "filename": "s01b01_scene03_line05_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene03_line05_kevin.wav",
+      "duration": 2.32
+    },
+    {
+      "id": "s01b01_scene04_line01",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Salamat sa comments. Kayo ang nagpapa-O.T. sa akin\u2026 pero may note, eh.",
+      "start_sec": 36.07,
+      "end_sec": 41.02,
+      "filename": "s01b01_scene04_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene04_line01_bruno.wav",
+      "duration": 4.642
+    },
+    {
+      "id": "s01b01_scene05_line01",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 41.32,
+      "end_sec": 43.15,
+      "filename": "s01b01_scene05_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b01_scene05_line01_bruno.wav",
+      "duration": 1.07
+    }
+  ]
+}

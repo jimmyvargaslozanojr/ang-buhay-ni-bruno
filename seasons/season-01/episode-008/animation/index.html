@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Ang Buhay ni Bruno S01E08 · Salary Day vs. Bills</title></head>
+<body>
+<script type="module">
+import { createEpisode, camTrack, ease, prog, track } from '../../../../brand/kit/episode-kit.js';
+
+const K = await createEpisode({ code: 's01e08', set: 'desk' });
+const { id } = K;
+const S = K.scheduler();
+
+const a1 = S.say(id(1, 1), { pre: 1.0 });
+const T2 = S.t + 0.1;
+const b1 = S.say(id(2, 1), { pre: 1.2 });                 // 5:00 PM, sweldo. 5:01 PM...
+const b2 = S.say(id(2, 2), { pre: 0.4 });                 // Hindi pa ako nakakangiti, ubos na.
+const T3 = S.t + 0.4;
+const c1 = S.say(id(3, 1), { pre: 1.0 });                 // Rent. Meralco. Internet. At… utang ni Kevin.
+const c2 = S.say(id(3, 2), { pre: 0.6 });                 // Kevin: pautang ulit
+const c3 = S.say(id(3, 3), { pre: 0.3 });                 // Bukas din ang Meralco
+const c4 = S.say(id(3, 4), { pre: 0.4 });                 // Eh hanggang 5:03?
+const c5 = S.say(id(3, 5), { pre: 0.3 });                 // isang minuto na lang ang pag-asa ko
+const T4 = S.t + 0.6;
+const d1 = S.say(id(4, 1), { pre: 1.0 });                 // Bilin ni Nanay
+S.wait(1.6);
+const e1 = S.say(id(5, 1), { pre: 0.2 });                 // kape na lang ang natitira
+const T6 = S.t + 0.6;
+const f1 = S.say(id(6, 1), { pre: 1.1 });                 // Leng: ililibre na lang kita
+const f2 = S.say(id(6, 2), { pre: 0.4 });                 // May… note ba?
+const f3 = S.say(id(6, 3), { pre: 0.4 });                 // Depende. May baon ka ba?
+const T7 = S.t + 0.9;
+const g1 = S.say(id(7, 1), { pre: 0.9 });
+const T8 = S.t + 0.3;
+const h1 = S.say(id(8, 1), { pre: 0.9 });
+const END = h1.end + 3.0;
+
+const bruno = await K.cast('bruno');
+const kevin = await K.cast('kevin');
+const leng = await K.cast('ms-leng');
+
+K.pop('5:00 PM: SWELDO! 💰', 'green', b1.start + 0.2, 1.6, 230);
+K.pop('5:01 PM: WALA NA 💸', 'red', b1.start + 1.9, b2.end - b1.start - 1.7, 230);
+K.pop('HANGGANG BUKAS LANG?! 🙏', 'note', c2.start + 0.4, c2.end - c2.start, 230);
+K.pop('5:03 PM ⏰', 'red', c4.start + 0.4, c4.end - c4.start + 0.3, 230);
+K.pop('NATITIRANG BUDGET: KAPE 🥲', 'note small', e1.start + 0.6, e1.end - e1.start, 110);
+K.pop('LIBRE? 💌', 'note', f1.start + 0.8, f1.end - f1.start, 230);
+K.pop('MAY NOTE BA? 🥺', 'note', f2.start + 0.3, f3.end - f2.start, 230);
+K.pop('NOTE: HINDI NA-DEBIT 💗', 'note', g1.start + 3.2, g1.end - g1.start - 2.8, 240);
+K.show(K.sticky('IF YOU KNOW, YOU KNOW.', 230), h1.start + 0.2, END, { anim: 'drop', rot: -2 });
+K.show(K.sticky('Ilang minuto tumatagal<br>ang sweldo ninyo? 👇', 1180, 'cta'), h1.end + 0.5, END, { anim: 'drop', rot: 2 });
+
+// payday wallet: balance + debits ticking in
+const rows = [
+  ['🏠 Rent', '-8,500.00', c1.start + 0.1],
+  ['💡 Meralco', '-3,240.00', c1.start + 0.9],
+  ['📶 Internet', '-1,699.00', c1.start + 1.7],
+  ['🙏 Utang ni Kevin', '-1,500.00', c1.start + 2.9],
+];
+const BAL = [[0, 18000], [c1.start + 0.1, 9500], [c1.start + 0.9, 6260], [c1.start + 1.7, 4561], [c1.start + 2.9, 3061], [c4.end + 0.2, 61]];
+const wal = K.phone('Wallet 💸', 'Payday!', `
+  <div style="background:#2F7DD1;color:#fff;border-radius:24px;padding:26px 28px;margin:6px 6px 16px">
+    <div style="font:700 24px Arial;opacity:.85">Available balance</div>
+    <div style="font:900 64px 'Arial Black'">₱<span class="bal">18,000.00</span></div></div>
+  <div class="rows">${rows.map(r => `<div class="row" style="display:flex;justify-content:space-between;background:#fff;border-radius:18px;padding:22px 24px;margin:10px 6px;font:700 30px Arial;color:#1A1210"><span>${r[0]}</span><b style="color:#E74C3C">${r[1]}</b></div>`).join('')}
+    <div class="row" style="display:flex;justify-content:space-between;background:#FFF4D6;border-radius:18px;padding:22px 24px;margin:10px 6px;font:700 30px Arial;color:#1A1210"><span>🥤 Kape fund</span><b style="color:#E74C3C">-3,000.00</b></div></div>`,
+  T3 - 0.1, T4 - 0.2, { color: '#2F7DD1', av: '💸' });
+wal.style.zIndex = 2;
+const balEl = wal.querySelector('.bal'), rowEls = [...wal.querySelectorAll('.row')];
+const fmt = n => n.toLocaleString('en-US', { minimumFractionDigits: 2 });
+
+const keys = {
+  bruno: [{ t: 0, expr: 'deadpan', pose: 'lanyard', look: [0, 0.1] }, { t: 0.7, expr: 'deadpan', pose: 'cup', look: [0, 0.1] }],
+  kevin: [{ t: 0, expr: 'excited', pose: 'point', look: [-0.6, 0] }],
+  'ms-leng': [{ t: 0, expr: 'happy', pose: 'hold', look: [-0.6, 0] }],
+};
+const dir = [
+  ['bruno', a1, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', b1, 'happy', 'phone', [0, 0.4]],
+  ['bruno', b2, 'deadpan', 'phone', [0, 0.1]],
+  ['bruno', c1, 'worried', 'phone', [0, 0.4]],
+  ['kevin', c2, 'excited', 'point', [-0.6, 0.2]],
+  ['bruno', c2, 'deadpan', 'phone', [0.6, 0]],
+  ['bruno', c3, 'deadpan', 'cup', [0.6, 0]],
+  ['kevin', c4, 'thinking', 'hold', [-0.6, 0]],
+  ['bruno', c5, 'sad', 'cup-tired', [0.6, 0.2]],
+  ['bruno', d1, 'neutral', 'phone', [-0.2, 0.4]],
+  ['bruno', e1, 'sad', 'cup-tired', [0, 0.2]],
+  ['ms-leng', f1, 'happy', 'hold', [-0.6, 0]],
+  ['bruno', f1, 'surprised', 'cup', [0.6, 0]],
+  ['bruno', f2, 'kilig', 'collar', [0.6, 0]],
+  ['ms-leng', f3, 'kilig', 'hold', [-0.6, 0]],
+  ['bruno', f3, 'kilig', 'cup', [0.6, 0]],
+  ['bruno', g1, 'kilig', 'cup', [0, 0.1]],
+  ['bruno', h1, 'confident', 'raise-cup', [0, 0]],
+];
+keys['ms-leng'].push({ t: f3.end + 0.3, expr: 'happy', pose: 'wave', look: [-0.6, 0] });
+keys.kevin.push({ t: c5.end + 0.2, expr: 'worried', pose: 'idle', look: [-0.6, 0] });
+keys.bruno.push({ t: h1.end + 0.3, expr: 'happy', pose: 'raise-cup', look: [0, 0] });
+
+const kevinIn = track([{ t: c2.start - 0.8, v: 1400 }, { t: c2.start - 0.1, v: 750, e: 'out' }, { t: c5.end + 0.3, v: 750 }, { t: c5.end + 0.9, v: 1400, e: 'in' }]);
+const lengIn = track([{ t: f1.start - 1.0, v: 1400 }, { t: f1.start - 0.2, v: 770, e: 'out' }, { t: f3.end + 0.8, v: 770 }, { t: f3.end + 1.4, v: 1400, e: 'in' }]);
+const kevinPos = t => (t > c2.start - 0.8 && t < c5.end + 0.9 ? [kevinIn(t), 1915, 1.38] : [0, 0, 1, 0]);
+const lengPos = t => (t > f1.start - 1.0 && t < f3.end + 1.4 ? [lengIn(t), 1910, 1.35] : [0, 0, 1, 0]);
+// the wallet slides down so Kevin's tap lands on it once he's in
+const PHONE_UP = c2.start - 0.4;
+
+const cam = camTrack([
+  { t: 0, v: [470, 1040, 1.75] }, { t: a1.end, v: [470, 1080, 1.6] },
+  { t: T2, v: [440, 1090, 1.7], cut: true }, { t: b1.start + 1.9, v: [440, 1090, 1.95], cut: true }, { t: b2.end, v: [440, 1080, 2.05] },
+  { t: T3, v: [470, 1100, 1.4], cut: true }, { t: PHONE_UP, v: [470, 1100, 1.4] },
+  { t: PHONE_UP + 0.02, v: [580, 1150, 1.2], cut: true }, { t: c3.start, v: [430, 1090, 1.7], cut: true }, { t: c4.start, v: [770, 1110, 1.7], cut: true }, { t: c5.start, v: [430, 1090, 1.75], cut: true }, { t: c5.end, v: [430, 1080, 1.9] },
+  { t: T4, v: [470, 1100, 1.4], cut: true }, { t: e1.start, v: [440, 1090, 1.75], cut: true }, { t: e1.end, v: [440, 1080, 1.9] },
+  { t: T6, v: [580, 1150, 1.2], cut: true }, { t: f1.start, v: [780, 1100, 1.6], cut: true }, { t: f2.start, v: [430, 1090, 1.75], cut: true }, { t: f3.start, v: [780, 1100, 1.65], cut: true }, { t: f3.end + 0.3, v: [580, 1150, 1.2], cut: true },
+  { t: T7, v: [470, 1080, 1.55], cut: true }, { t: g1.end, v: [470, 1050, 1.8] },
+  { t: T8, v: [470, 1120, 1.4], cut: true }, { t: END, v: [470, 1150, 1.3] },
+]);
+
+K.chat('Nanay ❤️', 'online', [
+  { text: 'Anak, sweldo mo ngayon. \'Wag nang bumili ng kape ha, mag-ipon ka. 🙏', time: '5:06 PM', at: d1.start + 0.2 },
+  { text: 'Nay… kape na lang po ang natitira kong budget. 🥲', me: true, time: '5:07 PM', at: e1.start + 0.4 },
+], d1.start - 0.4, T6 - 0.1);
+
+const sfx = [
+  { t: 0.3, name: 'tap' }, { t: 0.75, name: 'dada' }, { t: 0.25, name: 'sparkle' },
+  { t: b1.start + 0.2, name: 'ping' }, { t: b1.start + 1.9, name: 'whoosh' },
+  ...rows.map(r => ({ t: r[2], name: 'pop' })),
+  { t: c2.start - 0.7, name: 'whoosh' }, { t: c2.start + 0.3, name: 'tap' }, { t: c4.start + 0.4, name: 'boing' }, { t: c4.end + 0.2, name: 'pop' },
+  { t: d1.start + 0.2, name: 'ping' }, { t: e1.start + 0.4, name: 'pop' },
+  { t: f1.start - 0.9, name: 'whoosh' }, { t: f1.start + 0.8, name: 'sparkle' }, { t: f3.end + 0.1, name: 'sparkle' },
+  { t: h1.start - 0.35, name: 'tap' }, { t: h1.end + 0.1, name: 'dada' },
+];
+const music = [{ t: 0, mood: 'playful' }, { t: T4, mood: 'warm' }, { t: T6, mood: 'playful' }, { t: T7, mood: 'warm' }, { t: T8, mood: 'end' }];
+
+K.run({
+  end: END,
+  cast: {
+    bruno: { actor: bruno, pos: () => [430, 1900, 1.45], seed: 3 },
+    kevin: { actor: kevin, pos: kevinPos, seed: 5 },
+    'ms-leng': { actor: leng, pos: lengPos, seed: 9 },
+  },
+  keys, dir,
+  shots: [{ t: 0, shot: 'room' }],
+  scene(t) { K.setScene('desk'); const st = K.steve(); if (st) st.setAttribute('transform', 'translate(1000 1446) scale(1.05)'); },
+  cam,
+  tint: t => ((t > T3 - 0.1 && t < PHONE_UP) || (t > d1.start - 0.4 && t < T6 - 0.1) ? 'rgba(10,8,6,.45)' : ''),
+  frame(t) {
+    let bal = 18000; for (const [bt, v] of BAL) if (t >= bt) bal = v;
+    balEl.textContent = fmt(bal);
+    rowEls.forEach((r, i) => { const at = i < rows.length ? rows[i][2] : c4.end + 0.2; r.style.opacity = t > at ? 1 : 0; r.style.transform = `translateX(${(1 - ease.out(prog(t, at, 0.3))) * 60}px)`; });
+    // after Kevin arrives, the phone tucks into the corner so the two can talk
+    const k = ease.inOut(prog(t, PHONE_UP, 0.5));
+    wal.style.setProperty('--tuck', k);
+    wal.style.translate = `${k * -380}px ${k * 560}px`; wal.style.scale = String(1 - k * 0.6);
+  },
+  sfx, music,
+  subsTop: () => 1610,
+});
+</script>
+</body>
+</html>

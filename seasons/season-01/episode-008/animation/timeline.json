@@ -1,0 +1,246 @@
+{
+  "duration": 66.09599999999998,
+  "intro": 0,
+  "outro_start": 62.896,
+  "cues": [
+    {
+      "id": "s01e08_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01e08_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e08_scene02_line01",
+      "character": "bruno",
+      "start": 6.064,
+      "end": 10.985,
+      "wav": "audio/dialogue/temp/s01e08_scene02_line01_bruno.wav",
+      "text": "5:00 PM, sweldo. 5:01 PM, GCash na."
+    },
+    {
+      "id": "s01e08_scene02_line02",
+      "character": "bruno",
+      "start": 11.685,
+      "end": 13.635,
+      "wav": "audio/dialogue/temp/s01e08_scene02_line02_bruno.wav",
+      "text": "Hindi pa ako nakakangiti, ubos na."
+    },
+    {
+      "id": "s01e08_scene03_line01",
+      "character": "bruno",
+      "start": 14.935,
+      "end": 21.699,
+      "wav": "audio/dialogue/temp/s01e08_scene03_line01_bruno.wav",
+      "text": "Rent. Meralco. Internet. At… \"utang ni Kevin.\""
+    },
+    {
+      "id": "s01e08_scene03_line02",
+      "character": "kevin",
+      "start": 22.599,
+      "end": 24.531,
+      "wav": "audio/dialogue/temp/s01e08_scene03_line02_kevin.wav",
+      "text": "Bruno, pautang ulit, hanggang bukas lang!"
+    },
+    {
+      "id": "s01e08_scene03_line03",
+      "character": "bruno",
+      "start": 25.131,
+      "end": 26.789,
+      "wav": "audio/dialogue/temp/s01e08_scene03_line03_bruno.wav",
+      "text": "Bukas din ang Meralco, Kevin."
+    },
+    {
+      "id": "s01e08_scene03_line04",
+      "character": "kevin",
+      "start": 27.489,
+      "end": 29.072,
+      "wav": "audio/dialogue/temp/s01e08_scene03_line04_kevin.wav",
+      "text": "Eh hanggang 5:03?"
+    },
+    {
+      "id": "s01e08_scene03_line05",
+      "character": "bruno",
+      "start": 29.672,
+      "end": 32.005,
+      "wav": "audio/dialogue/temp/s01e08_scene03_line05_bruno.wav",
+      "text": "Kevin, isang minuto na lang ang pag-asa ko."
+    },
+    {
+      "id": "s01e08_scene04_line01",
+      "character": "bruno",
+      "start": 33.305,
+      "end": 35.878,
+      "wav": "audio/dialogue/temp/s01e08_scene04_line01_bruno.wav",
+      "text": "Bilin ni Nanay: 'wag na raw akong bumili ng kape."
+    },
+    {
+      "id": "s01e08_scene05_line01",
+      "character": "bruno",
+      "start": 37.978,
+      "end": 40.055,
+      "wav": "audio/dialogue/temp/s01e08_scene05_line01_bruno.wav",
+      "text": "Nanay… kape na lang ang natitira kong budget."
+    },
+    {
+      "id": "s01e08_scene06_line01",
+      "character": "ms-leng",
+      "start": 41.455,
+      "end": 45.239,
+      "wav": "audio/dialogue/temp/s01e08_scene06_line01_ms-leng.wav",
+      "text": "Bruno, ililibre na lang kita. Dalhan kita bukas?"
+    },
+    {
+      "id": "s01e08_scene06_line02",
+      "character": "bruno",
+      "start": 45.939,
+      "end": 46.519,
+      "wav": "audio/dialogue/temp/s01e08_scene06_line02_bruno.wav",
+      "text": "May… note ba?"
+    },
+    {
+      "id": "s01e08_scene06_line03",
+      "character": "ms-leng",
+      "start": 47.219,
+      "end": 49.522,
+      "wav": "audio/dialogue/temp/s01e08_scene06_line03_ms-leng.wav",
+      "text": "Depende. May baon ka ba?"
+    },
+    {
+      "id": "s01e08_scene07_line01",
+      "character": "bruno",
+      "start": 50.722,
+      "end": 57.026,
+      "wav": "audio/dialogue/temp/s01e08_scene07_line01_bruno.wav",
+      "text": "Dumating ang sweldo ko. Umalis din agad. Pero ang note ni Ms. Leng… hindi na-debit."
+    },
+    {
+      "id": "s01e08_scene08_line01",
+      "character": "bruno",
+      "start": 58.226,
+      "end": 59.296,
+      "wav": "audio/dialogue/temp/s01e08_scene08_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 6.264,
+      "name": "ping"
+    },
+    {
+      "t": 7.964,
+      "name": "whoosh"
+    },
+    {
+      "t": 15.035,
+      "name": "pop"
+    },
+    {
+      "t": 15.835,
+      "name": "pop"
+    },
+    {
+      "t": 16.635,
+      "name": "pop"
+    },
+    {
+      "t": 17.835,
+      "name": "pop"
+    },
+    {
+      "t": 21.899,
+      "name": "whoosh"
+    },
+    {
+      "t": 22.899,
+      "name": "tap"
+    },
+    {
+      "t": 27.889,
+      "name": "boing"
+    },
+    {
+      "t": 29.272,
+      "name": "pop"
+    },
+    {
+      "t": 33.505,
+      "name": "ping"
+    },
+    {
+      "t": 38.378,
+      "name": "pop"
+    },
+    {
+      "t": 40.555,
+      "name": "whoosh"
+    },
+    {
+      "t": 42.255,
+      "name": "sparkle"
+    },
+    {
+      "t": 49.622,
+      "name": "sparkle"
+    },
+    {
+      "t": 57.876,
+      "name": "tap"
+    },
+    {
+      "t": 59.396,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 32.905,
+      "mood": "warm"
+    },
+    {
+      "t": 40.955,
+      "mood": "playful"
+    },
+    {
+      "t": 50.722,
+      "mood": "warm"
+    },
+    {
+      "t": 57.626,
+      "mood": "end"
+    },
+    {
+      "t": 62.896,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 62.896,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

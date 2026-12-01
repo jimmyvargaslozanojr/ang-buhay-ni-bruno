@@ -47,33 +47,178 @@ const EPISODES = {
       { name: 'kevin', state: { pose: 'wave', expression: 'excited', mouth: 'A', look: [-0.6, -0.1] }, youtube: { x: 1120, y: 1060, k: 1.0 }, shorts: { x: 830, y: 2020, k: 1.3 } },
       { name: 'bruno', state: { pose: 'cup-tired', expression: 'deadpan', mouth: 'X', look: [0.15, 0.05] }, youtube: { x: 250, y: 1130, k: 1.22 }, shorts: { x: 360, y: 2240, k: 1.62 } },
     ] },
+  // Ep. 3 onward: each episode picks a look so the grid doesn't repeat. layout: classic | flip | closeup | prop | split.
+  // bg: office | night | party | pantry | burst (with colors). prop: an object drawn big (prop layout) or as an accent.
+  s01e03: { n: 3, big: ['SINO SI', 'L?'], sticker: { text: 'KAPE NA MAY NOTE' }, color: '#FFB3C7',
+    look: { layout: 'prop', bg: 'burst', colors: ['#F7A6B8', '#F28AA3'], prop: 'note' },
+    cast: [{ name: 'bruno', state: { pose: 'collar', expression: 'kilig', mouth: 'X', look: [0.5, -0.1] } }] },
+  s01e04: { n: 4, big: ['BAGONG', 'MANAGER'], sticker: { pre: 'SI ', word: 'BRUNO', post: ' STEVE' },
+    look: { layout: 'prop', bg: 'office', prop: 'steve' },
+    cast: [{ name: 'bruno', state: { pose: 'cup-shrug', expression: 'deadpan', mouth: 'X', look: [0.5, 0] } }] },
+  s01e05: { n: 5, big: ['EXTRA', 'ULAM?'], sticker: { pre: 'GAWA NI ', word: 'NANAY', post: ' ???' },
+    look: { layout: 'closeup', bg: 'burst', colors: ['#FFD66B', '#F6B23C'], prop: 'lunchbox' },
+    cast: [{ name: 'bruno', state: { pose: 'cup', expression: 'kilig', mouth: 'X', look: [-0.5, 0] } }] },
+  s01e06: { n: 6, big: ['"ISA', 'LANG"'], sticker: { text: '= 5 ORAS. SABADO.' }, color: '#FFF8EC',
+    look: { layout: 'flip', bg: 'night', prop: 'calendar' },
+    cast: [{ name: 'bruno', state: { pose: 'cup-tired', expression: 'sad', mouth: 'X', look: [-0.4, 0.2] } },
+           { name: 'sir-ramos', state: { pose: 'thumbs-up', expression: 'happy', mouth: 'A', look: [0.6, 0.1] } }] },
+  s01e07: { n: 7, big: ['WALA SI', 'BOSS'], sticker: { text: 'URGENT: JOKE LANG' },
+    look: { layout: 'prop', bg: 'burst', colors: ['#E8604C', '#C0392B'], prop: 'email', flip: true },
+    cast: [{ name: 'bruno', state: { pose: 'cup', expression: 'surprised', mouth: 'X', look: [-0.5, -0.1] } }] },
+  s01e08: { n: 8, big: ['SWELDO:', '1 MINUTO'], sticker: { text: '' },
+    look: { layout: 'split' },
+    split: [{ label: '5:00 PM · ₱18,000', color: '#3FA35B', dark: '#2E8A3A', cast: { name: 'bruno', state: { pose: 'raise-cup', expression: 'happy', mouth: 'X', look: [0.3, 0] } } },
+            { label: '5:01 PM · ₱61', color: '#D9534F', dark: '#A93226', cast: { name: 'bruno', state: { pose: 'cup-tired', expression: 'sad', mouth: 'X', look: [-0.3, 0.2] } } }] },
+  s01e09: { n: 9, big: ['SECRET', 'SANTA'], sticker: { text: '₱50 + NOTE' },
+    look: { layout: 'classic', bg: 'party', prop: 'gift' },
+    cast: [{ name: 'bruno', state: { pose: 'collar', expression: 'kilig', mouth: 'X', look: [0.5, 0] } },
+           { name: 'ms-leng', state: { pose: 'hold', expression: 'kilig', mouth: 'A', look: [-0.6, 0.1] } }] },
+  s01e10: { n: 10, big: ['SELF-RATING'], sticker: { text: '' },
+    look: { layout: 'split' },
+    split: [{ label: 'AKO: EXCEEDS', color: '#5B8DB8', dark: '#2F6A9E', cast: { name: 'bruno', state: { pose: 'thumbs-up', expression: 'confident', mouth: 'X', look: [0.4, 0] } } },
+            { label: 'KAY SIR: MEETS', color: '#8E6A8C', dark: '#6A4A68', cast: { name: 'sir-ramos', state: { pose: 'hold', expression: 'neutral', mouth: 'X', look: [-0.4, 0] } } }] },
+  s01b01: { n: 1, label: 'BONUS', big: ['SAGOT SA', 'COMMENTS'], sticker: { text: 'SINO SI L?' }, color: '#FFF8EC',
+    look: { layout: 'prop', bg: 'burst', colors: ['#6FA8DC', '#3D85C6'], prop: 'comments' },
+    cast: [{ name: 'bruno', state: { pose: 'phone', expression: 'deadpan', mouth: 'X', look: [0.4, 0.2] } }] },
+  s01b02: { n: 2, label: 'BONUS', big: ['PULITIKA', 'SA PANTRY'], sticker: { text: '"HAHA" LANG AKO' },
+    look: { layout: 'trio', bg: 'pantry' },
+    cast: [{ name: 'bruno', state: { pose: 'cup', expression: 'deadpan', mouth: 'X', look: [0, 0.05] } },
+           { name: 'oscar', state: { pose: 'point', expression: 'excited', mouth: 'A', look: [0.6, 0] }, shorts: { pose: 'shrug' } },
+           { name: 'vince', state: { pose: 'point-l', expression: 'annoyed', mouth: 'A', look: [-0.6, 0] }, shorts: { pose: 'shrug' } }] },
 };
-const E = EPISODES[epKey], L = E[kind];
-const [W, H] = kind === 'shorts' ? [1080, 1920] : [1280, 720];
+const E = EPISODES[epKey];
+const LOOK = E.look || { layout: 'classic', bg: 'office' };
+const SH = kind === 'shorts';
+const [W, H] = SH ? [1080, 1920] : [1280, 720];
 const frame = document.getElementById('frame');
 frame.style.width = W + 'px'; frame.style.height = H + 'px';
+const svgLayer = inner => frame.insertAdjacentHTML('beforeend', `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${inner}</svg>`);
 
-frame.insertAdjacentHTML('beforeend', `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
-  ${officeBackdrop(W, H, { horizon: kind === 'shorts' ? 0.5 : 0.62, id: 'th' })}
-  ${cubicle(-20, W * 0.28, H * 0.72, H, 'th')}${cubicle(W * 0.72, W + 20, H * 0.72, H, 'th')}
-</svg>`);
-el('div', 'abs vig', frame);
-const cast = el('div', 'abs', frame); cast.style.inset = '0';
-for (const c of E.cast) {
-  const a = await actor(cast, c.name, { anchor: [0, 500] });
-  a.place(c[kind].x, c[kind].y, c[kind].k);
-  a.p.apply({ blink: 0, ...c.state });
+// ---- backgrounds ----
+function rays(c1, c2, cx, cy) {
+  const n = 22, R = Math.hypot(W, H);
+  return `<rect width="${W}" height="${H}" fill="${c1}"/>` + [...Array(n)].map((_, i) => {
+    const a0 = (i * 2) * Math.PI / n, a1 = (i * 2 + 1) * Math.PI / n;
+    return `<path d="M ${cx} ${cy} L ${cx + R * Math.cos(a0)} ${cy + R * Math.sin(a0)} L ${cx + R * Math.cos(a1)} ${cy + R * Math.sin(a1)} Z" fill="${c2}"/>`;
+  }).join('') + `<circle cx="${cx}" cy="${cy}" r="${Math.min(W, H) * 0.32}" fill="#FFF8EC" opacity="0.18"/>`;
 }
-// Steve the office plant peeks in on the Shorts cover (on the 16:9 thumbnail his corner is under YouTube's time badge)
-const sv = { x: 960, y: 1920, k: 1.35 };
-if (kind === 'shorts') frame.insertAdjacentHTML('beforeend', `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g transform="translate(${sv.x} ${sv.y}) scale(${sv.k})">${steveSVG({ id: 'ts' })}</g></svg>`);
+function background(bg) {
+  const hz = SH ? 0.5 : 0.62;
+  const office = `${officeBackdrop(W, H, { horizon: hz, id: 'th' })}${cubicle(-20, W * 0.28, H * 0.72, H, 'th')}${cubicle(W * 0.72, W + 20, H * 0.72, H, 'th')}`;
+  if (bg === 'night') return office + `<rect width="${W}" height="${H}" fill="#141A44" opacity="0.62"/>` +
+    `<circle cx="${W * 0.78}" cy="${H * 0.16}" r="${H * 0.06}" fill="#FFF3C9" opacity="0.9"/>` +
+    [...Array(40)].map((_, i) => `<rect x="${(i * 197) % W}" y="${H * 0.08 + ((i * 89) % (H * 0.35))}" width="10" height="16" fill="#FFE29A" opacity="${i % 3 ? 0.5 : 0.85}"/>`).join('');
+  if (bg === 'party') return office + `<path d="M -20 ${H * 0.05} ${[...Array(9)].map((_, i) => `Q ${i * W / 8 + W / 16} ${H * 0.13} ${(i + 1) * W / 8} ${H * 0.05}`).join(' ')}" fill="none" stroke="#2E8A3A" stroke-width="${H * 0.03}" stroke-linecap="round"/>` +
+    [...Array(9)].map((_, i) => `<circle cx="${i * W / 8 + W / 16}" cy="${H * 0.115}" r="${H * 0.018}" fill="${['#E84F4F', '#F2C94C', '#2F7DD1'][i % 3]}" stroke="#1A1210" stroke-width="4"/>`).join('') +
+    `<rect width="${W}" height="${H}" fill="#C0392B" opacity="0.12"/>`;
+  if (bg === 'pantry') return `<rect width="${W}" height="${H}" fill="#F6E3A6"/>` +
+    [...Array(Math.ceil(W / 200))].map((_, i) => `<rect x="${i * 200 + 10}" y="${H * 0.03}" width="180" height="${H * 0.2}" rx="10" fill="#C98A4B" stroke="#1A1210" stroke-width="6"/><circle cx="${i * 200 + 170}" cy="${H * 0.2}" r="7" fill="#1A1210"/>`).join('') +
+    `<rect x="${W * 0.82}" y="${H * 0.28}" width="${W * 0.2}" height="${H}" rx="14" fill="#E8EEF2" stroke="#1A1210" stroke-width="6"/>` +
+    `<rect x="0" y="${H * 0.78}" width="${W}" height="${H}" fill="#B07A4A" stroke="#1A1210" stroke-width="6"/>`;
+  if (bg === 'burst') return rays(LOOK.colors[0], LOOK.colors[1], LOOK.flip ? W * 0.3 : W * 0.68, SH ? H * 0.62 : H * 0.55);
+  return office;
+}
+
+// ---- big props (each drawn in a 400x400 box, origin top-left) ----
+const PROPS = {
+  note: `<g transform="rotate(-6 200 200)"><path d="M 110 120 L 290 120 L 268 370 Q 266 390 246 390 L 154 390 Q 134 390 132 370 Z" fill="#FFF" stroke="#1A1210" stroke-width="10"/>
+    <rect x="100" y="96" width="200" height="34" rx="10" fill="#F2E6D6" stroke="#1A1210" stroke-width="10"/><rect x="128" y="220" width="144" height="56" fill="#C0392B"/>
+    <text x="200" y="262" text-anchor="middle" font-family="Arial Black" font-size="38" fill="#FFF">KAPE</text>
+    <path d="M 170 80 q -20 -30 0 -60 M 215 80 q -20 -30 0 -60" stroke="#FFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".9"/></g>
+    <g transform="rotate(9 300 250)"><rect x="200" y="170" width="200" height="190" fill="#FFE27A" stroke="#1A1210" stroke-width="8"/>
+    <text x="300" y="232" text-anchor="middle" font-family="Segoe Print, Comic Sans MS" font-weight="700" font-size="30" fill="#1A1210">You looked</text>
+    <text x="300" y="272" text-anchor="middle" font-family="Segoe Print, Comic Sans MS" font-weight="700" font-size="30" fill="#1A1210">tired today.</text>
+    <text x="300" y="330" text-anchor="middle" font-family="Segoe Print, Comic Sans MS" font-weight="700" font-size="44" fill="#C0392B">— L</text></g>`,
+  steve: `<g transform="translate(200 330) scale(0.95)">${steveSVG({ id: 'tp', title: 'OPERATIONS MANAGER' })}</g>
+    <g transform="translate(320 70) rotate(14)"><circle r="54" fill="#F2C94C" stroke="#1A1210" stroke-width="8"/><path d="M -30 -6 l 20 22 l 36 -40" stroke="#1A1210" stroke-width="12" fill="none" stroke-linecap="round"/></g>`,
+  lunchbox: `<path d="M 30 170 L 370 170 L 350 360 Q 346 380 326 380 L 74 380 Q 54 380 50 360 Z" fill="#E9EEF2" stroke="#1A1210" stroke-width="10"/>
+    <path d="M 200 176 V 376" stroke="#1A1210" stroke-width="8"/><ellipse cx="116" cy="210" rx="74" ry="28" fill="#FFF" stroke="#C9CED6" stroke-width="4"/>
+    ${[[230, 206], [276, 198], [322, 210], [252, 236], [300, 238]].map(([x, y]) => `<path d="M ${x - 22} ${y} q 22 -24 44 0 q -22 22 -44 0 Z" fill="#7A3E1E" stroke="#3A1A08" stroke-width="4"/>`).join('')}
+    <g transform="rotate(-12 120 110)"><rect x="40" y="60" width="160" height="100" rx="10" fill="#4CC65A" stroke="#1A1210" stroke-width="8"/>
+    <text x="120" y="122" text-anchor="middle" font-family="Arial Black" font-size="28" fill="#FFF">SINIGANG</text></g>
+    <path d="M 300 70 c -30 -40 -90 -10 -60 40 l 60 60 l 60 -60 c 30 -50 -30 -80 -60 -40 z" fill="#FF6F8E" stroke="#1A1210" stroke-width="8" transform="translate(0 -20) scale(0.8) translate(90 20)"/>`,
+  calendar: `<rect x="40" y="40" width="250" height="280" rx="16" fill="#FFF" stroke="#1A1210" stroke-width="10"/><rect x="40" y="40" width="250" height="74" rx="16" fill="#E74C3C" stroke="#1A1210" stroke-width="10"/>
+    <text x="165" y="94" text-anchor="middle" font-family="Arial Black" font-size="38" fill="#FFF">SABADO</text>
+    <text x="165" y="270" text-anchor="middle" font-family="Arial Black" font-size="130" fill="#1A1210">13</text>
+    <ellipse cx="165" cy="222" rx="96" ry="78" fill="none" stroke="#E74C3C" stroke-width="10" transform="rotate(-8 165 222)"/>
+    <g transform="translate(300 300)"><circle r="86" fill="#FFF" stroke="#1A1210" stroke-width="10"/><path d="M 0 0 V -60 M 0 0 L 44 22" stroke="#1A1210" stroke-width="12" stroke-linecap="round"/><circle r="10" fill="#C0392B"/></g>`,
+  email: `<rect x="20" y="90" width="360" height="250" rx="18" fill="#FFF8EC" stroke="#1A1210" stroke-width="10"/><path d="M 24 96 L 200 230 L 376 96" fill="none" stroke="#1A1210" stroke-width="10" stroke-linejoin="round"/>
+    <g transform="rotate(-12 200 220)"><rect x="70" y="190" width="260" height="84" rx="10" fill="#FFF8EC" stroke="#C0392B" stroke-width="10"/>
+    <text x="200" y="252" text-anchor="middle" font-family="Arial Black" font-size="54" fill="#C0392B" textLength="220" lengthAdjust="spacingAndGlyphs">URGENT</text></g>
+    <text x="200" y="70" text-anchor="middle" font-family="Arial Black" font-size="34" fill="#1A1210">FW: FW: FW:</text>`,
+  gift: `<rect x="80" y="150" width="240" height="200" rx="12" fill="#C0392B" stroke="#1A1210" stroke-width="10"/><rect x="180" y="150" width="40" height="200" fill="#F2C94C"/><rect x="80" y="230" width="240" height="40" fill="#F2C94C"/>
+    <path d="M 200 150 q -90 -90 -110 -10 q 50 20 110 10 q 60 10 110 -10 q -20 -80 -110 10" fill="#F2C94C" stroke="#1A1210" stroke-width="8"/>
+    <g transform="rotate(10 300 300)"><rect x="240" y="250" width="150" height="120" fill="#FFE27A" stroke="#1A1210" stroke-width="6"/><text x="315" y="320" text-anchor="middle" font-family="Arial Black" font-size="30" fill="#C0392B">₱50</text></g>`,
+  comments: [['Sino si L??', 30, 40, -3], ['Steve promoted. Masakit?', 10, 170, 2], ['I-staple mo na, Kevin!', 50, 300, -2]].map(([t, x, y, r]) =>
+    `<g transform="rotate(${r} ${x + 170} ${y + 50})"><rect x="${x}" y="${y}" width="360" height="100" rx="20" fill="#FFF" stroke="#1A1210" stroke-width="8"/>
+    <circle cx="${x + 46}" cy="${y + 50}" r="28" fill="#FFE27A" stroke="#1A1210" stroke-width="5"/><text x="${x + 88}" y="${y + 60}" font-family="Segoe UI, Arial" font-weight="800" font-size="30" fill="#1A1210"${t.length > 14 ? ' textLength="250" lengthAdjust="spacingAndGlyphs"' : ''}>${t}</text></g>`).join(''),
+};
+const propSVG = (name, x, y, size, rot = 0) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${size / 400}) translate(-200 -200)">${PROPS[name]}</g>`;
+
+// ---- layouts: where the text, cast and prop go ----
+const T = SH ? { cx: 540, top: 430, size: 150, sticker: 64 } : { cx: 690, top: 50, size: 118, sticker: 50 };
+const fit = lines => { const m = Math.max(...lines.map(l => l.length)); return m <= 7 ? 1.08 : m <= 9 ? 0.95 : m <= 11 ? 0.82 : 0.7; };
+let textAt = { cx: T.cx, top: T.top, size: T.size * fit(E.big), rot: -4 };
+let stickerAt = { cx: T.cx, top: SH ? 820 : 300, size: T.sticker, rot: 3 };
+let slots = [], prop = null, logoAt = SH ? { cx: 540, top: 120, w: 520 } : { right: 24, top: 18, w: 210 }, epAt = SH ? { left: 60, top: 70, size: 44 } : { left: 36, top: 30, size: 34 };
+const lay = LOOK.layout;
+if (!E.look) slots = E.cast.map(c => c[kind]);                        // Ep. 1-2: their own positions
+else if (lay === 'classic') { slots = SH ? [{ x: 330, y: 2240, k: 1.55 }, { x: 800, y: 2060, k: 1.3 }] : [{ x: 250, y: 1130, k: 1.22 }, { x: 1110, y: 1060, k: 1.0 }];
+  if (LOOK.prop) prop = SH ? { x: 560, y: 1320, size: 300, rot: -8 } : { x: 690, y: 520, size: 230, rot: -8 }; }
+else if (lay === 'flip') { slots = SH ? [{ x: 720, y: 2240, k: 1.6 }, { x: 260, y: 2060, k: 1.3 }] : [{ x: 1030, y: 1130, k: 1.22 }, { x: 160, y: 1080, k: 1.0 }];
+  textAt.cx = SH ? 540 : 540; stickerAt.cx = textAt.cx;
+  if (LOOK.prop) prop = SH ? { x: 330, y: 1260, size: 340, rot: -8 } : { x: 470, y: 520, size: 250, rot: -8 }; }
+else if (lay === 'closeup') { slots = SH ? [{ x: 600, y: 3050, k: 2.5 }] : [{ x: 960, y: 1560, k: 2.1 }];
+  textAt = SH ? { cx: 540, top: 400, size: 190 * fit(E.big), rot: -4 } : { cx: 400, top: 90, size: 150 * fit(E.big), rot: -4 };
+  stickerAt = SH ? { cx: 540, top: 800, size: 64, rot: 3 } : { cx: 400, top: 410, size: 46, rot: 3 };
+  if (LOOK.prop) prop = SH ? { x: 260, y: 1280, size: 360, rot: -10 } : { x: 330, y: 590, size: 250, rot: -8 };
+  if (!SH) epAt = { left: 36, top: 640, size: 34 }; }
+else if (lay === 'prop') { const fl = !!LOOK.flip;
+  slots = SH ? [{ x: fl ? 800 : 280, y: 2280, k: 1.55 }] : [{ x: fl ? 1060 : 220, y: 1150, k: 1.22 }];
+  prop = SH ? { x: fl ? 430 : 650, y: 1240, size: 560, rot: fl ? 5 : -5 } : { x: fl ? 330 : 950, y: 430, size: 450, rot: fl ? 5 : -5 };
+  textAt = SH ? { cx: 540, top: 400, size: 150 * fit(E.big), rot: -4 } : { cx: fl ? 860 : 470, top: 60, size: 118 * fit(E.big), rot: -4 };
+  stickerAt = SH ? { cx: 540, top: 760, size: 60, rot: 3 } : { cx: textAt.cx, top: 330, size: 46, rot: 3 };
+  if (!SH && fl) { logoAt = { left: 24, top: 18, w: 200 }; epAt = { left: 36, top: 640, size: 34 }; } }
+else if (lay === 'trio') { slots = SH ? [{ x: 540, y: 2260, k: 1.5 }, { x: 190, y: 2120, k: 1.25 }, { x: 890, y: 2120, k: 1.25 }] : [{ x: 640, y: 1150, k: 1.15 }, { x: 200, y: 1090, k: 0.98 }, { x: 1080, y: 1090, k: 0.98 }];
+  textAt = SH ? { cx: 540, top: 400, size: 140 * fit(E.big), rot: -3 } : { cx: 640, top: 34, size: 96 * fit(E.big), rot: -3 };
+  stickerAt = SH ? { cx: 540, top: 740, size: 60, rot: 3 } : { cx: 640, top: 240, size: 44, rot: 3 };
+  }
+
+// ---- draw ----
+if (lay === 'split') {
+  const [A, B] = E.split, mid = W / 2;
+  svgLayer(`<rect width="${W}" height="${H}" fill="${A.color}"/><path d="M ${mid + 60} 0 L ${W} 0 L ${W} ${H} L ${mid - 60} ${H} Z" fill="${B.color}"/>
+    ${[A, B].map((P, i) => [...Array(14)].map((_, j) => `<circle cx="${(i ? mid : 0) + ((j * 137) % mid)}" cy="${(j * 173) % H}" r="${SH ? 40 : 24}" fill="${P.dark}" opacity="0.35"/>`).join('')).join('')}
+    <path d="M ${mid + 60} 0 L ${mid - 60} ${H}" stroke="#1A1210" stroke-width="14"/>`);
+  const cast = el('div', 'abs', frame); cast.style.inset = '0';
+  const sp = SH ? [{ x: 280, y: 2280, k: 1.5 }, { x: 800, y: 2280, k: 1.5 }] : [{ x: 330, y: 1090, k: 1.0 }, { x: 950, y: 1090, k: 1.0 }];
+  for (const [i, P] of [A, B].entries()) { const a = await actor(cast, P.cast.name, { anchor: [0, 500] }); a.place(sp[i].x, sp[i].y, sp[i].k); a.p.apply({ blink: 0, ...P.cast.state }); }
+  for (const [i, P] of [A, B].entries()) {
+    const lb = el('div', 'abs sticker', frame, P.label);
+    place(lb, SH ? { cx: i ? 810 : 270, top: 1060, size: 38, rot: i ? 4 : -4 } : { cx: i ? 960 : 320, top: 260, size: 38, rot: i ? 4 : -4 });
+    lb.style.background = i ? '#FFE1DC' : '#E3F5DA';
+  }
+  const vs = el('div', 'abs ep', frame, 'VS'); vs.style.cssText += SH ? 'left:478px;top:1040px;font-size:56px;background:#1A1210' : 'left:595px;top:300px;font-size:44px;background:#1A1210';
+  textAt = SH ? { cx: 540, top: 380, size: 140 * fit(E.big), rot: -3 } : { cx: 640, top: 40, size: 104 * fit(E.big), rot: -3 };
+} else {
+  svgLayer(background(LOOK.bg || 'office'));
+  if (LOOK.bg !== 'burst') el('div', 'abs vig', frame);
+  if (prop && lay !== 'prop') svgLayer(propSVG(LOOK.prop, prop.x, prop.y, prop.size, prop.rot));
+  const cast = el('div', 'abs', frame); cast.style.inset = '0';
+  for (const [i, c] of E.cast.entries()) { const a = await actor(cast, c.name, { anchor: [0, 500] }); a.place(slots[i].x, slots[i].y, slots[i].k); a.p.apply({ blink: 0, ...c.state, ...(SH && c.shorts || {}) }); }
+  if (prop && lay === 'prop') svgLayer(`<g style="filter:drop-shadow(0 12px 0 rgba(26,18,16,.35))">${propSVG(LOOK.prop, prop.x, prop.y, prop.size, prop.rot)}</g>`);
+  // Steve peeks in on the classic Shorts cover (on the 16:9 thumbnail his corner is under YouTube's time badge)
+  if (SH && (!E.look || lay === 'classic')) svgLayer(`<g transform="translate(960 1920) scale(1.35)">${steveSVG({ id: 'ts' })}</g>`);
+}
 
 function place(node, p) { node.style.fontSize = p.size + 'px'; node.style.top = p.top + 'px'; node.style.transform = `translateX(-50%) rotate(${p.rot || 0}deg)`; node.style.left = p.cx + 'px'; }
+const L = E.look ? { big: textAt, sticker: stickerAt, ep: epAt, logo: SH ? logoAt : null } : E[kind];
 const big = el('div', 'abs big', frame, E.big.join('<br>')); place(big, L.big);
-const st = el('div', 'abs sticker', frame, E.sticker.word ? `${E.sticker.pre}<s>${E.sticker.word}<i class="strike"></i></s>${E.sticker.post}` : E.sticker.text); place(st, L.sticker);
-const ep = el('div', 'abs ep', frame, `EP. ${E.n}`); ep.style.cssText += `left:${L.ep.left}px;top:${L.ep.top}px;font-size:${L.ep.size}px`;
+if (E.color) big.style.color = E.color;
+if (E.sticker.text || E.sticker.word) { const st = el('div', 'abs sticker', frame, E.sticker.word ? `${E.sticker.pre}<s>${E.sticker.word}<i class="strike"></i></s>${E.sticker.post}` : E.sticker.text); place(st, L.sticker); }
+const ep = el('div', 'abs ep', frame, E.label || `EP. ${E.n}`); ep.style.cssText += `left:${L.ep.left}px;top:${L.ep.top}px;font-size:${L.ep.size}px`;
 if (L.logo) { const lg = el('div', 'abs', frame, logoSVG({ id: 'tl' })); lg.style.cssText += `width:${L.logo.w}px;left:${L.logo.cx - L.logo.w / 2}px;top:${L.logo.top}px;filter:drop-shadow(0 10px 0 rgba(26,18,16,.35))`; }
-else { const lg = el('div', 'abs', frame, logoSVG({ id: 'tl' })); lg.style.cssText += 'width:210px;right:24px;top:18px;filter:drop-shadow(0 6px 0 rgba(26,18,16,.35))'; }
+else { const la = E.look ? logoAt : { right: 24, top: 18, w: 210 }; const lg = el('div', 'abs', frame, logoSVG({ id: 'tl' })); lg.style.cssText += `width:${la.w}px;${la.left !== undefined ? 'left:' + la.left : 'right:' + la.right}px;top:${la.top}px;filter:drop-shadow(0 6px 0 rgba(26,18,16,.35))`; }
 
 if (q.has('guides')) {
   const g = kind === 'shorts' ? [{ x: 0, y: 285, w: 1080, h: 1350, label: 'feed crop 4:5' }] : [{ x: 1100, y: 640, w: 170, h: 70, label: 'time' }];

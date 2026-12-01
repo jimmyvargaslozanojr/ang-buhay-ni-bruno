@@ -15,6 +15,18 @@ import { steveSVG, officeBackdrop, cubicle } from './props.js';
 
 export { W, H, ease, track, step, prog, clamp, el, popStyle, apply, idleBob };
 
+/** Camera from keys [{t, v: [fx, fy, zoom], cut?}]: eased between keys, hard cut where cut is set. */
+export function camTrack(CAM) {
+  CAM = [...CAM].sort((a, b) => a.t - b.t);
+  return t => {
+    let i = 0; while (i < CAM.length - 1 && CAM[i + 1].t <= t) i++;
+    const a = CAM[i], b = CAM[i + 1];
+    if (!b || b.cut) return a.v;
+    const k = ease.inOut(prog(t, a.t, b.t - a.t));
+    return a.v.map((v, j) => v + (b.v[j] - v) * k);
+  };
+}
+
 const CSS = `
   :root { --red: #C0392B; --note: #FFD66B; --blue: #5E9CC8; --ink: #1A1210; --cream: #FFF8EC; --green: #4E9A3A; }
   html, body { margin: 0; background: #000; }
@@ -115,6 +127,33 @@ const SETS = {
       <path class="clock-h" d="M 0 8 V -38" stroke="#1A1210" stroke-width="10" stroke-linecap="round"/><path class="clock-m" d="M 0 10 V -58" stroke="#C0392B" stroke-width="6" stroke-linecap="round"/><circle r="8" fill="#1A1210"/></g>
     <g transform="translate(60 980)"><rect width="150" height="170" rx="10" fill="#FFD66B" stroke="#8A6A10" stroke-width="4" transform="rotate(-4)"/><text x="72" y="70" text-anchor="middle" font-family="Arial Black" font-size="24" fill="#1A1210" transform="rotate(-4)">MEETING</text><text x="72" y="104" text-anchor="middle" font-family="Arial Black" font-size="24" fill="#1A1210" transform="rotate(-4)">ROOM B</text><text x="72" y="140" text-anchor="middle" font-family="Arial" font-weight="700" font-size="20" fill="#7A5A10" transform="rotate(-4)">(booked 9-5)</text></g>
     <rect x="0" y="1596" width="1080" height="324" fill="url(#floor)"/>`,
+  // comfort room: the camera is the mirror. Tiles, a stall door, the CR sign; the sink counter is in the front layer
+  cr: `<rect width="1080" height="1920" fill="#CFE6E2"/>
+    <g opacity="0.55" stroke="#9FC4BE" stroke-width="5">${[...Array(16)].map((_, i) => `<path d="M 0 ${i * 120} H 1080"/>`).join('')}${[...Array(10)].map((_, i) => `<path d="M ${i * 120} 0 V 1920"/>`).join('')}</g>
+    <g transform="translate(700 520)"><rect width="330" height="1080" rx="10" fill="#7FA7C9" stroke="#1A1210" stroke-width="10"/><rect x="24" y="24" width="282" height="1032" rx="6" fill="none" stroke="#5E86A8" stroke-width="6"/>
+      <circle cx="40" cy="560" r="14" fill="#C9CED6" stroke="#1A1210" stroke-width="5"/><rect x="230" y="60" width="70" height="40" rx="6" fill="#C0392B"/><text x="265" y="88" text-anchor="middle" font-family="Arial Black" font-size="20" fill="#fff">OCC.</text></g>
+    <g transform="translate(110 360)"><rect width="200" height="120" rx="14" fill="#2F7DD1" stroke="#1A1210" stroke-width="7"/><text x="100" y="84" text-anchor="middle" font-family="Segoe UI Black, Arial Black" font-size="64" fill="#fff">CR</text></g>
+    <g transform="translate(90 560)"><rect width="230" height="150" rx="8" fill="#FFF8EC" stroke="#1A1210" stroke-width="5" transform="rotate(-3)"/><text x="112" y="64" text-anchor="middle" font-family="Arial Black" font-size="24" fill="#C0392B" transform="rotate(-3)">PAKI-FLUSH</text><text x="112" y="104" text-anchor="middle" font-family="Arial" font-weight="700" font-size="22" fill="#1A1210" transform="rotate(-3)">- Management</text></g>
+    <rect x="0" y="1600" width="1080" height="320" fill="#B8D3CE"/>`,
+  // pantry: cabinets, fridge, water dispenser, microwave, a rules notice; the counter is in the front layer
+  pantry: `<rect width="1080" height="1920" fill="#F3DFAE"/><rect y="0" width="1080" height="200" fill="#FBEFD2"/>
+    <g>${[0, 1, 2].map(i => `<rect x="${40 + i * 230}" y="230" width="210" height="300" rx="10" fill="#C98E5A" stroke="#1A1210" stroke-width="7"/><circle cx="${40 + i * 230 + 180}" cy="400" r="10" fill="#F2C94C" stroke="#1A1210" stroke-width="4"/>`).join('')}</g>
+    <g transform="translate(760 360)"><rect width="270" height="1200" rx="20" fill="#E9EEF2" stroke="#1A1210" stroke-width="9"/><path d="M 0 440 H 270" stroke="#1A1210" stroke-width="7"/><rect x="230" y="120" width="16" height="200" rx="6" fill="#9AA4AC"/><rect x="230" y="520" width="16" height="260" rx="6" fill="#9AA4AC"/>
+      <rect x="40" y="60" width="120" height="90" fill="#FFD66B" transform="rotate(-6 100 105)"/><text x="98" y="112" text-anchor="middle" font-family="Arial Black" font-size="20" fill="#1A1210" transform="rotate(-6 100 105)">LABEL!</text></g>
+    <g transform="translate(60 640)"><rect width="300" height="210" rx="10" fill="#FFF8EC" stroke="#1A1210" stroke-width="6" transform="rotate(-2)"/>
+      <text x="150" y="56" text-anchor="middle" font-family="Arial Black" font-size="30" fill="#C0392B" transform="rotate(-2)">PANTRY RULES</text>
+      ${['1. Label your baon', '2. Hugasan ang mug', '3. Walang away'].map((x, i) => `<text x="28" y="${104 + i * 38}" font-family="Arial" font-weight="700" font-size="24" fill="#1A1210" transform="rotate(-2)">${x}</text>`).join('')}</g>
+    <g transform="translate(470 610)"><rect width="200" height="130" rx="10" fill="#3A3E46" stroke="#1A1210" stroke-width="7"/><rect x="18" y="18" width="120" height="94" rx="6" fill="#1E2228"/><circle cx="168" cy="44" r="10" fill="#9AA4AC"/><rect x="154" y="70" width="28" height="10" rx="4" fill="#4CC65A"/></g>
+    <rect x="0" y="1560" width="1080" height="360" fill="#C9A878"/><g opacity="0.3" stroke="#8A6A40" stroke-width="4">${[...Array(10)].map((_, i) => `<path d="M ${i * 120} 1560 V 1920"/>`).join('')}</g>`,
+  // Christmas party: the office with garlands, Kevin's paper parol and a banner
+  party: `${OFFICE_BG}${cubicle(-20, 1100, 1060, 900, 'ep')}
+    <path d="M -20 300 Q 135 380 270 300 Q 405 380 540 300 Q 675 380 810 300 Q 945 380 1100 300" fill="none" stroke="#2E8A3A" stroke-width="26" stroke-linecap="round"/>
+    ${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<circle cx="${70 + i * 135}" cy="${338 + (i % 2) * 10}" r="16" fill="${['#E84F4F', '#F2C94C', '#2F7DD1'][i % 3]}" stroke="#1A1210" stroke-width="4"/>`).join('')}
+    <g transform="translate(540 470)"><rect x="-330" y="-56" width="660" height="112" rx="14" fill="#C0392B" stroke="#1A1210" stroke-width="8"/>
+      <text x="0" y="22" text-anchor="middle" font-family="Segoe UI Black, Arial Black" font-size="58" textLength="580" lengthAdjust="spacingAndGlyphs" fill="#FFF8EC">MERRY CHRISTMAS!</text></g>
+    <g class="parol" transform="translate(900 700)"><path d="M 0 -120 L 30 -38 L 116 -38 L 46 12 L 72 96 L 0 46 L -72 96 L -46 12 L -116 -38 L -30 -38 Z" fill="#F2C94C" stroke="#1A1210" stroke-width="7" stroke-linejoin="round"/>
+      <circle r="26" fill="#E84F4F" stroke="#1A1210" stroke-width="5"/><path d="M -40 80 l -10 120 M 0 60 l 0 150 M 40 80 l 10 120" stroke="#E84F4F" stroke-width="8"/>
+      <text x="0" y="250" text-anchor="middle" font-family="Arial" font-weight="800" font-size="22" fill="#1A1210">gawa ni Kevin</text></g>`,
 };
 const FRONTS = {
   desk: `<g id="desk-g"><rect x="-20" y="1440" width="1120" height="44" rx="10" fill="url(#deskTop)" stroke="#1A1210" stroke-width="6"/>
@@ -134,6 +173,18 @@ const FRONTS = {
       ${[[-110, -14], [100, -14], [-150, -38]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="40" ry="26" fill="#D98E48" stroke="#1A1210" stroke-width="5"/><path d="M ${x - 22} ${y - 8} q 22 -12 44 0" fill="none" stroke="#F2C590" stroke-width="5"/>`).join('')}</g>
     <g transform="translate(250 1420)"><path d="M -110 0 L -96 -120 L 96 -120 L 110 0 Z" fill="#3A3E46" stroke="#1A1210" stroke-width="6"/><circle cx="0" cy="-62" r="12" fill="#9AA4AC"/></g>
     <g transform="translate(720 1424)"><path d="M -30 0 L -34 -62 L 34 -62 L 30 0 Z" fill="#FFF" stroke="#1A1210" stroke-width="6"/><rect x="-34" y="-44" width="68" height="20" fill="#C0392B"/><path d="M 32 -50 q 26 0 24 18 q -2 16 -26 14" fill="none" stroke="#1A1210" stroke-width="6"/></g></g>`,
+  cr: `<rect x="-20" y="1440" width="1120" height="40" rx="10" fill="#FFFFFF" stroke="#1A1210" stroke-width="6"/><rect x="0" y="1476" width="1080" height="444" fill="#E4ECEE"/>
+    <path d="M 380 1444 Q 540 1520 700 1444" fill="#D6E2E6" stroke="#1A1210" stroke-width="6"/><path d="M 540 1400 v -50 q 0 -20 30 -20 h 40" fill="none" stroke="#9AA4AC" stroke-width="18" stroke-linecap="round"/>
+    <g transform="translate(180 1440)"><path d="M -36 0 L -30 -90 L 30 -90 L 36 0 Z" fill="#7FC8FF" stroke="#1A1210" stroke-width="5"/><path d="M -6 -90 L -16 -190 M 10 -90 L 20 -180" stroke="#E84F4F" stroke-width="10" stroke-linecap="round"/></g>
+    <g transform="translate(860 1440)"><rect x="-40" y="-110" width="80" height="110" rx="14" fill="#F2C94C" stroke="#1A1210" stroke-width="5"/><rect x="-16" y="-136" width="32" height="30" fill="#9AA4AC" stroke="#1A1210" stroke-width="4"/><text x="0" y="-40" text-anchor="middle" font-family="Arial Black" font-size="18" fill="#1A1210">SOAP</text></g>`,
+  pantry: `<rect x="-20" y="1440" width="1120" height="44" rx="10" fill="#E9E1D0" stroke="#1A1210" stroke-width="6"/><rect x="0" y="1480" width="1080" height="440" fill="#A97A4A"/><path d="M 0 1540 H 1080" stroke="#7A5434" stroke-width="6"/>
+    <g transform="translate(150 1444)"><rect x="-80" y="-120" width="160" height="120" rx="8" fill="#C0392B" stroke="#1A1210" stroke-width="6"/><text x="0" y="-62" text-anchor="middle" font-family="Arial Black" font-size="26" fill="#FFF">3-in-1</text><text x="0" y="-28" text-anchor="middle" font-family="Arial Black" font-size="20" fill="#FFD66B">COFFEE</text></g>
+    <g transform="translate(940 1444)"><path d="M -34 0 L -38 -70 L 38 -70 L 34 0 Z" fill="#FFF" stroke="#1A1210" stroke-width="6"/><path d="M 36 -56 q 28 0 26 20 q -2 18 -28 16" fill="none" stroke="#1A1210" stroke-width="6"/><rect x="-38" y="-48" width="76" height="20" fill="#2F7DD1"/></g>`,
+  party: `<g><rect x="-20" y="1440" width="1120" height="44" rx="10" fill="#C0392B" stroke="#1A1210" stroke-width="6"/><rect x="0" y="1480" width="1080" height="440" fill="#8A2424"/>
+    ${[...Array(14)].map((_, i) => `<path d="M ${i * 80} 1484 l 40 60 l 40 -60" fill="#F2C94C" stroke="#1A1210" stroke-width="4"/>`).join('')}
+    <g transform="translate(220 1444)"><ellipse cx="0" cy="-20" rx="120" ry="30" fill="#FFF" stroke="#1A1210" stroke-width="6"/><path d="M -90 -34 q 30 -50 90 -40 q 60 -10 90 40" fill="#E8B04A" stroke="#1A1210" stroke-width="5"/><text x="0" y="-60" text-anchor="middle" font-family="Arial Black" font-size="22" fill="#7A4A10">PANCIT</text></g>
+    <g transform="translate(860 1444)"><rect x="-90" y="-120" width="180" height="120" rx="6" fill="#2E8A3A" stroke="#1A1210" stroke-width="6"/><rect x="-14" y="-120" width="28" height="120" fill="#F2C94C"/><path d="M -90 -60 H 90" stroke="#F2C94C" stroke-width="24"/><path d="M 0 -120 q -50 -50 -60 -10 q 30 10 60 10 q 30 0 60 -10 q -10 -40 -60 10" fill="#F2C94C" stroke="#1A1210" stroke-width="5"/></g>
+    <g id="steve-g" transform="translate(560 1446) scale(1.05)" opacity="0">${steveSVG({ id: 'pt' })}</g></g>`,
   office: '', board: '',
 };
 
@@ -182,6 +233,12 @@ export async function createEpisode({ code, set = 'desk', next }) {
       const ph = el('div', 'k-phone', $('insert'), `<div class="app"><div class="av">${av}</div><div>${name}<small>${sub}</small></div></div><div class="body"></div>`);
       const body = ph.querySelector('.body');
       for (const m of msgs) { const e = el('div', 'msg' + (m.me ? ' me' : ''), body, m.text + (m.time ? `<i>${m.time}</i>` : '')); timed.push({ e, a: m.at, b: 1e9, anim: 'pop' }); }
+      timed.push({ e: ph, a, b, anim: 'slide', from: 400 });
+      return ph;
+    },
+    /** Generic phone screen (GCash list, voice note, email, comments): app bar + free HTML body, shown a..b. */
+    phone(title, sub, bodyHTML, a, b, { color = '#2F7DD1', av = '📱' } = {}) {
+      const ph = el('div', 'k-phone', $('insert'), `<div class="app" style="background:${color}"><div class="av" style="background:#fff3">${av}</div><div>${title}<small>${sub}</small></div></div><div class="body">${bodyHTML}</div>`);
       timed.push({ e: ph, a, b, anim: 'slide', from: 400 });
       return ph;
     },

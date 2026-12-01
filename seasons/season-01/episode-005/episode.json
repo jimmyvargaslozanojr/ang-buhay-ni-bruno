@@ -4,7 +4,7 @@
   "episode": 5,
   "type": "episode",
   "title": "Ang Baon",
-  "duration": 55,
+  "duration": 46,
   "format": "9:16",
   "resolution": "1080x1920",
   "fps": 30,
@@ -15,189 +15,263 @@
     "kevin",
     "nanay"
   ],
-  "locations": [],
+  "locations": [
+    "bruno_desk",
+    "pantry"
+  ],
   "arc": "Daily life + kilig",
   "outro_question": "Ano'ng pinaka-awkward na baon ninyo sa opisina?",
-  "status": "script",
+  "status": "animation",
   "script": "script/episode-005-script.md",
   "scenes": [
     {
       "scene_id": 1,
-      "name": "",
-      "location": "",
-      "start_sec": 0,
-      "duration_sec": 3,
-      "characters": [],
-      "camera": "",
-      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "name": "Fixed Intro",
+      "location": "bruno_desk",
+      "start_sec": 0.0,
+      "duration_sec": 3.36,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno fixes his lanyard, taps his coffee cup twice, looks at camera. Logo title card.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
         }
       ],
-      "sfx": "2 taps sa cup + \"da-da\" sting"
+      "sfx": "2 cup taps + \"da-da\" sting",
+      "on_screen_text": [
+        "ANG BUHAY NI BRUNO · Ep. 5"
+      ]
     },
     {
       "scene_id": 2,
-      "name": "",
-      "location": "",
-      "start_sec": 3,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno, baon sa desk, deadpan",
+      "name": "Extra Ulam",
+      "location": "bruno_desk",
+      "start_sec": 3.36,
+      "duration_sec": 6.08,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno's baon on the desk, deadpan.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "May extra ulam sa baon ko. Hindi ko nilagyan. At hindi si Nanay ang naglagay."
+          "text": "May extra ulam sa baon ko. Hindi ako ang naglagay."
+        },
+        {
+          "character": "bruno",
+          "text": "At hindi rin si Nanay."
         }
       ],
-      "sfx": "Light comedic sting"
+      "sfx": "light sting",
+      "on_screen_text": [
+        "EXTRA ULAM: SINO? 🍱"
+      ]
     },
     {
       "scene_id": 3,
-      "name": "",
-      "location": "",
-      "start_sec": 8,
-      "duration_sec": 10,
-      "characters": [],
-      "camera": "",
-      "action": "Open baon: adobo + rice; Ms. Leng sa background",
+      "name": "Adobo",
+      "location": "pantry",
+      "start_sec": 9.44,
+      "duration_sec": 7.71,
+      "characters": [
+        "bruno",
+        "ms-leng"
+      ],
+      "action": "Open baon: adobo + rice; Ms. Leng explains.",
       "dialogue": [
         {
+          "character": "ms-leng",
+          "text": "Ginawan kita ng extra. Adobo 'yan."
+        },
+        {
           "character": "bruno",
-          "text": "Sabi ni Ms. Leng, 'Ginawan kita ng extra. Akala ko ikaw 'yung laging nasa meeting.' Adobo, kanin, at isang sachet ng sinigang — baon na baon talaga."
+          "text": "Adobo, kanin, at isang sachet ng sinigang. Baon na baon talaga."
         }
       ],
-      "sfx": "Sparkle ✨"
+      "sfx": "sparkle",
+      "on_screen_text": [
+        "GINAWAN KA NG EXTRA 💌"
+      ]
     },
     {
       "scene_id": 4,
-      "name": "",
-      "location": "",
-      "start_sec": 18,
-      "duration_sec": 8,
-      "characters": [],
-      "camera": "",
-      "action": "Kevin, from behind; Bruno hinila ang kwelyo, itinago ang sachet sa likod — lumabas pa rin",
+      "name": "Sachet ng Kilig",
+      "location": "pantry",
+      "start_sec": 17.15,
+      "duration_sec": 11.76,
+      "characters": [
+        "bruno",
+        "kevin",
+        "ms-leng"
+      ],
+      "action": "Kevin teases; Bruno hides the sachet behind his back; it still shows.",
       "dialogue": [
         {
+          "character": "kevin",
+          "text": "Bruno, you're blushing!"
+        },
+        {
           "character": "bruno",
-          "text": "Kevin: 'Bruno, you're blushing!' Sabi ko, 'Hindi. Mainit lang ang… ulam.' Sabi ni Ms. Leng, 'Room temp na, Bruno.' Itinago ko ang sachet — lumabas pa rin. 'Ano 'yan?' 'Sinigang, Kevin. Pang-kilig.'"
+          "text": "Hindi. Mainit lang ang… ulam."
+        },
+        {
+          "character": "ms-leng",
+          "text": "Room temp na 'yan, Bruno."
+        },
+        {
+          "character": "kevin",
+          "text": "Ano 'yang tinatago mo?"
+        },
+        {
+          "character": "bruno",
+          "text": "Sinigang, Kevin. Pang-kilig."
         }
       ],
-      "sfx": "Sparkle + 1 heart + sachet crinkle 💗"
+      "sfx": "sparkle + heart + sachet crinkle",
+      "on_screen_text": [
+        "MAINIT LANG ANG… ULAM? 🍱😳",
+        "SACHET NG KILIG 🍲💗"
+      ]
     },
     {
       "scene_id": 5,
-      "name": "",
-      "location": "",
-      "start_sec": 26,
-      "duration_sec": 8,
-      "characters": [],
-      "camera": "",
-      "action": "Phone buzz — text ni Nanay",
+      "name": "Text ni Nanay",
+      "location": "pantry",
+      "start_sec": 28.91,
+      "duration_sec": 4.84,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Phone buzz: Nanay (text only).",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "May text si Nanay: 'Anak, may baon ka ba? 'Wag bibili ng kape.' Sabi ko, 'May baon, Nanay. At may dumating pa.' Sabi niya, 'Sino ang naglagay? Hindi ako 'yan.'"
+          "text": "May text si Nanay."
+        },
+        {
+          "character": "bruno",
+          "text": "Sagot niya: \"Hindi ako 'yan, anak.\""
         }
       ],
-      "sfx": "Notification ping + rimshot"
+      "sfx": "ping + rimshot",
+      "on_screen_text": [
+        "HINDI AKO 'YAN, ANAK 📱"
+      ]
     },
     {
       "scene_id": 6,
-      "name": "",
-      "location": "",
-      "start_sec": 34,
-      "duration_sec": 9,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno freeze; Ms. Leng small shrug",
+      "name": "Araw-araw",
+      "location": "pantry",
+      "start_sec": 33.75,
+      "duration_sec": 5.82,
+      "characters": [
+        "bruno",
+        "ms-leng"
+      ],
+      "action": "Bruno freezes; Ms. Leng shrugs.",
       "dialogue": [
         {
+          "character": "ms-leng",
+          "text": "Ako 'yon. Sorry, nag-overthink lang."
+        },
+        {
           "character": "bruno",
-          "text": "Sabi ni Ms. Leng, 'Ako. Sorry, overthink lang.' Sabi ko, 'Okay lang. Pwede bang araw-araw?'"
+          "text": "Okay lang. Pwede bang araw-araw?"
         }
       ],
-      "sfx": "Soft music swell"
+      "sfx": "soft music swell",
+      "on_screen_text": [
+        "PWEDE BANG ARAW-ARAW? 🥺"
+      ]
     },
     {
       "scene_id": 7,
-      "name": "",
-      "location": "",
-      "start_sec": 43,
-      "duration_sec": 7,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno to camera, tipid na ngiti",
+      "name": "Ulam + Kilig",
+      "location": "bruno_desk",
+      "start_sec": 39.57,
+      "duration_sec": 4.21,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno to camera, small smile.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Dati, baon ko ay ulam. Ngayon… ulam + kilig."
+          "text": "Dati, ang baon ko, ulam lang. Ngayon… ulam plus kilig."
         }
       ],
-      "sfx": "Music swell"
+      "sfx": "music swell",
+      "on_screen_text": [
+        "ULAM + KILIG 🍱💗"
+      ]
     },
     {
       "scene_id": 8,
-      "name": "",
-      "location": "",
-      "start_sec": 50,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno itinaas ang cup, shrug",
+      "name": "Fixed Outro",
+      "location": "bruno_desk",
+      "start_sec": 43.78,
+      "duration_sec": 2.13,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno raises his cup, small smile.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "If you know, you know."
         }
       ],
-      "sfx": "Cup tap + outro sting 🎵"
+      "sfx": "cup tap + outro sting",
+      "on_screen_text": [
+        "IF YOU KNOW, YOU KNOW",
+        "Ano'ng pinaka-awkward na baon ninyo sa opisina? 👇"
+      ]
     }
   ],
   "on_screen_text": [
     {
-      "start_sec": 0,
-      "text": "ANG BUHAY NI BRUNO ☕"
+      "scene_id": 1,
+      "text": "ANG BUHAY NI BRUNO · Ep. 5"
     },
     {
-      "start_sec": 3,
+      "scene_id": 2,
       "text": "EXTRA ULAM: SINO? 🍱"
     },
     {
-      "start_sec": 8,
+      "scene_id": 3,
       "text": "GINAWAN KA NG EXTRA 💌"
     },
     {
-      "start_sec": 18,
+      "scene_id": 4,
       "text": "MAINIT LANG ANG… ULAM? 🍱😳"
     },
     {
-      "start_sec": 18,
+      "scene_id": 4,
       "text": "SACHET NG KILIG 🍲💗"
     },
     {
-      "start_sec": 26,
+      "scene_id": 5,
       "text": "HINDI AKO 'YAN, ANAK 📱"
     },
     {
-      "start_sec": 34,
-      "text": "PWDE BANG ARAW-ARAW? 🥺"
+      "scene_id": 6,
+      "text": "PWEDE BANG ARAW-ARAW? 🥺"
     },
     {
-      "start_sec": 43,
+      "scene_id": 7,
       "text": "ULAM + KILIG 🍱💗"
     },
     {
-      "start_sec": 50,
-      "text": "IF YOU KNOW, YOU KNOW ☕"
+      "scene_id": 8,
+      "text": "IF YOU KNOW, YOU KNOW"
     },
     {
-      "start_sec": 50,
-      "text": "Ano'ng pinaka-awkward na baon ninyo sa opisina? 👇 COMMENT"
+      "scene_id": 8,
+      "text": "Ano'ng pinaka-awkward na baon ninyo sa opisina? 👇"
     }
-  ]
+  ],
+  "notes": "Dialogue split by speaker from the script (typos fixed, Nanay text-only); the script file stays the source for the jokes."
 }

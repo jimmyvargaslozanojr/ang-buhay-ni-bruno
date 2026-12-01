@@ -1,0 +1,218 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 9,
+  "title": "Ang Christmas Party",
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "lines": [
+    {
+      "id": "s01e09_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e09_scene01_line01_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Christmas party. Secret Santa, budget: fifty pesos.",
+      "start_sec": 3.36,
+      "end_sec": 7.07,
+      "filename": "s01e09_scene02_line01_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene02_line02",
+      "scene_id": 2,
+      "character": "sir-ramos",
+      "text": "Pwede pang mag-increase… ang attachment.",
+      "start_sec": 7.37,
+      "end_sec": 10.37,
+      "filename": "s01e09_scene02_line02_sir-ramos.wav"
+    },
+    {
+      "id": "s01e09_scene02_line03",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "May parol pa sa harap. Gawa sa papel ni Kevin.",
+      "start_sec": 10.67,
+      "end_sec": 14.06,
+      "filename": "s01e09_scene02_line03_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene03_line01",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Nabunot ko si Ms. Leng. Coffee sachet at sticky note ang regalo ko.",
+      "start_sec": 14.36,
+      "end_sec": 19.12,
+      "filename": "s01e09_scene03_line01_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene03_line02",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Fifty pesos lang, nag-wrap ka pa?",
+      "start_sec": 19.42,
+      "end_sec": 21.96,
+      "filename": "s01e09_scene03_line02_kevin.wav"
+    },
+    {
+      "id": "s01e09_scene03_line03",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "May note pa 'yan.",
+      "start_sec": 22.26,
+      "end_sec": 23.76,
+      "filename": "s01e09_scene03_line03_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene04_line01",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Si Ms. Leng naman, binigyan ako ng mug. \"Head of Everything.\"",
+      "start_sec": 24.06,
+      "end_sec": 28.43,
+      "filename": "s01e09_scene04_line01_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene04_line02",
+      "scene_id": 4,
+      "character": "ms-leng",
+      "text": "Basahin mo 'yung note.",
+      "start_sec": 28.73,
+      "end_sec": 30.56,
+      "filename": "s01e09_scene04_line02_ms-leng.wav"
+    },
+    {
+      "id": "s01e09_scene04_line03",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "\"Pwede mo nang sabihing pwede na.\"",
+      "start_sec": 30.86,
+      "end_sec": 33.47,
+      "filename": "s01e09_scene04_line03_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene05_line01",
+      "scene_id": 5,
+      "character": "kevin",
+      "text": "Bruno, ang pula ng mukha mo!",
+      "start_sec": 33.77,
+      "end_sec": 35.99,
+      "filename": "s01e09_scene05_line01_kevin.wav"
+    },
+    {
+      "id": "s01e09_scene05_line02",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Mainit lang ang kape.",
+      "start_sec": 36.29,
+      "end_sec": 38.06,
+      "filename": "s01e09_scene05_line02_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene05_line03",
+      "scene_id": 5,
+      "character": "kevin",
+      "text": "Eh mug 'yan, hindi kape!",
+      "start_sec": 38.36,
+      "end_sec": 40.32,
+      "filename": "s01e09_scene05_line03_kevin.wav"
+    },
+    {
+      "id": "s01e09_scene06_line01",
+      "scene_id": 6,
+      "character": "sir-ramos",
+      "text": "Intermission number! Bruno, sayaw ka.",
+      "start_sec": 40.62,
+      "end_sec": 43.43,
+      "filename": "s01e09_scene06_line01_sir-ramos.wav"
+    },
+    {
+      "id": "s01e09_scene06_line02",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Sir, hindi po ako dancer.",
+      "start_sec": 43.73,
+      "end_sec": 45.75,
+      "filename": "s01e09_scene06_line02_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene06_line03",
+      "scene_id": 6,
+      "character": "sir-ramos",
+      "text": "Pwede na 'yan. Lanyard lang ang galaw.",
+      "start_sec": 46.05,
+      "end_sec": 48.92,
+      "filename": "s01e09_scene06_line03_sir-ramos.wav"
+    },
+    {
+      "id": "s01e09_scene06_line04",
+      "scene_id": 6,
+      "character": "kevin",
+      "text": "Sir, may sequel po ba?",
+      "start_sec": 49.22,
+      "end_sec": 51.05,
+      "filename": "s01e09_scene06_line04_kevin.wav"
+    },
+    {
+      "id": "s01e09_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Hindi ako sumayaw. Nag-intermission lang ako… nang sapilitan.",
+      "start_sec": 51.35,
+      "end_sec": 55.72,
+      "filename": "s01e09_scene07_line01_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene08_line01",
+      "scene_id": 8,
+      "character": "sir-ramos",
+      "text": "And the Best Gift award goes to… Steve!",
+      "start_sec": 56.02,
+      "end_sec": 58.96,
+      "filename": "s01e09_scene08_line01_sir-ramos.wav"
+    },
+    {
+      "id": "s01e09_scene08_line02",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "Tubig lang ang binigay sa kanya.",
+      "start_sec": 59.26,
+      "end_sec": 61.74,
+      "filename": "s01e09_scene08_line02_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene08_line03",
+      "scene_id": 8,
+      "character": "sir-ramos",
+      "text": "He's more than that.",
+      "start_sec": 62.04,
+      "end_sec": 63.74,
+      "filename": "s01e09_scene08_line03_sir-ramos.wav"
+    },
+    {
+      "id": "s01e09_scene09_line01",
+      "scene_id": 9,
+      "character": "bruno",
+      "text": "Hindi ako nakatanggap ng regalo. Nakatanggap ako ng note na may pangalan.",
+      "start_sec": 64.04,
+      "end_sec": 69.19,
+      "filename": "s01e09_scene09_line01_bruno.wav"
+    },
+    {
+      "id": "s01e09_scene10_line01",
+      "scene_id": 10,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 69.49,
+      "end_sec": 71.32,
+      "filename": "s01e09_scene10_line01_bruno.wav"
+    }
+  ]
+}

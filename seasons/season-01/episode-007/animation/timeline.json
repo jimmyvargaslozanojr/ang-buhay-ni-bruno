@@ -1,0 +1,234 @@
+{
+  "duration": 63.20699999999999,
+  "intro": 0,
+  "outro_start": 60.007,
+  "cues": [
+    {
+      "id": "s01e07_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01e07_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e07_scene02_line01",
+      "character": "bruno",
+      "start": 6.464,
+      "end": 11.444,
+      "wav": "audio/dialogue/temp/s01e07_scene02_line01_bruno.wav",
+      "text": "Wala si Sir Ramos. Sa sobrang tahimik, naririnig ko ang sarili kong utak."
+    },
+    {
+      "id": "s01e07_scene03_line01",
+      "character": "kevin",
+      "start": 12.744,
+      "end": 14.32,
+      "wav": "audio/dialogue/temp/s01e07_scene03_line01_kevin.wav",
+      "text": "Bruno, pwede ba tayong mag-ingay?"
+    },
+    {
+      "id": "s01e07_scene03_line02",
+      "character": "bruno",
+      "start": 15.02,
+      "end": 16.775,
+      "wav": "audio/dialogue/temp/s01e07_scene03_line02_bruno.wav",
+      "text": "Hintayin muna natin ang utak ko."
+    },
+    {
+      "id": "s01e07_scene03_line03",
+      "character": "kevin",
+      "start": 17.675,
+      "end": 19.593,
+      "wav": "audio/dialogue/temp/s01e07_scene03_line03_kevin.wav",
+      "text": "Bruno… kahit bulong ko, parang may meeting."
+    },
+    {
+      "id": "s01e07_scene03_line04",
+      "character": "bruno",
+      "start": 20.193,
+      "end": 21.931,
+      "wav": "audio/dialogue/temp/s01e07_scene03_line04_bruno.wav",
+      "text": "Kevin, i-mute mo ang sarili mo."
+    },
+    {
+      "id": "s01e07_scene04_line01",
+      "character": "ms-leng",
+      "start": 23.331,
+      "end": 24.292,
+      "wav": "audio/dialogue/temp/s01e07_scene04_line01_ms-leng.wav",
+      "text": "May meeting pa rin ba?"
+    },
+    {
+      "id": "s01e07_scene04_line02",
+      "character": "bruno",
+      "start": 24.992,
+      "end": 27.926,
+      "wav": "audio/dialogue/temp/s01e07_scene04_line02_bruno.wav",
+      "text": "Wala. Pero may urgent email si Sir."
+    },
+    {
+      "id": "s01e07_scene04_line03",
+      "character": "bruno",
+      "start": 28.826,
+      "end": 32.415,
+      "wav": "audio/dialogue/temp/s01e07_scene04_line03_bruno.wav",
+      "text": "Pati ang group chat, tahimik. Parang nanonood lang."
+    },
+    {
+      "id": "s01e07_scene05_line01",
+      "character": "sir-ramos",
+      "start": 34.315,
+      "end": 40.071,
+      "wav": "audio/dialogue/temp/s01e07_scene05_line01_sir-ramos.wav",
+      "text": "Bruno, i-forward mo kay Kevin. Tapos kay Ms. Leng. Tapos sa sarili mo."
+    },
+    {
+      "id": "s01e07_scene06_line01",
+      "character": "bruno",
+      "start": 41.171,
+      "end": 42.198,
+      "wav": "audio/dialogue/temp/s01e07_scene06_line01_bruno.wav",
+      "text": "Binuksan ni Kevin."
+    },
+    {
+      "id": "s01e07_scene06_line02",
+      "character": "kevin",
+      "start": 43.498,
+      "end": 44.712,
+      "wav": "audio/dialogue/temp/s01e07_scene06_line02_kevin.wav",
+      "text": "Bruno, joke lang pala 'to!"
+    },
+    {
+      "id": "s01e07_scene06_line03",
+      "character": "bruno",
+      "start": 45.512,
+      "end": 47.8,
+      "wav": "audio/dialogue/temp/s01e07_scene06_line03_bruno.wav",
+      "text": "Pero ang label… URGENT."
+    },
+    {
+      "id": "s01e07_scene07_line01",
+      "character": "bruno",
+      "start": 49,
+      "end": 54.137,
+      "wav": "audio/dialogue/temp/s01e07_scene07_line01_bruno.wav",
+      "text": "Kapag wala ang boss, hindi ako nagre-relax. Nag-a-assume lang ako ng emergency."
+    },
+    {
+      "id": "s01e07_scene08_line01",
+      "character": "bruno",
+      "start": 55.337,
+      "end": 56.407,
+      "wav": "audio/dialogue/temp/s01e07_scene08_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 5.264,
+      "name": "pop"
+    },
+    {
+      "t": 12.044,
+      "name": "whoosh"
+    },
+    {
+      "t": 18.275,
+      "name": "boing"
+    },
+    {
+      "t": 20.793,
+      "name": "tap"
+    },
+    {
+      "t": 22.431,
+      "name": "whoosh"
+    },
+    {
+      "t": 29.126,
+      "name": "ping"
+    },
+    {
+      "t": 33.815,
+      "name": "ping"
+    },
+    {
+      "t": 34.015,
+      "name": "static"
+    },
+    {
+      "t": 40.171,
+      "name": "static"
+    },
+    {
+      "t": 40.471,
+      "name": "whoosh"
+    },
+    {
+      "t": 43.298,
+      "name": "pop"
+    },
+    {
+      "t": 46.112,
+      "name": "boing"
+    },
+    {
+      "t": 47.9,
+      "name": "rimshot"
+    },
+    {
+      "t": 54.987,
+      "name": "tap"
+    },
+    {
+      "t": 56.507,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 4.964,
+      "mood": "warm"
+    },
+    {
+      "t": 12.244,
+      "mood": "playful"
+    },
+    {
+      "t": 54.737,
+      "mood": "end"
+    },
+    {
+      "t": 60.007,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 60.007,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

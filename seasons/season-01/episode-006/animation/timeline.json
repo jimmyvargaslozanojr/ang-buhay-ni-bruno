@@ -1,0 +1,254 @@
+{
+  "duration": 62.74499999999998,
+  "intro": 0,
+  "outro_start": 59.545,
+  "cues": [
+    {
+      "id": "s01e06_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01e06_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e06_scene02_line01",
+      "character": "bruno",
+      "start": 6.264,
+      "end": 8.359,
+      "wav": "audio/dialogue/temp/s01e06_scene02_line01_bruno.wav",
+      "text": "Sabi ni Sir Ramos, \"One more thing lang.\""
+    },
+    {
+      "id": "s01e06_scene02_line02",
+      "character": "bruno",
+      "start": 9.159,
+      "end": 10.765,
+      "wav": "audio/dialogue/temp/s01e06_scene02_line02_bruno.wav",
+      "text": "'Yung \"lang\" niya… limang oras."
+    },
+    {
+      "id": "s01e06_scene03_line01",
+      "character": "sir-ramos",
+      "start": 12.165,
+      "end": 13.79,
+      "wav": "audio/dialogue/temp/s01e06_scene03_line01_sir-ramos.wav",
+      "text": "Bruno, due Monday 'to, ha."
+    },
+    {
+      "id": "s01e06_scene03_line02",
+      "character": "bruno",
+      "start": 14.49,
+      "end": 15.842,
+      "wav": "audio/dialogue/temp/s01e06_scene03_line02_bruno.wav",
+      "text": "Sir, Sabado po ngayon."
+    },
+    {
+      "id": "s01e06_scene03_line03",
+      "character": "sir-ramos",
+      "start": 16.542,
+      "end": 18.618,
+      "wav": "audio/dialogue/temp/s01e06_scene03_line03_sir-ramos.wav",
+      "text": "Kaya nga. Monday pa."
+    },
+    {
+      "id": "s01e06_scene04_line01",
+      "character": "kevin",
+      "start": 19.918,
+      "end": 21.138,
+      "wav": "audio/dialogue/temp/s01e06_scene04_line01_kevin.wav",
+      "text": "Bruno, bakit nandito ka?"
+    },
+    {
+      "id": "s01e06_scene04_line02",
+      "character": "bruno",
+      "start": 21.738,
+      "end": 24.706,
+      "wav": "audio/dialogue/temp/s01e06_scene04_line02_bruno.wav",
+      "text": "Same reason. One more thing lang din."
+    },
+    {
+      "id": "s01e06_scene04_line03",
+      "character": "bruno",
+      "start": 25.906,
+      "end": 27.008,
+      "wav": "audio/dialogue/temp/s01e06_scene04_line03_bruno.wav",
+      "text": "Ano'ng ini-staple mo?"
+    },
+    {
+      "id": "s01e06_scene04_line04",
+      "character": "kevin",
+      "start": 27.708,
+      "end": 30.285,
+      "wav": "audio/dialogue/temp/s01e06_scene04_line04_kevin.wav",
+      "text": "Ang oras ko, Bruno. Wala nang laman."
+    },
+    {
+      "id": "s01e06_scene05_line01",
+      "character": "bruno",
+      "start": 31.585,
+      "end": 34.31,
+      "wav": "audio/dialogue/temp/s01e06_scene05_line01_bruno.wav",
+      "text": "Sabi ni Nanay, pang-apat na raw 'yung \"lang\" ko."
+    },
+    {
+      "id": "s01e06_scene06_line01",
+      "character": "sir-ramos",
+      "start": 39.41,
+      "end": 42.215,
+      "wav": "audio/dialogue/temp/s01e06_scene06_line01_sir-ramos.wav",
+      "text": "Salamat, Bruno! Pwede ka nang umuwi."
+    },
+    {
+      "id": "s01e06_scene06_line02",
+      "character": "bruno",
+      "start": 42.915,
+      "end": 44.078,
+      "wav": "audio/dialogue/temp/s01e06_scene06_line02_bruno.wav",
+      "text": "Sir, may O.T. pay po?"
+    },
+    {
+      "id": "s01e06_scene06_line03",
+      "character": "sir-ramos",
+      "start": 44.978,
+      "end": 45.803,
+      "wav": "audio/dialogue/temp/s01e06_scene06_line03_sir-ramos.wav",
+      "text": "May recognition."
+    },
+    {
+      "id": "s01e06_scene07_line01",
+      "character": "bruno",
+      "start": 47.003,
+      "end": 51.333,
+      "wav": "audio/dialogue/temp/s01e06_scene07_line01_bruno.wav",
+      "text": "Tama si Nanay. Pinakamahabang salita sa Filipino ang \"lang.\""
+    },
+    {
+      "id": "s01e06_scene07_line02",
+      "character": "bruno",
+      "start": 52.033,
+      "end": 53.675,
+      "wav": "audio/dialogue/temp/s01e06_scene07_line02_bruno.wav",
+      "text": "\"Lang\" equals limang oras."
+    },
+    {
+      "id": "s01e06_scene08_line01",
+      "character": "bruno",
+      "start": 54.875,
+      "end": 55.945,
+      "wav": "audio/dialogue/temp/s01e06_scene08_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 5.164,
+      "name": "pop"
+    },
+    {
+      "t": 9.959,
+      "name": "boing"
+    },
+    {
+      "t": 11.265,
+      "name": "whoosh"
+    },
+    {
+      "t": 18.718,
+      "name": "rimshot"
+    },
+    {
+      "t": 19.118,
+      "name": "whoosh"
+    },
+    {
+      "t": 25.306,
+      "name": "chunk"
+    },
+    {
+      "t": 25.656,
+      "name": "chunk"
+    },
+    {
+      "t": 26.006,
+      "name": "chunk"
+    },
+    {
+      "t": 31.485,
+      "name": "ping"
+    },
+    {
+      "t": 32.185,
+      "name": "pop"
+    },
+    {
+      "t": 32.985,
+      "name": "ping"
+    },
+    {
+      "t": 36.81,
+      "name": "whoosh"
+    },
+    {
+      "t": 38.61,
+      "name": "whoosh"
+    },
+    {
+      "t": 45.903,
+      "name": "rimshot"
+    },
+    {
+      "t": 54.525,
+      "name": "tap"
+    },
+    {
+      "t": 56.045,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 31.185,
+      "mood": "warm"
+    },
+    {
+      "t": 36.71,
+      "mood": "playful"
+    },
+    {
+      "t": 54.275,
+      "mood": "end"
+    },
+    {
+      "t": 59.545,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 59.545,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

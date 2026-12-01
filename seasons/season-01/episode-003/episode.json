@@ -4,7 +4,7 @@
   "episode": 3,
   "type": "episode",
   "title": "Ang Kape na Hindi Ko In-order",
-  "duration": 55,
+  "duration": 80,
   "format": "9:16",
   "resolution": "1080x1920",
   "fps": 30,
@@ -16,189 +16,285 @@
     "nanay",
     "steve"
   ],
-  "locations": [],
+  "locations": [
+    "bruno_desk",
+    "comfort_room",
+    "jeepney",
+    "office"
+  ],
   "arc": "Office romance / kilig debut",
   "outro_question": "Ano'ng pinaka-kilig mong moment sa opisina?",
-  "status": "script",
+  "status": "animation",
   "script": "script/episode-003-script.md",
   "scenes": [
     {
       "scene_id": 1,
-      "name": "",
-      "location": "",
-      "start_sec": 0,
-      "duration_sec": 3,
-      "characters": [],
-      "camera": "",
-      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "name": "Fixed Intro",
+      "location": "bruno_desk",
+      "start_sec": 0.0,
+      "duration_sec": 3.36,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno fixes his lanyard, taps his coffee cup twice, looks at camera. Logo title card.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
         }
       ],
-      "sfx": "2 taps sa cup + \"da-da\" sting"
+      "sfx": "2 cup taps + \"da-da\" sting",
+      "on_screen_text": [
+        "ANG BUHAY NI BRUNO · Ep. 3"
+      ]
     },
     {
       "scene_id": 2,
-      "name": "",
-      "location": "",
-      "start_sec": 3,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno, coffee + sticky note, deadpan",
+      "name": "Ang Note",
+      "location": "bruno_desk",
+      "start_sec": 3.36,
+      "duration_sec": 15.41,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Coffee and a sticky note on Bruno's desk.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "May kape sa desk ko na hindi ko in-order. May note pa: 'For Bruno. You looked tired today. — L.' Sino si L? Si Kevin ba 'yan, o si Steve 'yung halaman? Note 'yon, nasa likod ng resibo ng sari-sari store — mas mahal pa sa kape."
+          "text": "May kape sa desk ko na hindi ko in-order. May note pa."
+        },
+        {
+          "character": "bruno",
+          "text": "\"For Bruno. You looked tired today. L.\""
+        },
+        {
+          "character": "bruno",
+          "text": "Sino si L? Si Kevin ba? O si Steve, 'yung halaman?"
+        },
+        {
+          "character": "bruno",
+          "text": "Nakasulat pa sa likod ng resibo ng sari-sari store."
         }
       ],
-      "sfx": "Soft sparkle ✨"
+      "sfx": "soft sparkle",
+      "on_screen_text": [
+        "FOR BRUNO. — L 💌"
+      ]
     },
     {
       "scene_id": 3,
-      "name": "",
-      "location": "",
-      "start_sec": 8,
-      "duration_sec": 10,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno sa salamin, inaayos kwelyo; quick brush ng teeth; foam sa labi, tiniklop ang kwelyo para itago",
+      "name": "Sa Salamin",
+      "location": "comfort_room",
+      "start_sec": 18.77,
+      "duration_sec": 13.02,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno at the CR mirror fixing his collar, brushing his teeth; foam on his lip.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Tinignan ko sarili sa salamin. Inayos ko ang kwelyo. Nag-brush ng teeth sa comfort room. Para lang… hindi maamoy ang pagod. Nilunok ko — may foam pa sa labi. Kilig na may amoy ng toothpaste."
+          "text": "Tiningnan ko ang sarili ko sa salamin. Inayos ko ang kwelyo."
+        },
+        {
+          "character": "bruno",
+          "text": "Nag-toothbrush pa ako sa CR. Para lang hindi maamoy ang pagod."
+        },
+        {
+          "character": "bruno",
+          "text": "May foam pa sa labi. Kilig na amoy toothpaste."
         }
       ],
-      "sfx": "Toothbrush SFX + spit"
+      "sfx": "toothbrush",
+      "on_screen_text": [
+        "HINDI MAAMOY ANG PAGOD 😷",
+        "KILIG NA MAY TOOTHPASTE 🪥💗"
+      ]
     },
     {
       "scene_id": 4,
-      "name": "",
-      "location": "",
-      "start_sec": 18,
-      "duration_sec": 10,
-      "characters": [],
-      "camera": "",
-      "action": "Ms. Leng lumabas, ngiti; slow-mo",
+      "name": "Si Ms. Leng",
+      "location": "office",
+      "start_sec": 31.79,
+      "duration_sec": 11.85,
+      "characters": [
+        "bruno",
+        "ms-leng"
+      ],
+      "action": "Ms. Leng arrives, smiles; slow push-in.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Dumating si Ms. Leng, 'yung bagong staff. 'Ikaw pala si Bruno! Dinalhan kita ng coffee. Akala ko ikaw 'yung laging nasa meeting.' Sabi ko, 'Ah. Ako nga. Yung may ID.'"
+          "text": "Dumating si Ms. Leng, 'yung bagong staff."
+        },
+        {
+          "character": "ms-leng",
+          "text": "Ikaw pala si Bruno! Dinalhan kita ng kape. Akala ko ikaw 'yung laging nasa meeting."
+        },
+        {
+          "character": "bruno",
+          "text": "Ah. Ako nga. 'Yung may ID."
         }
       ],
-      "sfx": "Sparkle sting ✨ + 1 heart 💗"
+      "sfx": "sparkle sting + heart",
+      "on_screen_text": [
+        "'YUNG MAY ID 🪪😅"
+      ]
     },
     {
       "scene_id": 5,
-      "name": "",
-      "location": "",
-      "start_sec": 28,
-      "duration_sec": 7,
-      "characters": [],
-      "camera": "",
-      "action": "Kevin, from behind, nakangiti",
+      "name": "Mainit Lang",
+      "location": "office",
+      "start_sec": 43.64,
+      "duration_sec": 11.13,
+      "characters": [
+        "bruno",
+        "kevin",
+        "ms-leng"
+      ],
+      "action": "Kevin pops up behind Bruno, grinning.",
       "dialogue": [
         {
+          "character": "kevin",
+          "text": "Bruno, you're blushing!"
+        },
+        {
           "character": "bruno",
-          "text": "Kevin: 'Bruno, you're blushing!' Sabi ko, 'Hindi. Mainit lang ang kape.' Kevin: 'Mainit din ang feelings mo.' Sabi ko, 'Kevin, ang init na nga ng ulo mo, idagdag mo pa 'yan.'"
+          "text": "Hindi. Mainit lang ang kape."
+        },
+        {
+          "character": "kevin",
+          "text": "Mainit din ang feelings mo!"
+        },
+        {
+          "character": "bruno",
+          "text": "Kevin, mainit na nga ang ulo ko, dadagdagan mo pa."
         }
       ],
-      "sfx": "Rimshot 🥁"
+      "sfx": "rimshot",
+      "on_screen_text": [
+        "MAINIT LANG ANG KAPE 😳"
+      ]
     },
     {
       "scene_id": 6,
-      "name": "",
-      "location": "",
-      "start_sec": 35,
-      "duration_sec": 8,
-      "characters": [],
-      "camera": "",
-      "action": "Next day: Bruno nag-abot ng coffee kay Ms. Leng, walang asukal",
+      "name": "Mapait",
+      "location": "office",
+      "start_sec": 54.77,
+      "duration_sec": 14.2,
+      "characters": [
+        "bruno",
+        "ms-leng"
+      ],
+      "action": "Next day: Bruno hands Ms. Leng a coffee with no sugar.",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "Next day, nagdala rin ako ng coffee para kay Ms. Leng. Pero nag-error — walang asukal. Sabi niya, 'Okay lang. Mas gusto ko ng mapait. Parang promotion.' Sabi ko, 'Parang promotion ko nga — walang tamis, pero may aftertaste.'"
+          "text": "Kinabukasan, dinalhan ko rin siya ng kape. Kaso, nakalimutan ko ang asukal."
+        },
+        {
+          "character": "ms-leng",
+          "text": "Okay lang. Mas gusto ko ng mapait. Parang promotion."
+        },
+        {
+          "character": "bruno",
+          "text": "Parang promotion ko nga. Walang tamis, pero may aftertaste."
         }
       ],
-      "sfx": "Soft music"
+      "sfx": "soft music",
+      "on_screen_text": [
+        "MAPAIT, PERO MAY AFTERTASTE"
+      ]
     },
     {
       "scene_id": 7,
-      "name": "",
-      "location": "",
-      "start_sec": 43,
-      "duration_sec": 7,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno pag-uwi, phone buzz (text ni Nanay)",
+      "name": "Text ni Nanay",
+      "location": "jeepney",
+      "start_sec": 68.97,
+      "duration_sec": 8.95,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Ride home; Nanay texts (text only).",
       "dialogue": [
         {
           "character": "bruno",
-          "text": "May text si Nanay: 'Anak, kape lang ba 'yan?' Sabi ko, 'Oo… pero may note. At sa note na 'yon, may pangalan. At sa pangalan na 'yon… may kilig.'"
+          "text": "Pag-uwi, may text si Nanay."
+        },
+        {
+          "character": "bruno",
+          "text": "Sabi ko, \"Oo, Nanay. Pero may note. At sa note, may pangalan. At sa pangalan… may kilig.\""
         }
       ],
-      "sfx": "1 heart sting 💗 + music swell"
+      "sfx": "phone ping, heart sting, music swell",
+      "on_screen_text": [
+        "MAY NOTE. MAY PANGALAN. MAY KILIG. 💌"
+      ]
     },
     {
       "scene_id": 8,
-      "name": "",
-      "location": "",
-      "start_sec": 50,
-      "duration_sec": 5,
-      "characters": [],
-      "camera": "",
-      "action": "Bruno itinaas ang cup, tipid na ngiti, hinila ang kwelyo",
+      "name": "Fixed Outro",
+      "location": "bruno_desk",
+      "start_sec": 77.92,
+      "duration_sec": 2.13,
+      "characters": [
+        "bruno"
+      ],
+      "action": "Bruno raises his cup, small smile.",
       "dialogue": [
         {
           "character": "bruno",
           "text": "If you know, you know."
         }
       ],
-      "sfx": "Cup tap + outro sting 🎵"
+      "sfx": "cup tap + outro sting",
+      "on_screen_text": [
+        "IF YOU KNOW, YOU KNOW",
+        "Ano'ng pinaka-kilig mong moment sa opisina? 👇"
+      ]
     }
   ],
   "on_screen_text": [
     {
-      "start_sec": 0,
-      "text": "ANG BUHAY NI BRUNO ☕"
+      "scene_id": 1,
+      "text": "ANG BUHAY NI BRUNO · Ep. 3"
     },
     {
-      "start_sec": 3,
-      "text": "FOR BRUNO. — L 💌☕"
+      "scene_id": 2,
+      "text": "FOR BRUNO. — L 💌"
     },
     {
-      "start_sec": 8,
+      "scene_id": 3,
       "text": "HINDI MAAMOY ANG PAGOD 😷"
     },
     {
-      "start_sec": 8,
+      "scene_id": 3,
       "text": "KILIG NA MAY TOOTHPASTE 🪥💗"
     },
     {
-      "start_sec": 18,
-      "text": "YUNG MAY ID 🪪😅"
+      "scene_id": 4,
+      "text": "'YUNG MAY ID 🪪😅"
     },
     {
-      "start_sec": 28,
-      "text": "MAINIT LANG ANG KAPE ☕😳"
+      "scene_id": 5,
+      "text": "MAINIT LANG ANG KAPE 😳"
     },
     {
-      "start_sec": 35,
-      "text": "MAPAIT, PERO MAY AFTERTASTE ☕"
+      "scene_id": 6,
+      "text": "MAPAIT, PERO MAY AFTERTASTE"
     },
     {
-      "start_sec": 43,
+      "scene_id": 7,
       "text": "MAY NOTE. MAY PANGALAN. MAY KILIG. 💌"
     },
     {
-      "start_sec": 50,
-      "text": "IF YOU KNOW, YOU KNOW ☕"
+      "scene_id": 8,
+      "text": "IF YOU KNOW, YOU KNOW"
     },
     {
-      "start_sec": 50,
-      "text": "Ano'ng pinaka-kilig mong moment sa opisina? 👇 COMMENT"
+      "scene_id": 8,
+      "text": "Ano'ng pinaka-kilig mong moment sa opisina? 👇"
     }
-  ]
+  ],
+  "notes": "Dialogue split by speaker from the script (typos fixed, Nanay text-only); the script file stays the source for the jokes."
 }

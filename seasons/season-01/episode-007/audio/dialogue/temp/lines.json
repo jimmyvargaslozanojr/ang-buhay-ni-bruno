@@ -1,0 +1,170 @@
+{
+  "episode": "S01E07",
+  "lines": [
+    {
+      "id": "s01e07_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5\u2026 at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e07_scene01_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene01_line01_bruno.wav",
+      "duration": 3.564
+    },
+    {
+      "id": "s01e07_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Wala si Sir Ramos. Sa sobrang tahimik, naririnig ko ang sarili kong utak.",
+      "start_sec": 3.36,
+      "end_sec": 8.51,
+      "filename": "s01e07_scene02_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene02_line01_bruno.wav",
+      "duration": 4.98
+    },
+    {
+      "id": "s01e07_scene03_line01",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Bruno, pwede ba tayong mag-ingay?",
+      "start_sec": 8.81,
+      "end_sec": 11.35,
+      "filename": "s01e07_scene03_line01_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene03_line01_kevin.wav",
+      "duration": 1.576
+    },
+    {
+      "id": "s01e07_scene03_line02",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Hintayin muna natin ang utak ko.",
+      "start_sec": 11.65,
+      "end_sec": 14.13,
+      "filename": "s01e07_scene03_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene03_line02_bruno.wav",
+      "duration": 1.755
+    },
+    {
+      "id": "s01e07_scene03_line03",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Bruno\u2026 kahit bulong ko, parang may meeting.",
+      "start_sec": 14.43,
+      "end_sec": 17.62,
+      "filename": "s01e07_scene03_line03_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene03_line03_kevin.wav",
+      "duration": 1.918
+    },
+    {
+      "id": "s01e07_scene03_line04",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Kevin, i-mute mo ang sarili mo.",
+      "start_sec": 17.92,
+      "end_sec": 20.34,
+      "filename": "s01e07_scene03_line04_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene03_line04_bruno.wav",
+      "duration": 1.738
+    },
+    {
+      "id": "s01e07_scene04_line01",
+      "scene_id": 4,
+      "character": "ms-leng",
+      "text": "May meeting pa rin ba?",
+      "start_sec": 20.64,
+      "end_sec": 22.47,
+      "filename": "s01e07_scene04_line01_ms-leng.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene04_line01_ms-leng.wav",
+      "duration": 0.961
+    },
+    {
+      "id": "s01e07_scene04_line02",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Wala. Pero may urgent email si Sir.",
+      "start_sec": 22.77,
+      "end_sec": 25.44,
+      "filename": "s01e07_scene04_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene04_line02_bruno.wav",
+      "duration": 2.934
+    },
+    {
+      "id": "s01e07_scene04_line03",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Pati ang group chat, tahimik. Parang nanonood lang.",
+      "start_sec": 25.74,
+      "end_sec": 29.45,
+      "filename": "s01e07_scene04_line03_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene04_line03_bruno.wav",
+      "duration": 3.589
+    },
+    {
+      "id": "s01e07_scene05_line01",
+      "scene_id": 5,
+      "character": "sir-ramos",
+      "text": "Bruno, i-forward mo kay Kevin. Tapos kay Ms. Leng. Tapos sa sarili mo.",
+      "start_sec": 29.75,
+      "end_sec": 34.7,
+      "filename": "s01e07_scene05_line01_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene05_line01_sir-ramos.wav",
+      "duration": 5.756
+    },
+    {
+      "id": "s01e07_scene06_line01",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Binuksan ni Kevin.",
+      "start_sec": 35.0,
+      "end_sec": 36.57,
+      "filename": "s01e07_scene06_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene06_line01_bruno.wav",
+      "duration": 1.027
+    },
+    {
+      "id": "s01e07_scene06_line02",
+      "scene_id": 6,
+      "character": "kevin",
+      "text": "Bruno, joke lang pala 'to!",
+      "start_sec": 36.87,
+      "end_sec": 38.96,
+      "filename": "s01e07_scene06_line02_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene06_line02_kevin.wav",
+      "duration": 1.214
+    },
+    {
+      "id": "s01e07_scene06_line03",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Pero ang label\u2026 URGENT.",
+      "start_sec": 39.26,
+      "end_sec": 41.16,
+      "filename": "s01e07_scene06_line03_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene06_line03_bruno.wav",
+      "duration": 2.288
+    },
+    {
+      "id": "s01e07_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Kapag wala ang boss, hindi ako nagre-relax. Nag-a-assume lang ako ng emergency.",
+      "start_sec": 41.46,
+      "end_sec": 47.0,
+      "filename": "s01e07_scene07_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene07_line01_bruno.wav",
+      "duration": 5.137
+    },
+    {
+      "id": "s01e07_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 47.3,
+      "end_sec": 49.13,
+      "filename": "s01e07_scene08_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e07_scene08_line01_bruno.wav",
+      "duration": 1.07
+    }
+  ]
+}

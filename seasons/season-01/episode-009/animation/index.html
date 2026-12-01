@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Ang Buhay ni Bruno S01E09 · Ang Christmas Party</title></head>
+<body>
+<script type="module">
+import { createEpisode, camTrack, ease, prog, track } from '../../../../brand/kit/episode-kit.js';
+
+const K = await createEpisode({ code: 's01e09', set: 'desk' });
+const { id } = K;
+const S = K.scheduler();
+
+const a1 = S.say(id(1, 1), { pre: 1.0 });
+const T2 = S.t + 0.1;
+const b1 = S.say(id(2, 1), { pre: 1.4 });                 // Secret Santa, budget fifty
+const b2 = S.say(id(2, 2), { pre: 0.4 });                 // Ramos: increase… attachment
+const b3 = S.say(id(2, 3), { pre: 0.6 });                 // parol ni Kevin
+const T3 = S.t + 0.5;
+const c1 = S.say(id(3, 1), { pre: 0.8 });                 // Nabunot ko si Ms. Leng
+const c2 = S.say(id(3, 2), { pre: 0.4 });                 // Kevin: nag-wrap ka pa?
+const c3 = S.say(id(3, 3), { pre: 0.3 });                 // May note pa 'yan.
+const T4 = S.t + 0.6;
+const d1 = S.say(id(4, 1), { pre: 0.8 });                 // mug "Head of Everything"
+const d2 = S.say(id(4, 2), { pre: 0.4 });                 // Leng: Basahin mo 'yung note.
+const d3 = S.say(id(4, 3), { pre: 0.7 });                 // "Pwede mo nang sabihing pwede na."
+const T5 = S.t + 0.5;
+const e1 = S.say(id(5, 1), { pre: 0.6 });                 // Kevin: ang pula ng mukha mo!
+const e2 = S.say(id(5, 2), { pre: 0.3 });                 // Mainit lang ang kape.
+const e3 = S.say(id(5, 3), { pre: 0.3 });                 // Eh mug 'yan, hindi kape!
+const T6 = S.t + 0.6;
+const f1 = S.say(id(6, 1), { pre: 1.0 });                 // Ramos: Intermission number!
+const f2 = S.say(id(6, 2), { pre: 0.3 });                 // hindi po ako dancer
+const f3 = S.say(id(6, 3), { pre: 0.3 });                 // Lanyard lang ang galaw.
+const DANCE = S.t + 0.2;
+S.wait(3.2);
+const f4 = S.say(id(6, 4), { pre: 0.2 });                 // Kevin: may sequel po ba?
+const T7 = S.t + 0.6;
+const g1 = S.say(id(7, 1), { pre: 0.8 });                 // out of breath
+const T8 = S.t + 0.6;
+const h1 = S.say(id(8, 1), { pre: 1.2 });                 // Best Gift… Steve!
+const h2 = S.say(id(8, 2), { pre: 0.4 });                 // Tubig lang ang binigay sa kanya.
+const h3 = S.say(id(8, 3), { pre: 0.4 });                 // He's more than that.
+const T9 = S.t + 0.9;
+const i1 = S.say(id(9, 1), { pre: 0.9 });
+const T10 = S.t + 0.3;
+const j1 = S.say(id(10, 1), { pre: 0.9 });
+const END = j1.end + 3.0;
+
+const bruno = await K.cast('bruno');
+const ramos = await K.cast('sir-ramos');
+const leng = await K.cast('ms-leng');
+const kevin = await K.cast('kevin');
+const sceneAt = t => (t > T2 - 0.05 && t < T10 ? 'party' : 'desk');
+
+K.pop('SECRET SANTA: ₱50 🎁', 'note', b1.start + 0.6, b1.end - b1.start, 230);
+K.pop('PAROL: 100% PAPEL ⭐', 'note small', b3.start + 0.5, b3.end - b3.start, 230);
+K.pop('₱50 + WRAP + NOTE 🎁📝', 'note', c2.start + 0.3, c3.end - c2.start, 230);
+K.pop('"PWEDE MO NANG SABIHING<br>PWEDE NA." 💌', 'note', d3.start + 0.2, d3.end - d3.start + 0.8, 230);
+K.pop('MAINIT LANG ANG… MUG? 🔥', 'red', e3.start + 0.3, e3.end - e3.start + 0.3, 230);
+K.pop('INTERMISSION NUMBER 🎤', 'note', f1.start + 0.4, f1.end - f1.start, 230);
+K.pop('🕺 LANYARD LANG ANG GALAW', 'note small', DANCE, 3.0, 230);
+K.pop('🏆 BEST GIFT: STEVE', 'green', h1.end - 0.4, h2.end - h1.end + 0.4, 230);
+K.pop('NOTE NA MAY PANGALAN 💗', 'note', i1.start + 2.6, i1.end - i1.start - 2.2, 240);
+K.show(K.sticky('IF YOU KNOW, YOU KNOW.', 230), j1.start + 0.2, END, { anim: 'drop', rot: -2 });
+K.show(K.sticky('Ano\'ng pinaka-memorable<br>na Secret Santa gift ninyo? 👇', 1180, 'cta'), j1.end + 0.5, END, { anim: 'drop', rot: 2 });
+
+// inserts: the wrapped sachet + the mug
+const ins = (html, a, b) => { const e = K.overlay('', html, 'insert'); e.style.cssText += 'position:absolute;left:0;right:0;top:250px;display:flex;justify-content:center'; return K.show(e, a, b, { anim: 'pop' }); };
+ins(`<svg width="460" height="360" viewBox="0 0 460 360"><rect x="70" y="90" width="320" height="230" rx="16" fill="#C0392B" stroke="#1A1210" stroke-width="8"/>
+  <rect x="210" y="90" width="40" height="230" fill="#F2C94C"/><rect x="70" y="185" width="320" height="40" fill="#F2C94C"/>
+  <path d="M 230 90 q -80 -80 -100 -10 q 50 20 100 10 q 50 10 100 -10 q -20 -70 -100 10" fill="#F2C94C" stroke="#1A1210" stroke-width="6"/>
+  <g transform="rotate(8 330 250)"><rect x="270" y="200" width="150" height="130" fill="#FFE27A" stroke="#1A1210" stroke-width="5"/><text x="345" y="262" text-anchor="middle" font-family="Arial Black" font-size="22" fill="#1A1210">Para kay</text><text x="345" y="294" text-anchor="middle" font-family="Arial Black" font-size="22" fill="#C0392B">Ms. Leng 💗</text></g></svg>`, c1.start + 1.4, c2.start + 0.2);
+ins(`<svg width="420" height="380" viewBox="0 0 420 380"><path d="M 300 140 q 90 0 90 70 q 0 70 -90 70" fill="none" stroke="#1A1210" stroke-width="34"/><path d="M 300 140 q 90 0 90 70 q 0 70 -90 70" fill="none" stroke="#FFF" stroke-width="20"/>
+  <rect x="60" y="70" width="250" height="290" rx="22" fill="#FFF" stroke="#1A1210" stroke-width="9"/>
+  <text x="185" y="180" text-anchor="middle" font-family="Arial Black" font-size="34" fill="#C0392B">HEAD OF</text><text x="185" y="230" text-anchor="middle" font-family="Arial Black" font-size="34" fill="#C0392B" textLength="200" lengthAdjust="spacingAndGlyphs">EVERYTHING</text>
+  <text x="185" y="290" text-anchor="middle" font-size="44">⭐</text></svg>`, d1.start + 1.6, d1.end + 0.3);
+// sweat drops + best-gift water glass
+const drops = [0, 1].map(() => { const e = K.emoji('💦'); e.style.fontSize = '70px'; return e; });
+const water = K.emoji('🥛'); water.style.fontSize = '90px';
+const trophy = K.emoji('🏆'); trophy.style.fontSize = '110px';
+
+const keys = {
+  bruno: [{ t: 0, expr: 'deadpan', pose: 'lanyard', look: [0, 0.1] }, { t: 0.7, expr: 'deadpan', pose: 'cup', look: [0, 0.1] }],
+  'sir-ramos': [{ t: 0, expr: 'happy', pose: 'hold', look: [-0.6, 0] }],
+  'ms-leng': [{ t: 0, expr: 'happy', pose: 'hold', look: [-0.6, 0] }],
+  kevin: [{ t: 0, expr: 'excited', pose: 'point', look: [-0.6, 0] }],
+};
+const dir = [
+  ['bruno', a1, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', b1, 'neutral', 'cup', [0, 0.1]],
+  ['sir-ramos', b2, 'happy', 'thumbs-up', [-0.6, 0]],
+  ['bruno', b2, 'deadpan', 'cup', [0.6, 0]],
+  ['bruno', b3, 'deadpan', 'cup-shrug', [0.3, 0.1]],
+  ['bruno', c1, 'kilig', 'hold', [0, 0.2]],
+  ['kevin', c2, 'thinking', 'point', [-0.6, 0]],
+  ['bruno', c2, 'neutral', 'hold', [0.6, 0]],
+  ['bruno', c3, 'kilig', 'collar', [0.6, 0]],
+  ['bruno', d1, 'happy', 'hold', [0, 0.2]],
+  ['ms-leng', d2, 'kilig', 'hold', [-0.6, 0]],
+  ['bruno', d2, 'surprised', 'hold', [0.6, 0]],
+  ['bruno', d3, 'kilig', 'collar', [0.2, 0.4]],
+  ['kevin', e1, 'excited', 'point', [-0.6, 0]],
+  ['bruno', e1, 'kilig', 'hold', [0.6, 0]],
+  ['bruno', e2, 'kilig', 'collar', [0.6, 0]],
+  ['kevin', e3, 'surprised', 'shrug', [-0.6, 0]],
+  ['bruno', e3, 'worried', 'hold', [0.6, 0]],
+  ['sir-ramos', f1, 'excited', 'celebrate', [-0.6, 0]],
+  ['bruno', f1, 'surprised', 'cup', [0.6, 0]],
+  ['bruno', f2, 'worried', 'cup-shrug', [0.6, 0]],
+  ['sir-ramos', f3, 'happy', 'thumbs-up', [-0.6, 0]],
+  ['kevin', f4, 'excited', 'phone', [-0.6, 0]],
+  ['bruno', g1, 'sad', 'cup-tired', [0, 0.2]],
+  ['sir-ramos', h1, 'excited', 'celebrate', [-0.3, 0]],
+  ['bruno', h2, 'deadpan', 'cup', [0.3, 0.2]],
+  ['sir-ramos', h3, 'happy', 'thumbs-up', [-0.4, 0.2]],
+  ['bruno', h3, 'deadpan', 'cup-shrug', [0.3, 0.1]],
+  ['bruno', i1, 'kilig', 'cup', [0, 0.1]],
+  ['bruno', j1, 'confident', 'raise-cup', [0, 0]],
+];
+// the dance: Bruno alternates poses; Leng claps, Kevin films
+for (let t = DANCE, i = 0; t < f4.end + 0.4; t += 0.42, i++) keys.bruno.push({ t, expr: i % 3 ? 'worried' : 'happy', pose: i % 2 ? 'dance-b' : 'dance-a', look: [0, 0] });
+keys.bruno.push({ t: f4.end + 0.45, expr: 'sad', pose: 'cup-tired', look: [0, 0.2] });
+keys['ms-leng'].push({ t: DANCE, expr: 'happy', pose: 'clap', look: [-0.6, 0] }, { t: f4.end + 0.4, expr: 'happy', pose: 'hold', look: [-0.6, 0] });
+keys.kevin.push({ t: DANCE, expr: 'excited', pose: 'phone', look: [-0.6, 0.2] });
+keys.bruno.push({ t: j1.end + 0.3, expr: 'happy', pose: 'raise-cup', look: [0, 0] });
+
+// who is where (party): Bruno 330; one visitor at ~780 per beat; dance = wide three-shot
+const OFF = [0, 0, 1, 0];
+const inDance = t => t > DANCE - 0.3 && t < f4.end + 0.6;
+const brunoPos = t => (sceneAt(t) === 'desk' ? [430, 1900, 1.45] : inDance(t) ? [420, 1900, 1.3] : [330, 1900, 1.38]);
+const ramosPos = t => ((t > b2.start - 0.8 && t < b2.end + 0.5) || (t > f1.start - 0.8 && t < DANCE - 0.3) || (t > T8 && t < T9) ? [790, 1905, 1.4] : OFF);
+const lengPos = t => (t > T4 && t < T5 ? [790, 1905, 1.35] : inDance(t) ? [130, 1910, 1.25] : OFF);
+const kevinPos = t => ((t > c2.start - 0.8 && t < T4) || (t > T5 && t < T6) ? [780, 1915, 1.38] : inDance(t) ? [840, 1915, 1.28] : OFF);
+
+const cam = camTrack([
+  { t: 0, v: [470, 1040, 1.75] }, { t: a1.end, v: [470, 1080, 1.6] },
+  { t: T2, v: [540, 900, 0.95], cut: true }, { t: b1.end, v: [540, 1000, 1.05] }, { t: b2.start, v: [790, 1100, 1.6], cut: true }, { t: b3.start, v: [540, 800, 1.3], cut: true }, { t: b3.end, v: [540, 820, 1.4] },
+  { t: T3, v: [340, 1090, 1.65], cut: true }, { t: c2.start, v: [560, 1150, 1.2], cut: true }, { t: c3.start, v: [340, 1090, 1.75], cut: true },
+  { t: T4, v: [340, 1090, 1.6], cut: true }, { t: d2.start, v: [780, 1100, 1.65], cut: true }, { t: d3.start, v: [340, 1090, 1.8], cut: true }, { t: d3.end + 0.4, v: [340, 1080, 1.95] },
+  { t: T5, v: [560, 1150, 1.2], cut: true }, { t: e2.start, v: [340, 1090, 1.8], cut: true }, { t: e3.start, v: [780, 1110, 1.7], cut: true },
+  { t: T6, v: [560, 1150, 1.2], cut: true }, { t: f1.start, v: [790, 1100, 1.6], cut: true }, { t: f2.start, v: [340, 1090, 1.75], cut: true }, { t: f3.start, v: [790, 1100, 1.6], cut: true },
+  { t: DANCE - 0.25, v: [520, 1110, 1.32], cut: true }, { t: f4.start, v: [520, 1100, 1.4] }, { t: f4.start + 0.02, v: [840, 1110, 1.6], cut: true },
+  { t: T7, v: [420, 1090, 1.8], cut: true }, { t: g1.end, v: [420, 1080, 1.95] },
+  { t: T8, v: [560, 1150, 1.2], cut: true }, { t: h1.end - 0.4, v: [560, 1280, 1.6], cut: true }, { t: h2.start, v: [340, 1090, 1.75], cut: true }, { t: h3.start, v: [790, 1100, 1.6], cut: true },
+  { t: T9, v: [340, 1080, 1.6], cut: true }, { t: i1.end, v: [340, 1050, 1.85] },
+  { t: T10, v: [470, 1120, 1.4], cut: true }, { t: END, v: [470, 1150, 1.3] },
+]);
+
+const sfx = [
+  { t: 0.3, name: 'tap' }, { t: 0.75, name: 'dada' }, { t: 0.25, name: 'sparkle' },
+  { t: T2 + 0.1, name: 'jingle' }, { t: b2.end + 0.1, name: 'rimshot' },
+  { t: c1.start + 1.3, name: 'crinkle' }, { t: c3.end + 0.1, name: 'sparkle' },
+  { t: d1.start + 1.5, name: 'pop' }, { t: d3.start + 0.2, name: 'sparkle' },
+  { t: e1.start + 0.3, name: 'boing' }, { t: e3.end + 0.1, name: 'rimshot' },
+  { t: f1.start + 0.3, name: 'sting' }, { t: DANCE, name: 'boing' }, { t: DANCE + 1.6, name: 'boing' }, { t: f4.end + 0.1, name: 'applause' },
+  { t: h1.end - 0.4, name: 'applause' }, { t: h1.end - 0.3, name: 'sparkle' }, { t: h3.end + 0.1, name: 'rimshot' },
+  { t: j1.start - 0.35, name: 'tap' }, { t: j1.end + 0.1, name: 'dada' },
+];
+const music = [{ t: 0, mood: 'playful' }, { t: T2, mood: 'warm' }, { t: T6, mood: 'playful' }, { t: T9, mood: 'warm' }, { t: T10, mood: 'end' }];
+
+K.run({
+  end: END,
+  cast: {
+    bruno: { actor: bruno, pos: brunoPos, seed: 3 },
+    'sir-ramos': { actor: ramos, pos: ramosPos, seed: 7 },
+    'ms-leng': { actor: leng, pos: lengPos, seed: 9 },
+    kevin: { actor: kevin, pos: kevinPos, seed: 5 },
+  },
+  keys, dir,
+  shots: [{ t: 0, shot: 'room' }],
+  scene(t) {
+    const sc = sceneAt(t); K.setScene(sc);
+    const st = K.steve();
+    if (st && sc === 'desk') st.setAttribute('transform', 'translate(930 1446) scale(1.05)');
+    if (st && sc === 'party') st.style.opacity = t > h1.end - 0.6 && t < T9 ? 1 : 0;
+  },
+  cam,
+  frame(t) {
+    drops.forEach((d, i) => { const s0 = T7 + 0.2 + i * 0.6, q = prog(t, s0, 1.0); d.style.opacity = t > s0 && t < s0 + 1.0 ? 1 - q : 0; d.style.left = (300 + i * 300) + 'px'; d.style.top = (760 + q * 120) + 'px'; });
+    const sOn = t > h1.end - 0.4 && t < T9;
+    trophy.style.opacity = sOn && t < h2.start ? 1 : 0; trophy.style.left = '700px'; trophy.style.top = (760 - Math.sin(t * 6) * 10) + 'px';
+    water.style.opacity = sOn && t >= h2.start ? 1 : 0; water.style.left = '700px'; water.style.top = '820px';
+  },
+  sfx, music,
+  subsTop: () => 1610,
+});
+</script>
+</body>
+</html>

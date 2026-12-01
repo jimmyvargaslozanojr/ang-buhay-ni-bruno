@@ -540,6 +540,100 @@
         "lean": 5,
         "slump": 0.05
       }
+    },
+    "salute": {
+      "arms": {
+        "r": [
+          92,
+          -132,
+          "open"
+        ],
+        "l": [
+          8,
+          6,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": -3,
+        "dy": -2
+      },
+      "torso": {
+        "lean": 0,
+        "slump": -0.02
+      }
+    },
+    "clap": {
+      "arms": {
+        "r": [
+          26,
+          112,
+          "open"
+        ],
+        "l": [
+          26,
+          112,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 4,
+        "dy": 0
+      },
+      "torso": {
+        "lean": 0,
+        "slump": 0
+      }
+    },
+    "dance-a": {
+      "arms": {
+        "r": [
+          108,
+          190,
+          "fist"
+        ],
+        "l": [
+          130,
+          -60,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": -8,
+        "dy": 0
+      },
+      "torso": {
+        "lean": -4,
+        "slump": 0
+      },
+      "props": {
+        "cup": true
+      }
+    },
+    "dance-b": {
+      "arms": {
+        "r": [
+          12,
+          94,
+          "fist"
+        ],
+        "l": [
+          55,
+          -70,
+          "open"
+        ]
+      },
+      "head": {
+        "tilt": 8,
+        "dy": 6
+      },
+      "torso": {
+        "lean": 4,
+        "slump": 0.02
+      },
+      "props": {
+        "cup": true
+      }
     }
   }
 }

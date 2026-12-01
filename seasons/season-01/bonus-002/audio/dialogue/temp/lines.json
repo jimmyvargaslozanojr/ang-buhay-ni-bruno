@@ -1,0 +1,192 @@
+{
+  "episode": "S01E02",
+  "lines": [
+    {
+      "id": "s01b02_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5\u2026 at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01b02_scene01_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene01_line01_bruno.wav",
+      "duration": 3.564
+    },
+    {
+      "id": "s01b02_scene02_line01",
+      "scene_id": 2,
+      "character": "oscar",
+      "text": "Bruno, sino ang iboboto mo?",
+      "start_sec": 3.36,
+      "end_sec": 5.52,
+      "filename": "s01b02_scene02_line01_oscar.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene02_line01_oscar.wav",
+      "duration": 1.359
+    },
+    {
+      "id": "s01b02_scene02_line02",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Oscar, kumakain ako.",
+      "start_sec": 5.82,
+      "end_sec": 7.52,
+      "filename": "s01b02_scene02_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene02_line02_bruno.wav",
+      "duration": 1.417
+    },
+    {
+      "id": "s01b02_scene03_line01",
+      "scene_id": 3,
+      "character": "oscar",
+      "text": "May campaign jingle, LSS ako buong linggo!",
+      "start_sec": 7.82,
+      "end_sec": 10.95,
+      "filename": "s01b02_scene03_line01_oscar.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene03_line01_oscar.wav",
+      "duration": 1.937
+    },
+    {
+      "id": "s01b02_scene03_line02",
+      "scene_id": 3,
+      "character": "vince",
+      "text": "Technically, campaign material 'yon, hindi music.",
+      "start_sec": 11.25,
+      "end_sec": 14.83,
+      "filename": "s01b02_scene03_line02_vince.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene03_line02_vince.wav",
+      "duration": 2.769
+    },
+    {
+      "id": "s01b02_scene03_line03",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Pwede na.",
+      "start_sec": 15.13,
+      "end_sec": 16.11,
+      "filename": "s01b02_scene03_line03_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene03_line03_bruno.wav",
+      "duration": 0.57
+    },
+    {
+      "id": "s01b02_scene04_line01",
+      "scene_id": 4,
+      "character": "kevin",
+      "text": "May tarpaulin sa harap ng bahay namin. Hindi ko kilala, pero nakangiti.",
+      "start_sec": 16.41,
+      "end_sec": 21.43,
+      "filename": "s01b02_scene04_line01_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene04_line01_kevin.wav",
+      "duration": 3.997
+    },
+    {
+      "id": "s01b02_scene04_line02",
+      "scene_id": 4,
+      "character": "vince",
+      "text": "Based sa poster, kandidato 'yan.",
+      "start_sec": 21.73,
+      "end_sec": 24.21,
+      "filename": "s01b02_scene04_line02_vince.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene04_line02_vince.wav",
+      "duration": 1.95
+    },
+    {
+      "id": "s01b02_scene04_line03",
+      "scene_id": 4,
+      "character": "oscar",
+      "text": "Eh di iboto natin ang ngiti!",
+      "start_sec": 24.51,
+      "end_sec": 26.73,
+      "filename": "s01b02_scene04_line03_oscar.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene04_line03_oscar.wav",
+      "duration": 1.161
+    },
+    {
+      "id": "s01b02_scene04_line04",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Kevin, tanggalin mo 'yan bago ka ma-trapo.",
+      "start_sec": 27.03,
+      "end_sec": 30.16,
+      "filename": "s01b02_scene04_line04_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene04_line04_bruno.wav",
+      "duration": 2.255
+    },
+    {
+      "id": "s01b02_scene05_line01",
+      "scene_id": 5,
+      "character": "ms-leng",
+      "text": "Basta, huwag kayong mag-away. May kape.",
+      "start_sec": 30.46,
+      "end_sec": 33.4,
+      "filename": "s01b02_scene05_line01_ms-leng.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene05_line01_ms-leng.wav",
+      "duration": 3.061
+    },
+    {
+      "id": "s01b02_scene05_line02",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Salamat, Ms. Leng. 'Yan ang tunay na public service.",
+      "start_sec": 33.7,
+      "end_sec": 37.48,
+      "filename": "s01b02_scene05_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene05_line02_bruno.wav",
+      "duration": 3.97
+    },
+    {
+      "id": "s01b02_scene06_line01",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Bilin ni Nanay: 'wag makipag-away sa group chat. Baka ma-screenshot.",
+      "start_sec": 37.78,
+      "end_sec": 42.6,
+      "filename": "s01b02_scene06_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene06_line01_bruno.wav",
+      "duration": 4.452
+    },
+    {
+      "id": "s01b02_scene06_line02",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Kaya \"haha\" lang ako.",
+      "start_sec": 42.9,
+      "end_sec": 44.67,
+      "filename": "s01b02_scene06_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene06_line02_bruno.wav",
+      "duration": 1.336
+    },
+    {
+      "id": "s01b02_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Tuwing eleksyon, lahat may opinyon. Pero pagdating ng botohan: pila, pawis, at ballpen na may tali.",
+      "start_sec": 44.97,
+      "end_sec": 51.81,
+      "filename": "s01b02_scene07_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene07_line01_bruno.wav",
+      "duration": 6.239
+    },
+    {
+      "id": "s01b02_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "Hindi ako nag-politics. Nag-participate lang ako\u2026 sa pantry.",
+      "start_sec": 52.11,
+      "end_sec": 56.41,
+      "filename": "s01b02_scene08_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene08_line01_bruno.wav",
+      "duration": 4.039
+    },
+    {
+      "id": "s01b02_scene09_line01",
+      "scene_id": 9,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 56.71,
+      "end_sec": 58.54,
+      "filename": "s01b02_scene09_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01b02_scene09_line01_bruno.wav",
+      "duration": 1.07
+    }
+  ]
+}

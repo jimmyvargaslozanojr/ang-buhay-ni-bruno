@@ -27,6 +27,14 @@ C = {
     skin=('#D29A6C', '#B97D52', '#956034'), line='#3A2418', hair='messy', haircol=('#2E241E', '#140E0B'),
     top='polo', shirt=('#7CCB8A', '#4E9E5E'), checks=True, accent='#F2C94C', pants='#4A4E58', shoes='#2B2B2B',
     brows=7, extra=['lanyard'], prop='stapler', id_col='#27AE60'),
+  'oscar': dict(desc="Oscar, 32, Bruno's childhood friend: short buzz cut, big grin, orange crew-neck tee, lanyard + ID, a bag of chichirya",
+    skin=('#C98E5E', '#AE7446', '#8A562C'), line='#3A2418', hair='buzz', haircol=('#2A211C', '#120D0A'),
+    top='tee', shirt=('#F59A4A', '#D9772A'), accent='#FFF8EC', pants='#355070', shoes='#3A3A3A',
+    brows=8, extra=['lanyard'], prop='chips', id_col='#E67E22'),
+  'vince': dict(desc="Vince, 32, Bruno's childhood friend: neatly combed hair, rectangular glasses, navy polo, lanyard + ID, planner with a highlighter",
+    skin=('#E6B48C', '#CC966A', '#A9744A'), line='#3A2418', hair='combed', haircol=('#1E1814', '#0A0806'),
+    top='polo', shirt=('#4A6A9A', '#30507E'), accent='#F2C94C', pants='#2E2E36', shoes='#1A1412',
+    glasses='full', brows=6, extra=['lanyard'], prop='planner', id_col='#8E44AD'),
 }
 
 EXPRS = ['neutral', 'deadpan', 'happy', 'excited', 'confident', 'thinking', 'surprised', 'worried', 'annoyed', 'sad', 'kilig']
@@ -54,6 +62,10 @@ POSES = {
   'panic':     {'arms': {'r': [144, -59, 'open'], 'l': [144, -59, 'open']}, 'head': {'tilt': 0, 'dy': 4}, 'torso': {'lean': 0, 'slump': 0.01}},
   'celebrate': {'arms': {'r': [150, -25, 'fist'], 'l': [150, -25, 'fist']}, 'head': {'tilt': 0, 'dy': -4}, 'torso': {'lean': 0, 'slump': -0.02}},
   'defeated':  {'arms': {'r': [2, 2, 'open'], 'l': [2, 2, 'open']}, 'head': {'tilt': 4, 'dy': 16}, 'torso': {'lean': 5, 'slump': 0.05}},
+  'salute':    {'arms': {'r': [92, -132, 'open'], 'l': [8, 6, 'open']}, 'head': {'tilt': -3, 'dy': -2}, 'torso': {'lean': 0, 'slump': -0.02}},
+  'clap':      {'arms': {'r': [26, 112, 'open'], 'l': [26, 112, 'open']}, 'head': {'tilt': 4, 'dy': 0}, 'torso': {'lean': 0, 'slump': 0}},
+  'dance-a':   {'arms': {'r': [108, 190, 'fist'], 'l': [130, -60, 'open']}, 'head': {'tilt': -8, 'dy': 0}, 'torso': {'lean': -4, 'slump': 0}, 'props': {'cup': True}},
+  'dance-b':   {'arms': {'r': [12, 94, 'fist'], 'l': [55, -70, 'open']}, 'head': {'tilt': 8, 'dy': 6}, 'torso': {'lean': 4, 'slump': 0.02}, 'props': {'cup': True}},
 }
 
 EY, EX = -80, 38
@@ -69,6 +81,10 @@ def hair(c, p):
       'receding': 'M -94 -84 Q -100 -150 -70 -166 Q -60 -140 -80 -118 Q -84 -100 -94 -84 Z M 94 -84 Q 100 -150 70 -166 Q 60 -140 80 -118 Q 84 -100 94 -84 Z M -36 -182 Q 0 -190 36 -182 Q 10 -176 0 -170 Q -10 -176 -36 -182 Z',
       # shoulder-length bob with straight bangs
       'bobbangs': 'M -104 10 Q -118 -100 -96 -160 Q -60 -204 0 -204 Q 60 -204 96 -160 Q 118 -100 104 10 Q 96 20 84 10 Q 90 -60 84 -110 Q 50 -112 30 -124 Q 0 -112 -30 -124 Q -50 -112 -84 -110 Q -90 -60 -84 10 Q -96 20 -104 10 Z',
+      # short buzz cut hugging the skull
+      'buzz':     'M -92 -100 Q -98 -176 0 -184 Q 98 -176 92 -100 Q 80 -150 0 -154 Q -80 -150 -92 -100 Z',
+      # neat, combed to one side with a clean part
+      'combed':   'M -94 -94 Q -102 -190 0 -198 Q 96 -196 96 -104 Q 88 -150 60 -158 L -50 -162 Q -76 -150 -94 -94 Z M -50 -162 Q 0 -190 60 -158',
       'messy':    'M -90 -110 L -96 -160 L -66 -150 L -64 -196 L -30 -168 L -10 -212 L 12 -170 L 40 -204 L 50 -164 L 84 -180 L 82 -140 L 98 -120 Q 70 -150 0 -150 Q -60 -150 -90 -110 Z',
     }[k]
     return f'<path d="{d}" fill="{g}" stroke="{L}" stroke-width="5" stroke-linejoin="round"/>'
@@ -167,6 +183,10 @@ def visemes(c):
 
 
 def glasses(c):
+    if c.get('glasses') == 'full':
+        return (f'<g class="glasses"><rect x="{-EX-30}" y="{EY-22}" width="60" height="44" rx="10" fill="#BFE6FF" fill-opacity="0.15" stroke="#1A1414" stroke-width="6"/>'
+                f'<rect x="{EX-30}" y="{EY-22}" width="60" height="44" rx="10" fill="#BFE6FF" fill-opacity="0.15" stroke="#1A1414" stroke-width="6"/>'
+                f'<path d="M -12 {EY-6} Q 0 {EY-12} 12 {EY-6} M {-EX-30} {EY-10} L -96 {EY-16} M {EX+30} {EY-10} L 96 {EY-16}" fill="none" stroke="#1A1414" stroke-width="5"/></g>')
     if c.get('glasses') != 'half': return ''
     return (f'<g class="glasses"><path d="M {-EX-24} {EY+2} h 48 v 10 q 0 14 -24 14 q -24 0 -24 -14 Z M {EX-24} {EY+2} h 48 v 10 q 0 14 -24 14 q -24 0 -24 -14 Z" fill="#BFE6FF" fill-opacity="0.15" stroke="#2A2020" stroke-width="4"/>'
             f'<path d="M -14 {EY+4} L 14 {EY+4} M -62 {EY+2} L -90 {EY-6} M 62 {EY+2} L 90 {EY-6}" stroke="#2A2020" stroke-width="4"/></g>')
@@ -193,6 +213,10 @@ def body(c, p):
             s += f'<path d="M -40 30 Q 0 60 40 30 L 34 200 L -34 200 Z" fill="none" stroke="{A}" stroke-width="3" opacity="0.8"/>'
             s += ''.join(f'<path d="M {sx*10} {y} q {sx*12} -8 {sx*20} 0 q {sx*-8} 8 {sx*-20} 0 Z" fill="none" stroke="{A}" stroke-width="2.5" opacity="0.85"/>' for y in range(60, 200, 26) for sx in (-1, 1))
             s += ''.join(f'<circle cx="0" cy="{y}" r="3.5" fill="{A}"/>' for y in range(54, 200, 26))
+    elif t == 'tee':  # crew-neck tee with short sleeves and a small chest print
+        s += f'<path d="M -114 22 Q -128 36 -128 72 L -118 210 Q -116 222 -98 222 L 98 222 Q 116 222 118 210 L 128 72 Q 128 36 114 22 Q 70 4 38 4 Q 0 30 -38 4 Q -70 4 -114 22 Z" fill="{S}" stroke="{L}" stroke-width="4" stroke-linejoin="round"/>'
+        s += f'<path d="M -38 4 Q 0 30 38 4" fill="none" stroke="{c["shirt"][1]}" stroke-width="8"/>'
+        s += f'<path d="M 30 70 l 30 0 l -10 24 l 16 0 l -30 36 l 8 -26 l -16 0 Z" fill="{A}" opacity="0.9"/>'
     elif t == 'cardigan':
         s += f'<path d="M -54 6 L 54 6 L 44 210 L -44 210 Z" fill="{S}" stroke="{L}" stroke-width="3"/>'
         s += f'<path d="M -34 6 Q 0 34 34 6" fill="none" stroke="{L}" stroke-width="3"/>'
@@ -241,6 +265,18 @@ def prop_art(c):
         return ('<g id="prop-item"><g transform="translate(-34 26) rotate(80)">'
                 '<rect x="-38" y="-38" width="76" height="76" rx="3" fill="#FFD66B" stroke="#8A6A10" stroke-width="3"/>'
                 '<path d="M -26 -14 h 52 M -26 4 h 40 M -26 22 h 30" stroke="#6A5010" stroke-width="4"/></g></g>')
+    if pr == 'chips':
+        return ('<g id="prop-item"><g transform="translate(-40 24) rotate(-96)">'
+                '<path d="M -40 -58 L 40 -58 L 46 58 L -46 58 Z" fill="#F2C94C" stroke="#7A5A10" stroke-width="5" stroke-linejoin="round"/>'
+                '<path d="M -40 -58 l 8 -10 l 8 10 l 8 -10 l 8 10 l 8 -10 l 8 10 l 8 -10 l 8 10 l 8 -10 l 8 10" fill="#F2C94C" stroke="#7A5A10" stroke-width="4"/>'
+                '<rect x="-30" y="-22" width="60" height="36" rx="6" fill="#C0392B"/><text x="0" y="4" text-anchor="middle" font-family="Arial Black" font-size="15" fill="#FFF">CHIPS</text>'
+                '<circle cx="-14" cy="34" r="9" fill="#E8A040" stroke="#7A5A10" stroke-width="3"/><circle cx="12" cy="38" r="8" fill="#E8A040" stroke="#7A5A10" stroke-width="3"/></g></g>')
+    if pr == 'planner':
+        return ('<g id="prop-item"><g transform="translate(-40 20) rotate(90)">'
+                '<rect x="-52" y="-68" width="104" height="136" rx="8" fill="#2C3E50" stroke="#0E1A26" stroke-width="5"/>'
+                '<rect x="-44" y="-60" width="10" height="120" fill="#F2C94C"/><rect x="-26" y="-48" width="64" height="40" rx="4" fill="#ECF0F1"/>'
+                '<path d="M -18 -36 h 48 M -18 -22 h 36" stroke="#2C3E50" stroke-width="4"/>'
+                '<rect x="40" y="-30" width="14" height="70" rx="4" fill="#F7E15A" stroke="#7A6A10" stroke-width="3" transform="rotate(12 47 5)"/></g></g>')
     if pr == 'stapler':
         return ('<g id="prop-item"><g transform="translate(-44 22) rotate(82)">'
                 '<path d="M -56 10 L 56 10 L 56 26 L -56 26 Z" fill="#2B2B2B" stroke="#000" stroke-width="3"/>'
@@ -274,7 +310,7 @@ def defs(c, p):
     f1, f2, f3 = c['skin']; s1, s2 = c['shirt']; h1, h2 = c['haircol']; L = c['line']
     j1, j2 = c.get('jacket', c['shirt'])
     t = c['top']
-    if t == 'polo':      # short sleeve, bare forearm
+    if t in ('polo', 'tee'):  # short sleeve, bare forearm
         upper = f'<rect x="-26" y="-20" width="52" height="108" rx="24" fill="url(#{p}-fur)" stroke="{L}" stroke-width="4"/><path d="M -30 -22 L 30 -22 L 32 44 Q 0 52 -32 44 Z" fill="url(#{p}-shirt)" stroke="{L}" stroke-width="4" stroke-linejoin="round"/>'
         fore = f'<rect x="-23" y="-16" width="46" height="96" rx="21" fill="url(#{p}-fur)" stroke="{L}" stroke-width="4"/>'
     else:                # long sleeves (barong: sheer cream, cardigan: knit)

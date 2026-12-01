@@ -1,0 +1,246 @@
+{
+  "duration": 62.711,
+  "intro": 0,
+  "outro_start": 59.511,
+  "cues": [
+    {
+      "id": "s01e05_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01e05_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e05_scene02_line01",
+      "character": "bruno",
+      "start": 5.664,
+      "end": 9.326,
+      "wav": "audio/dialogue/temp/s01e05_scene02_line01_bruno.wav",
+      "text": "May extra ulam sa baon ko. Hindi ako ang naglagay."
+    },
+    {
+      "id": "s01e05_scene02_line02",
+      "character": "bruno",
+      "start": 10.026,
+      "end": 11.138,
+      "wav": "audio/dialogue/temp/s01e05_scene02_line02_bruno.wav",
+      "text": "At hindi rin si Nanay."
+    },
+    {
+      "id": "s01e05_scene03_line01",
+      "character": "ms-leng",
+      "start": 12.638,
+      "end": 15.676,
+      "wav": "audio/dialogue/temp/s01e05_scene03_line01_ms-leng.wav",
+      "text": "Ginawan kita ng extra. Adobo 'yan."
+    },
+    {
+      "id": "s01e05_scene03_line02",
+      "character": "bruno",
+      "start": 16.476,
+      "end": 21.217,
+      "wav": "audio/dialogue/temp/s01e05_scene03_line02_bruno.wav",
+      "text": "Adobo, kanin, at isang sachet ng sinigang. Baon na baon talaga."
+    },
+    {
+      "id": "s01e05_scene04_line01",
+      "character": "kevin",
+      "start": 22.117,
+      "end": 23.219,
+      "wav": "audio/dialogue/temp/s01e05_scene04_line01_kevin.wav",
+      "text": "Bruno, you're blushing!"
+    },
+    {
+      "id": "s01e05_scene04_line02",
+      "character": "bruno",
+      "start": 23.719,
+      "end": 26.252,
+      "wav": "audio/dialogue/temp/s01e05_scene04_line02_bruno.wav",
+      "text": "Hindi. Mainit lang ang… ulam."
+    },
+    {
+      "id": "s01e05_scene04_line03",
+      "character": "ms-leng",
+      "start": 26.852,
+      "end": 28.193,
+      "wav": "audio/dialogue/temp/s01e05_scene04_line03_ms-leng.wav",
+      "text": "Room temp na 'yan, Bruno."
+    },
+    {
+      "id": "s01e05_scene04_line04",
+      "character": "kevin",
+      "start": 28.993,
+      "end": 29.962,
+      "wav": "audio/dialogue/temp/s01e05_scene04_line04_kevin.wav",
+      "text": "Ano 'yang tinatago mo?"
+    },
+    {
+      "id": "s01e05_scene04_line05",
+      "character": "bruno",
+      "start": 30.662,
+      "end": 33.318,
+      "wav": "audio/dialogue/temp/s01e05_scene04_line05_bruno.wav",
+      "text": "Sinigang, Kevin. Pang-kilig."
+    },
+    {
+      "id": "s01e05_scene05_line01",
+      "character": "bruno",
+      "start": 34.418,
+      "end": 35.424,
+      "wav": "audio/dialogue/temp/s01e05_scene05_line01_bruno.wav",
+      "text": "May text si Nanay."
+    },
+    {
+      "id": "s01e05_scene05_line02",
+      "character": "bruno",
+      "start": 38.324,
+      "end": 40.168,
+      "wav": "audio/dialogue/temp/s01e05_scene05_line02_bruno.wav",
+      "text": "Sagot niya: \"Hindi ako 'yan, anak.\""
+    },
+    {
+      "id": "s01e05_scene06_line01",
+      "character": "ms-leng",
+      "start": 41.468,
+      "end": 44.657,
+      "wav": "audio/dialogue/temp/s01e05_scene06_line01_ms-leng.wav",
+      "text": "Ako 'yon. Sorry, nag-overthink lang."
+    },
+    {
+      "id": "s01e05_scene06_line02",
+      "character": "bruno",
+      "start": 45.657,
+      "end": 48.402,
+      "wav": "audio/dialogue/temp/s01e05_scene06_line02_bruno.wav",
+      "text": "Okay lang. Pwede bang araw-araw?"
+    },
+    {
+      "id": "s01e05_scene07_line01",
+      "character": "bruno",
+      "start": 49.702,
+      "end": 53.641,
+      "wav": "audio/dialogue/temp/s01e05_scene07_line01_bruno.wav",
+      "text": "Dati, ang baon ko, ulam lang. Ngayon… ulam plus kilig."
+    },
+    {
+      "id": "s01e05_scene08_line01",
+      "character": "bruno",
+      "start": 54.841,
+      "end": 55.911,
+      "wav": "audio/dialogue/temp/s01e05_scene08_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 5.164,
+      "name": "pop"
+    },
+    {
+      "t": 11.238,
+      "name": "boing"
+    },
+    {
+      "t": 11.988,
+      "name": "whoosh"
+    },
+    {
+      "t": 13.038,
+      "name": "sparkle"
+    },
+    {
+      "t": 21.717,
+      "name": "boing"
+    },
+    {
+      "t": 28.793,
+      "name": "crinkle"
+    },
+    {
+      "t": 31.062,
+      "name": "crinkle"
+    },
+    {
+      "t": 31.462,
+      "name": "sparkle"
+    },
+    {
+      "t": 35.524,
+      "name": "ping"
+    },
+    {
+      "t": 36.824,
+      "name": "pop"
+    },
+    {
+      "t": 39.024,
+      "name": "ping"
+    },
+    {
+      "t": 40.368,
+      "name": "rimshot"
+    },
+    {
+      "t": 46.657,
+      "name": "sparkle"
+    },
+    {
+      "t": 54.491,
+      "name": "tap"
+    },
+    {
+      "t": 56.011,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 11.938,
+      "mood": "warm"
+    },
+    {
+      "t": 21.817,
+      "mood": "playful"
+    },
+    {
+      "t": 41.068,
+      "mood": "warm"
+    },
+    {
+      "t": 54.241,
+      "mood": "end"
+    },
+    {
+      "t": 59.511,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 59.511,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

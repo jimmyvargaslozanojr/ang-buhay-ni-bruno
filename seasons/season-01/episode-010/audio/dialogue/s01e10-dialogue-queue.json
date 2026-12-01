@@ -1,0 +1,173 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 10,
+  "title": "Ang Evaluation",
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "lines": [
+    {
+      "id": "s01e10_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e10_scene01_line01_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Evaluation day. Sabi ni Sir Ramos, \"Rate yourself.\"",
+      "start_sec": 3.36,
+      "end_sec": 7.07,
+      "filename": "s01e10_scene02_line01_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene02_line02",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Sinulat ko: \"Exceeds expectations.\" Sarili kong expectations.",
+      "start_sec": 7.37,
+      "end_sec": 11.74,
+      "filename": "s01e10_scene02_line02_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene03_line01",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Bruno, ang taas ng rating mo!",
+      "start_sec": 12.04,
+      "end_sec": 14.33,
+      "filename": "s01e10_scene03_line01_kevin.wav"
+    },
+    {
+      "id": "s01e10_scene03_line02",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Sa sarili lang, Kevin. Kay Sir, \"meets\" lang.",
+      "start_sec": 14.63,
+      "end_sec": 17.96,
+      "filename": "s01e10_scene03_line02_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene03_line03",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Pwede rin ba akong mag-self-rate? Exceeds din!",
+      "start_sec": 18.26,
+      "end_sec": 21.65,
+      "filename": "s01e10_scene03_line03_kevin.wav"
+    },
+    {
+      "id": "s01e10_scene03_line04",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Kevin, Head of Stapler ka lang.",
+      "start_sec": 21.95,
+      "end_sec": 24.37,
+      "filename": "s01e10_scene03_line04_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene03_line05",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Eh di Head of Exceeds!",
+      "start_sec": 24.67,
+      "end_sec": 26.5,
+      "filename": "s01e10_scene03_line05_kevin.wav"
+    },
+    {
+      "id": "s01e10_scene04_line01",
+      "scene_id": 4,
+      "character": "sir-ramos",
+      "text": "Bruno, ang rating mo: Recognition.",
+      "start_sec": 26.8,
+      "end_sec": 29.41,
+      "filename": "s01e10_scene04_line01_sir-ramos.wav"
+    },
+    {
+      "id": "s01e10_scene04_line02",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Sir, hindi po rating 'yan.",
+      "start_sec": 29.71,
+      "end_sec": 31.8,
+      "filename": "s01e10_scene04_line02_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene04_line03",
+      "scene_id": 4,
+      "character": "sir-ramos",
+      "text": "Pero may certificate!",
+      "start_sec": 32.1,
+      "end_sec": 33.87,
+      "filename": "s01e10_scene04_line03_sir-ramos.wav"
+    },
+    {
+      "id": "s01e10_scene05_line01",
+      "scene_id": 5,
+      "character": "ms-leng",
+      "text": "Bruno, may note sa file mo.",
+      "start_sec": 34.17,
+      "end_sec": 36.33,
+      "filename": "s01e10_scene05_line01_ms-leng.wav"
+    },
+    {
+      "id": "s01e10_scene05_line02",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Anong note?",
+      "start_sec": 36.63,
+      "end_sec": 37.75,
+      "filename": "s01e10_scene05_line02_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene05_line03",
+      "scene_id": 5,
+      "character": "ms-leng",
+      "text": "\"Please don't leave.\"",
+      "start_sec": 38.05,
+      "end_sec": 39.82,
+      "filename": "s01e10_scene05_line03_ms-leng.wav"
+    },
+    {
+      "id": "s01e10_scene06_line01",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Mainit lang ang kape.",
+      "start_sec": 40.12,
+      "end_sec": 41.89,
+      "filename": "s01e10_scene06_line01_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene06_line02",
+      "scene_id": 6,
+      "character": "kevin",
+      "text": "Bruno… hindi na kape 'yan.",
+      "start_sec": 42.19,
+      "end_sec": 44.28,
+      "filename": "s01e10_scene06_line02_kevin.wav"
+    },
+    {
+      "id": "s01e10_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Hindi ako na-promote. Hindi ako na-increase. Pero may note sa file ko.",
+      "start_sec": 44.58,
+      "end_sec": 49.53,
+      "filename": "s01e10_scene07_line01_bruno.wav"
+    },
+    {
+      "id": "s01e10_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 49.83,
+      "end_sec": 51.66,
+      "filename": "s01e10_scene08_line01_bruno.wav"
+    }
+  ]
+}

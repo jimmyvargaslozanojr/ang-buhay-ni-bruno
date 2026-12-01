@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Ang Buhay ni Bruno S01E03 · Ang Kape na Hindi Ko In-order</title></head>
+<body>
+<script type="module">
+import { createEpisode, camTrack, ease, prog, track } from '../../../../brand/kit/episode-kit.js';
+
+const K = await createEpisode({ code: 's01e03', set: 'desk' });
+const { id } = K;
+const S = K.scheduler();
+
+// ---------------- schedule ----------------
+const a1 = S.say(id(1, 1), { pre: 1.0 });
+const T2 = S.t + 0.1;
+const b1 = S.say(id(2, 1), { pre: 0.6 });                 // May kape sa desk ko...
+const b2 = S.say(id(2, 2), { pre: 0.5 });                 // "For Bruno..."
+const b3 = S.say(id(2, 3), { pre: 0.4 });                 // Sino si L?
+const b4 = S.say(id(2, 4), { pre: 0.3 });                 // likod ng resibo
+const T3 = S.t + 0.4;
+const c1 = S.say(id(3, 1), { pre: 0.9 });                 // salamin, kwelyo
+const c2 = S.say(id(3, 2), { pre: 0.4 });                 // toothbrush
+const c3 = S.say(id(3, 3), { pre: 0.6 });                 // foam
+const T4 = S.t + 0.5;
+const d1 = S.say(id(4, 1), { pre: 1.6 });                 // Dumating si Ms. Leng
+const d2 = S.say(id(4, 2), { pre: 0.3 });                 // Leng: Ikaw pala si Bruno!
+const d3 = S.say(id(4, 3), { pre: 0.5 });                 // Ah. Ako nga. 'Yung may ID.
+const T5 = S.t + 0.3;
+const e1 = S.say(id(5, 1), { pre: 0.6 });                 // Kevin: blushing!
+const e2 = S.say(id(5, 2), { pre: 0.2 });                 // Mainit lang ang kape.
+const e3 = S.say(id(5, 3), { pre: 0.2 });                 // Kevin: mainit din ang feelings mo
+const e4 = S.say(id(5, 4), { pre: 0.3 });                 // Kevin, mainit na nga ang ulo ko
+const T6 = S.t + 0.6;
+const f1 = S.say(id(6, 1), { pre: 1.3 });                 // Kinabukasan...
+const f2 = S.say(id(6, 2), { pre: 0.4 });                 // Leng: mapait, parang promotion
+const f3 = S.say(id(6, 3), { pre: 0.4 });                 // walang tamis, may aftertaste
+const T7 = S.t + 0.5;
+const g1 = S.say(id(7, 1), { pre: 1.0 });                 // Pag-uwi, may text si Nanay.
+S.wait(1.6);
+const g2 = S.say(id(7, 2), { pre: 0.2 });                 // Oo, Nanay. Pero may note...
+const T8 = S.t + 1.2;
+S.wait(T8 - S.t);
+const h1 = S.say(id(8, 1), { pre: 0.9 });
+const END = h1.end + 3.0;
+
+const bruno = await K.cast('bruno');
+const leng = await K.cast('ms-leng');
+const kevin = await K.cast('kevin');
+const sceneAt = t => t < T3 ? 'desk' : t < T4 ? 'cr' : t < T7 ? 'office' : t < T8 ? 'jeepney' : 'desk';
+
+// ---------------- graphics ----------------
+K.pop('FOR BRUNO. — L 💌', 'note', b2.start + 0.2, b3.end - b2.start, 230);
+K.pop('HINDI MAAMOY<br>ANG PAGOD 😷', 'blue', c2.start + 1.2, c2.end - c2.start - 0.8, 230);
+K.pop('KILIG NA MAY<br>TOOTHPASTE 🪥💗', 'note', c3.start + 0.8, c3.end - c3.start + 0.4, 230);
+K.pop("'YUNG MAY ID 🪪😅", 'note', d3.start + 0.5, d3.end - d3.start + 0.6, 240);
+K.pop('MAINIT LANG<br>ANG KAPE 😳', 'note', e2.start + 0.2, e3.end - e2.start + 0.2, 240);
+K.pop('MAPAIT, PERO MAY<br>AFTERTASTE', 'blue', f3.start + 1.0, f3.end - f3.start + 0.3, 240);
+K.pop('MAY NOTE. MAY PANGALAN.<br>MAY KILIG. 💌', 'note small', g2.start + 2.0, g2.end - g2.start - 1.2, 110);
+K.show(K.sticky('IF YOU KNOW, YOU KNOW.', 230), h1.start + 0.2, END, { anim: 'drop', rot: -2 });
+K.show(K.sticky('Ano\'ng pinaka-kilig mong<br>moment sa opisina? 👇 COMMENT', 1180, 'cta'), h1.end + 0.5, END, { anim: 'drop', rot: 2 });
+
+// the note on the back of a sari-sari store receipt
+const note = K.overlay('', `<div style="position:absolute;left:190px;top:560px;width:700px;height:620px;background:#FFFDF2;border:6px solid #1A1210;box-shadow:0 18px 0 #1A1210;transform:rotate(-3deg);font-family:'Segoe Print','Comic Sans MS',cursive;color:#1A3A8A">
+  <div style="position:absolute;left:0;right:0;top:0;height:46px;background:repeating-linear-gradient(90deg,#FFFDF2 0 18px,transparent 18px 36px);border-bottom:3px dashed #0003"></div>
+  <div style="position:absolute;left:40px;top:70px;font:700 26px Consolas,monospace;color:#B9B2A0;transform:scaleX(-1);opacity:.6">ALING NENA SARI-SARI<br>3-IN-1 KAPE ....... 12.00<br>TOTAL ............. 12.00</div>
+  <div style="position:absolute;left:60px;top:230px;font-size:62px;line-height:1.2;font-weight:700">For Bruno.<br>You looked tired today.</div>
+  <div style="position:absolute;right:70px;bottom:50px;font-size:78px;font-weight:700;color:#C0392B">— L ♥</div></div>`, 'insert');
+K.show(note, b2.start - 0.3, b4.end + 0.3, { anim: 'slide', from: 600 });
+
+// toothbrush + foam (world space in the CR; Bruno's mouth is at about 540, 1125)
+const brush = K.overlay('', `<svg width="300" height="80" viewBox="0 0 300 80" style="overflow:visible"><rect x="0" y="30" width="230" height="22" rx="11" fill="#2F7DD1" stroke="#1A1210" stroke-width="5"/>
+  <rect x="200" y="10" width="70" height="28" rx="6" fill="#FFF" stroke="#1A1210" stroke-width="4"/><path d="M 206 10 v -10 M 220 10 v -12 M 234 10 v -10 M 248 10 v -12 M 262 10 v -10" stroke="#FFF" stroke-width="6"/></svg>`, 'props');
+brush.style.cssText += 'position:absolute;left:0;top:0;opacity:0';
+const foam = K.overlay('', `<svg width="200" height="80" viewBox="-100 -40 200 80"><g fill="#FFFFFF" stroke="#BFD9E8" stroke-width="3">
+  <circle cx="-40" cy="0" r="16"/><circle cx="-14" cy="8" r="20"/><circle cx="16" cy="2" r="17"/><circle cx="40" cy="10" r="13"/><circle cx="0" cy="22" r="10"/></g></svg>`, 'props');
+foam.style.cssText += 'position:absolute;left:440px;top:1095px;opacity:0';
+const hearts = [0, 1, 2].map(i => { const e = K.emoji('💗'); e.style.fontSize = '90px'; return e; });
+
+// ---------------- acting ----------------
+const keys = {
+  bruno: [{ t: 0, expr: 'deadpan', pose: 'lanyard', look: [0, 0.1] }, { t: 0.7, expr: 'deadpan', pose: 'cup', look: [0, 0.1] }],
+  'ms-leng': [{ t: 0, expr: 'happy', pose: 'hold', look: [-0.6, 0] }],
+  kevin: [{ t: 0, expr: 'excited', pose: 'point', look: [0.6, 0] }],
+};
+const dir = [
+  ['bruno', a1, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', b1, 'deadpan', 'cup', [-0.2, 0.3]],
+  ['bruno', b3, 'thinking', 'think', [0.4, -0.2]],
+  ['bruno', b4, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', c1, 'confident', 'collar', [0, 0]],
+  ['bruno', c2, 'neutral', 'hold', [0, 0]],
+  ['bruno', c3, 'kilig', 'idle', [0, 0]],
+  ['bruno', d1, 'neutral', 'cup', [0.6, 0]],
+  ['ms-leng', d2, 'happy', 'present', [-0.6, 0]],
+  ['bruno', d2, 'surprised', 'cup', [0.6, 0]],
+  ['bruno', d3, 'kilig', 'lanyard', [0.6, 0.1]],
+  ['ms-leng', d3, 'kilig', 'hold', [-0.6, 0]],
+  ['kevin', e1, 'excited', 'point', [0.6, 0]],
+  ['bruno', e1, 'surprised', 'cup', [-0.6, 0]],
+  ['bruno', e2, 'deadpan', 'collar', [-0.6, 0]],
+  ['kevin', e3, 'happy', 'thumbs-up', [0.6, 0]],
+  ['bruno', e4, 'annoyed', 'cup', [-0.6, 0]],
+  ['bruno', f1, 'neutral', 'raise-cup', [0.6, 0]],
+  ['ms-leng', f2, 'happy', 'hold', [-0.6, 0]],
+  ['bruno', f3, 'deadpan', 'cup-shrug', [0.3, 0.1]],
+  ['bruno', g1, 'neutral', 'phone', [-0.2, 0.4]],
+  ['bruno', g2, 'kilig', 'phone', [-0.2, 0.4]],
+  ['bruno', h1, 'kilig', 'raise-cup', [0, 0]],
+];
+keys.bruno.push({ t: h1.end + 0.3, expr: 'happy', pose: 'raise-cup', look: [0, 0] });
+
+// ---------------- staging ----------------
+const lengIn = track([{ t: d1.start + 0.3, v: 1400 }, { t: d1.start + 1.4, v: 770, e: 'out' }]);
+const kevinUp = track([{ t: e1.start - 0.5, v: 2300 }, { t: e1.start - 0.1, v: 1880, e: 'back' }, { t: e4.end + 0.2, v: 1880 }, { t: e4.end + 0.6, v: 2300, e: 'in' }]);
+const brunoPos = t => {
+  const sc = sceneAt(t);
+  if (sc === 'cr') return [540, 1900, 1.5];
+  if (sc === 'office') return [330, 1820, 1.3];
+  if (sc === 'jeepney') return [540, 1880, 1.45];
+  return [430, 1900, 1.45];
+};
+const lengPos = t => (sceneAt(t) === 'office' && t > d1.start + 0.3 && !(t > T5 && t < T6) ? [lengIn(t), 1820, 1.25] : [0, 0, 1, 0]);
+const kevinPos = t => (t > e1.start - 0.5 && t < e4.end + 0.6 ? [130, kevinUp(t), 1.2] : [0, 0, 1, 0]);
+
+const cam = camTrack([
+  { t: 0, v: [470, 1040, 1.75] }, { t: a1.end, v: [470, 1080, 1.6] },
+  { t: T2, v: [470, 1100, 1.45] }, { t: b3.start, v: [470, 1060, 1.6] }, { t: b4.end, v: [470, 1080, 1.55] },
+  { t: T3, v: [540, 1050, 1.5], cut: true }, { t: c2.start, v: [540, 1080, 1.8] }, { t: c3.start, v: [540, 1110, 2.3] }, { t: c3.end, v: [540, 1110, 2.5] },
+  { t: T4, v: [540, 1150, 1.2], cut: true }, { t: d2.start, v: [700, 1100, 1.35] }, { t: d2.end, v: [760, 1070, 1.55] },
+  { t: d3.start, v: [360, 1090, 1.5], cut: true }, { t: d3.end + 0.3, v: [350, 1070, 1.6] },
+  { t: T5, v: [260, 1120, 1.4], cut: true }, { t: e4.end, v: [260, 1100, 1.5] },
+  { t: T6, v: [540, 1150, 1.15], cut: true }, { t: f2.start, v: [700, 1100, 1.45], cut: true }, { t: f3.start, v: [360, 1090, 1.5], cut: true }, { t: f3.end, v: [350, 1080, 1.6] },
+  { t: T7, v: [540, 1150, 1.25], cut: true }, { t: T8 - 0.2, v: [540, 1120, 1.35] },
+  { t: T8, v: [470, 1120, 1.4], cut: true }, { t: END, v: [470, 1150, 1.3] },
+]);
+
+// Nanay's texts
+K.chat('Nanay ❤️', 'online', [
+  { text: 'Anak, kape lang ba \'yan? 🤔', time: '7:12 PM', at: g1.end + 0.2 },
+  { text: 'Oo, Nanay. Pero may note. 💌', me: true, time: '7:13 PM', at: g2.start + 0.6 },
+  { text: 'Ay. May kilig na \'yan, anak. 😏', time: '7:13 PM', at: g2.end + 0.2 },
+], g1.end - 0.4, T8 - 0.15);
+
+const sfx = [
+  { t: 0.3, name: 'tap' }, { t: 0.75, name: 'dada' }, { t: 0.25, name: 'sparkle' },
+  { t: b2.start - 0.2, name: 'whoosh' }, { t: b2.start + 0.3, name: 'sparkle' },
+  { t: T3 + 0.05, name: 'whoosh' }, { t: c2.start + 0.3, name: 'brush' }, { t: c2.start + 1.6, name: 'brush' }, { t: c3.start + 0.6, name: 'boing' },
+  { t: d1.start + 0.4, name: 'sparkle' }, { t: d3.start + 0.3, name: 'pop' },
+  { t: e1.start - 0.4, name: 'boing' }, { t: e4.end + 0.15, name: 'rimshot' },
+  { t: T7 + 0.2, name: 'horn' }, { t: g1.end + 0.2, name: 'ping' }, { t: g2.start + 0.6, name: 'pop' }, { t: g2.end + 0.2, name: 'ping' }, { t: g2.end - 1.2, name: 'sparkle' },
+  { t: h1.start - 0.35, name: 'tap' }, { t: h1.end + 0.1, name: 'dada' },
+];
+const music = [{ t: 0, mood: 'playful' }, { t: T4, mood: 'warm' }, { t: T5, mood: 'playful' }, { t: T6, mood: 'warm' }, { t: T8, mood: 'end' }];
+
+K.run({
+  end: END,
+  cast: {
+    bruno: { actor: bruno, pos: brunoPos, seed: 3 },
+    'ms-leng': { actor: leng, pos: lengPos, seed: 9 },
+    kevin: { actor: kevin, pos: kevinPos, seed: 5 },
+  },
+  keys, dir,
+  shots: [{ t: 0, shot: 'room' }],
+  scene(t) { K.setScene(sceneAt(t)); const st = K.steve(); if (st) st.setAttribute('transform', 'translate(930 1446) scale(1.05)'); },
+  cam,
+  tint: t => (t > b2.start - 0.3 && t < b4.end + 0.3) || (t > g1.end - 0.4 && t < T8 - 0.15) ? 'rgba(10,8,6,.45)' : t > T4 && t < T4 + 2.8 && t > d1.start ? 'rgba(255,200,220,.12)' : '',
+  frame(t) {
+    const city = K.$('setg').querySelector('.jeep-city'); if (city) city.setAttribute('transform', `translate(${-((t * 140) % 1600)} ${Math.sin(t * 9) * 3})`);
+    // toothbrush scrubs side to side at the mouth during the brushing line
+    const br = t > c2.start + 0.2 && t < c2.end + 0.1;
+    brush.style.opacity = br ? 1 : 0;
+    brush.style.transform = `translate(${300 + Math.sin(t * 22) * 22}px, 1088px) rotate(-6deg)`;
+    foam.style.opacity = t > c2.end && t < T4 ? 1 : 0;
+    // hearts float up when Ms. Leng arrives and on the closing kilig line
+    hearts.forEach((h, i) => {
+      const s = [d1.start + 0.6, d3.start + 0.2, g2.end - 1.2][i], k = prog(t, s, 1.6);
+      h.style.opacity = t > s && t < s + 1.6 ? Math.sin(Math.PI * k) : 0;
+      h.style.left = [760, 470, 820][i] + 'px'; h.style.top = (900 - k * 260) + 'px'; h.style.transform = `scale(${0.6 + k * 0.6})`;
+    });
+  },
+  sfx, music,
+  subsTop: () => 1610,
+});
+</script>
+</body>
+</html>

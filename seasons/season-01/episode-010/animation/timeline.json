@@ -1,0 +1,258 @@
+{
+  "duration": 63.104999999999976,
+  "intro": 0,
+  "outro_start": 59.905,
+  "cues": [
+    {
+      "id": "s01e10_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01e10_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e10_scene02_line01",
+      "character": "bruno",
+      "start": 6.064,
+      "end": 9.913,
+      "wav": "audio/dialogue/temp/s01e10_scene02_line01_bruno.wav",
+      "text": "Evaluation day. Sabi ni Sir Ramos, \"Rate yourself.\""
+    },
+    {
+      "id": "s01e10_scene02_line02",
+      "character": "bruno",
+      "start": 10.713,
+      "end": 15.598,
+      "wav": "audio/dialogue/temp/s01e10_scene02_line02_bruno.wav",
+      "text": "Sinulat ko: \"Exceeds expectations.\" Sarili kong expectations."
+    },
+    {
+      "id": "s01e10_scene03_line01",
+      "character": "kevin",
+      "start": 16.798,
+      "end": 18.279,
+      "wav": "audio/dialogue/temp/s01e10_scene03_line01_kevin.wav",
+      "text": "Bruno, ang taas ng rating mo!"
+    },
+    {
+      "id": "s01e10_scene03_line02",
+      "character": "bruno",
+      "start": 18.879,
+      "end": 22.454,
+      "wav": "audio/dialogue/temp/s01e10_scene03_line02_bruno.wav",
+      "text": "Sa sarili lang, Kevin. Kay Sir, \"meets\" lang."
+    },
+    {
+      "id": "s01e10_scene03_line03",
+      "character": "kevin",
+      "start": 23.154,
+      "end": 26.07,
+      "wav": "audio/dialogue/temp/s01e10_scene03_line03_kevin.wav",
+      "text": "Pwede rin ba akong mag-self-rate? Exceeds din!"
+    },
+    {
+      "id": "s01e10_scene03_line04",
+      "character": "bruno",
+      "start": 26.67,
+      "end": 28.311,
+      "wav": "audio/dialogue/temp/s01e10_scene03_line04_bruno.wav",
+      "text": "Kevin, Head of Stapler ka lang."
+    },
+    {
+      "id": "s01e10_scene03_line05",
+      "character": "kevin",
+      "start": 28.911,
+      "end": 29.926,
+      "wav": "audio/dialogue/temp/s01e10_scene03_line05_kevin.wav",
+      "text": "Eh di Head of Exceeds!"
+    },
+    {
+      "id": "s01e10_scene04_line01",
+      "character": "sir-ramos",
+      "start": 31.426,
+      "end": 33.439,
+      "wav": "audio/dialogue/temp/s01e10_scene04_line01_sir-ramos.wav",
+      "text": "Bruno, ang rating mo: Recognition."
+    },
+    {
+      "id": "s01e10_scene04_line02",
+      "character": "bruno",
+      "start": 34.139,
+      "end": 35.646,
+      "wav": "audio/dialogue/temp/s01e10_scene04_line02_bruno.wav",
+      "text": "Sir, hindi po rating 'yan."
+    },
+    {
+      "id": "s01e10_scene04_line03",
+      "character": "sir-ramos",
+      "start": 36.346,
+      "end": 37.27,
+      "wav": "audio/dialogue/temp/s01e10_scene04_line03_sir-ramos.wav",
+      "text": "Pero may certificate!"
+    },
+    {
+      "id": "s01e10_scene05_line01",
+      "character": "ms-leng",
+      "start": 38.67,
+      "end": 40.257,
+      "wav": "audio/dialogue/temp/s01e10_scene05_line01_ms-leng.wav",
+      "text": "Bruno, may note sa file mo."
+    },
+    {
+      "id": "s01e10_scene05_line02",
+      "character": "bruno",
+      "start": 40.857,
+      "end": 41.338,
+      "wav": "audio/dialogue/temp/s01e10_scene05_line02_bruno.wav",
+      "text": "Anong note?"
+    },
+    {
+      "id": "s01e10_scene05_line03",
+      "character": "ms-leng",
+      "start": 42.538,
+      "end": 43.374,
+      "wav": "audio/dialogue/temp/s01e10_scene05_line03_ms-leng.wav",
+      "text": "\"Please don't leave.\""
+    },
+    {
+      "id": "s01e10_scene06_line01",
+      "character": "bruno",
+      "start": 44.474,
+      "end": 45.662,
+      "wav": "audio/dialogue/temp/s01e10_scene06_line01_bruno.wav",
+      "text": "Mainit lang ang kape."
+    },
+    {
+      "id": "s01e10_scene06_line02",
+      "character": "kevin",
+      "start": 46.362,
+      "end": 47.519,
+      "wav": "audio/dialogue/temp/s01e10_scene06_line02_kevin.wav",
+      "text": "Bruno… hindi na kape 'yan."
+    },
+    {
+      "id": "s01e10_scene07_line01",
+      "character": "bruno",
+      "start": 48.719,
+      "end": 54.035,
+      "wav": "audio/dialogue/temp/s01e10_scene07_line01_bruno.wav",
+      "text": "Hindi ako na-promote. Hindi ako na-increase. Pero may note sa file ko."
+    },
+    {
+      "id": "s01e10_scene08_line01",
+      "character": "bruno",
+      "start": 55.235,
+      "end": 56.305,
+      "wav": "audio/dialogue/temp/s01e10_scene08_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 5.164,
+      "name": "pop"
+    },
+    {
+      "t": 10.513,
+      "name": "pop"
+    },
+    {
+      "t": 11.613,
+      "name": "scratch"
+    },
+    {
+      "t": 16.098,
+      "name": "whoosh"
+    },
+    {
+      "t": 23.454,
+      "name": "chunk"
+    },
+    {
+      "t": 30.026,
+      "name": "rimshot"
+    },
+    {
+      "t": 30.876,
+      "name": "whoosh"
+    },
+    {
+      "t": 36.546,
+      "name": "sparkle"
+    },
+    {
+      "t": 37.37,
+      "name": "rimshot"
+    },
+    {
+      "t": 42.338,
+      "name": "pop"
+    },
+    {
+      "t": 42.938,
+      "name": "sparkle"
+    },
+    {
+      "t": 45.862,
+      "name": "boing"
+    },
+    {
+      "t": 54.885,
+      "name": "tap"
+    },
+    {
+      "t": 56.405,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 38.17,
+      "mood": "warm"
+    },
+    {
+      "t": 43.974,
+      "mood": "playful"
+    },
+    {
+      "t": 48.719,
+      "mood": "warm"
+    },
+    {
+      "t": 54.635,
+      "mood": "end"
+    },
+    {
+      "t": 59.905,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 59.905,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

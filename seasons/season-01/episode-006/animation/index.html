@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Ang Buhay ni Bruno S01E06 · O.T. Weekend</title></head>
+<body>
+<script type="module">
+import { createEpisode, camTrack, ease, prog, track } from '../../../../brand/kit/episode-kit.js';
+
+const K = await createEpisode({ code: 's01e06', set: 'desk' });
+const { id } = K;
+const S = K.scheduler();
+
+const a1 = S.say(id(1, 1), { pre: 1.0 });
+const T2 = S.t + 0.1;
+const b1 = S.say(id(2, 1), { pre: 1.4 });                 // "One more thing lang."
+const b2 = S.say(id(2, 2), { pre: 0.5 });                 // 'Yung "lang" niya… limang oras.
+const T3 = S.t + 0.4;
+const c1 = S.say(id(3, 1), { pre: 1.1 });                 // Ramos: due Monday 'to
+const c2 = S.say(id(3, 2), { pre: 0.4 });                 // Sir, Sabado po ngayon.
+const c3 = S.say(id(3, 3), { pre: 0.4 });                 // Kaya nga. Monday pa.
+const T4 = S.t + 0.6;
+const d1 = S.say(id(4, 1), { pre: 1.0 });                 // Kevin: bakit nandito ka?
+const d2 = S.say(id(4, 2), { pre: 0.3 });                 // Same reason.
+const d3 = S.say(id(4, 3), { pre: 0.9 });                 // Ano'ng ini-staple mo?
+const d4 = S.say(id(4, 4), { pre: 0.4 });                 // Ang oras ko, Bruno.
+const T5 = S.t + 0.6;
+const e1 = S.say(id(5, 1), { pre: 1.0 });                 // Nanay: pang-apat na "lang"
+S.wait(1.8);
+const T6 = S.t + 0.3;
+const f1 = S.say(id(6, 1), { pre: 3.0 });                 // Ramos: Pwede ka nang umuwi.
+const f2 = S.say(id(6, 2), { pre: 0.4 });                 // May O.T. pay po?
+const f3 = S.say(id(6, 3), { pre: 0.6 });                 // May recognition.
+const T7 = S.t + 0.9;
+const g1 = S.say(id(7, 1), { pre: 0.9 });
+const g2 = S.say(id(7, 2), { pre: 0.4 });
+const T8 = S.t + 0.3;
+const h1 = S.say(id(8, 1), { pre: 0.9 });
+const END = h1.end + 3.0;
+
+const bruno = await K.cast('bruno');
+const ramos = await K.cast('sir-ramos');
+const kevin = await K.cast('kevin');
+
+K.pop('SABADO. 9:00 AM 🗓️', 'note', T2 + 0.2, b1.end - T2 + 0.2, 230);
+K.pop('"LANG" = 5 ORAS ⏳', 'red', b2.start + 0.8, b2.end - b2.start, 230);
+K.pop('DUE: MONDAY 📅', 'note', c1.start + 0.4, c2.start - c1.start, 230);
+K.pop('SABADO PO NGAYON 🙃', 'note', c2.start + 0.4, c3.end - c2.start - 0.2, 230);
+K.pop('STAPLING… WALA 📎', 'note', d3.start - 0.6, d3.end - d3.start + 0.6, 230);
+K.pop('ANG ORAS KO 🕳️', 'red', d4.start + 0.8, d4.end - d4.start, 230);
+K.pop('5 ORAS MAMAYA… ⏰', 'note', T6 + 0.1, 1.8, 230);
+K.pop('O.T. PAY? ➜ "RECOGNITION" 🏅', 'note', f3.start + 0.5, f3.end - f3.start + 0.6, 230);
+K.pop('"LANG" = 5 ORAS', 'red', g2.start + 0.3, g2.end - g2.start + 0.2, 240);
+K.show(K.sticky('IF YOU KNOW, YOU KNOW.', 230), h1.start + 0.2, END, { anim: 'drop', rot: -2 });
+K.show(K.sticky('Ilang oras ang "lang"<br>ng boss ninyo? 👇', 1180, 'cta'), h1.end + 0.5, END, { anim: 'drop', rot: 2 });
+
+// wall calendar: SAT circled (world space, beside the window)
+const cal = K.overlay('', `<svg width="190" height="210" viewBox="0 0 190 210"><rect x="5" y="5" width="180" height="200" rx="10" fill="#FFF" stroke="#1A1210" stroke-width="6"/>
+  <rect x="5" y="5" width="180" height="52" rx="10" fill="#E74C3C" stroke="#1A1210" stroke-width="6"/>
+  <text x="95" y="42" text-anchor="middle" font-family="Arial Black" font-size="26" fill="#FFF">SABADO</text>
+  <text x="95" y="158" text-anchor="middle" font-family="Arial Black" font-size="84" fill="#1A1210">13</text>
+  <ellipse cx="95" cy="128" rx="62" ry="52" fill="none" stroke="#E74C3C" stroke-width="7" transform="rotate(-8 95 128)"/></svg>`, 'props');
+cal.style.cssText += 'position:absolute;left:40px;top:800px;transform:rotate(-4deg) scale(.8)';
+// wall clock (screen space) for the time skip
+const clk = K.overlay('', `<svg width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="136" fill="#FFF" stroke="#1A1210" stroke-width="12"/>
+  ${Array.from({ length: 12 }, (_, i) => `<rect x="146" y="26" width="8" height="24" fill="#1A1210" transform="rotate(${i * 30} 150 150)"/>`).join('')}
+  <rect id="ch" x="143" y="80" width="14" height="76" rx="7" fill="#1A1210"/><rect id="cm" x="146" y="44" width="8" height="112" rx="4" fill="#E74C3C"/>
+  <circle cx="150" cy="150" r="12" fill="#1A1210"/></svg>`, 'insert');
+clk.style.cssText += 'position:absolute;left:390px;top:560px;opacity:0';
+const ch = clk.querySelector('#ch'), cm = clk.querySelector('#cm');
+const snaps = [0, 1, 2].map(() => { const e = K.emoji('📎'); e.style.fontSize = '70px'; return e; });
+
+const keys = {
+  bruno: [{ t: 0, expr: 'deadpan', pose: 'lanyard', look: [0, 0.1] }, { t: 0.7, expr: 'deadpan', pose: 'cup', look: [0, 0.1] }],
+  'sir-ramos': [{ t: 0, expr: 'happy', pose: 'hold', look: [-0.6, 0] }],
+  kevin: [{ t: 0, expr: 'sad', pose: 'hold', look: [-0.6, 0] }],
+};
+const dir = [
+  ['bruno', a1, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', b1, 'sad', 'cup-tired', [0, 0.2]],
+  ['bruno', b2, 'deadpan', 'cup-shrug', [0, 0.1]],
+  ['sir-ramos', c1, 'happy', 'thumbs-up', [-0.6, 0]],
+  ['bruno', c1, 'neutral', 'cup', [0.6, 0]],
+  ['bruno', c2, 'deadpan', 'cup-shrug', [0.6, 0]],
+  ['sir-ramos', c2, 'neutral', 'hold', [-0.6, 0]],
+  ['sir-ramos', c3, 'happy', 'hold', [-0.6, 0]],
+  ['bruno', c3, 'sad', 'cup-tired', [0.2, 0.3]],
+  ['kevin', d1, 'surprised', 'hold', [-0.6, 0]],
+  ['bruno', d1, 'neutral', 'cup', [0.6, 0]],
+  ['bruno', d2, 'deadpan', 'cup', [0.6, 0]],
+  ['kevin', d2, 'sad', 'hold', [-0.6, 0.2]],
+  ['bruno', d3, 'thinking', 'cup', [0.6, 0.3]],
+  ['kevin', d4, 'sad', 'hold', [-0.6, 0]],
+  ['bruno', d4, 'worried', 'cup', [0.6, 0]],
+  ['bruno', e1, 'neutral', 'phone', [-0.2, 0.4]],
+  ['sir-ramos', f1, 'happy', 'wave', [-0.6, 0]],
+  ['bruno', f1, 'sad', 'defeated', [0.6, 0.2]],
+  ['bruno', f2, 'thinking', 'cup', [0.6, 0]],
+  ['sir-ramos', f3, 'happy', 'thumbs-up', [-0.6, 0]],
+  ['bruno', f3, 'deadpan', 'cup-tired', [0.6, 0]],
+  ['bruno', g1, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', g2, 'sad', 'cup-shrug', [0, 0.1]],
+  ['bruno', h1, 'confident', 'raise-cup', [0, 0]],
+];
+keys['sir-ramos'].push({ t: c3.end + 0.2, expr: 'happy', pose: 'wave', look: [-0.6, 0] });
+keys.bruno.push({ t: T6 - 0.2, expr: 'sad', pose: 'defeated', look: [0, 0.4] });
+keys.bruno.push({ t: h1.end + 0.3, expr: 'happy', pose: 'raise-cup', look: [0, 0] });
+
+const ramosIn = track([{ t: c1.start - 1.0, v: 1400 }, { t: c1.start - 0.2, v: 770, e: 'out' }, { t: c3.end + 0.5, v: 770 }, { t: c3.end + 1.1, v: 1400, e: 'in' },
+  { t: f1.start - 0.9, v: 1400 }, { t: f1.start - 0.1, v: 770, e: 'out' }, { t: f3.end + 0.5, v: 770 }, { t: f3.end + 1.1, v: 1400, e: 'in' }]);
+const kevinIn = track([{ t: d1.start - 0.9, v: 1400 }, { t: d1.start - 0.1, v: 750, e: 'out' }, { t: d4.end + 0.4, v: 750 }, { t: d4.end + 1.0, v: 1400, e: 'in' }]);
+const ramosOn = t => (t > c1.start - 1.0 && t < c3.end + 1.1) || (t > f1.start - 0.9 && t < f3.end + 1.1);
+const ramosPos = t => (ramosOn(t) ? [ramosIn(t), 1905, 1.4] : [0, 0, 1, 0]);
+const kevinPos = t => (t > d1.start - 0.9 && t < d4.end + 1.0 ? [kevinIn(t), 1915, 1.38] : [0, 0, 1, 0]);
+
+const cam = camTrack([
+  { t: 0, v: [470, 1040, 1.75] }, { t: a1.end, v: [470, 1080, 1.6] },
+  { t: T2, v: [560, 1100, 1.05], cut: true }, { t: b1.end, v: [520, 1100, 1.25] }, { t: b2.start, v: [440, 1090, 1.7], cut: true }, { t: b2.end + 0.3, v: [440, 1080, 1.85] },
+  { t: T3, v: [560, 1150, 1.2], cut: true }, { t: c1.start, v: [780, 1100, 1.6], cut: true }, { t: c2.start, v: [430, 1090, 1.7], cut: true }, { t: c3.start, v: [780, 1100, 1.6], cut: true }, { t: c3.end, v: [780, 1100, 1.7] },
+  { t: T4, v: [580, 1150, 1.2], cut: true }, { t: d3.start, v: [580, 1220, 1.55], cut: true }, { t: d4.start, v: [770, 1110, 1.7], cut: true }, { t: d4.end + 0.3, v: [770, 1110, 1.8] },
+  { t: T5, v: [470, 1100, 1.4], cut: true }, { t: T6, v: [470, 1100, 1.4] },
+  { t: T6 + 0.02, v: [520, 1100, 1.1], cut: true }, { t: f1.start, v: [580, 1150, 1.2] }, { t: f2.start, v: [430, 1090, 1.7], cut: true }, { t: f3.start, v: [780, 1100, 1.7], cut: true }, { t: f3.end + 0.3, v: [560, 1150, 1.15], cut: true },
+  { t: T7, v: [470, 1080, 1.55], cut: true }, { t: g2.end, v: [470, 1050, 1.85] },
+  { t: T8, v: [470, 1120, 1.4], cut: true }, { t: END, v: [470, 1150, 1.3] },
+]);
+
+K.chat('Nanay ❤️', 'online', [
+  { text: 'Anak, nasaan ka? Sabado ngayon. 🤔', time: '11:02 AM', at: e1.start - 0.1 },
+  { text: 'Opisina, Nay. Saglit lang. 🙏', me: true, time: '11:03 AM', at: e1.start + 0.6 },
+  { text: 'Kanina: "saglit lang." Tapos "isa lang." Tapos "konti lang." Tapos "tapos na lang." Pang-apat na \'yang "lang" mo, anak. 😑', time: '11:04 AM', at: e1.start + 1.4 },
+], e1.start - 0.5, T6 - 0.1);
+
+const sfx = [
+  { t: 0.3, name: 'tap' }, { t: 0.75, name: 'dada' }, { t: 0.25, name: 'sparkle' },
+  { t: T2 + 0.2, name: 'pop' }, { t: b2.start + 0.8, name: 'boing' },
+  { t: c1.start - 0.9, name: 'whoosh' }, { t: c3.end + 0.1, name: 'rimshot' },
+  { t: d1.start - 0.8, name: 'whoosh' }, { t: d3.start - 0.6, name: 'chunk' }, { t: d3.start - 0.25, name: 'chunk' }, { t: d3.start + 0.1, name: 'chunk' },
+  { t: e1.start - 0.1, name: 'ping' }, { t: e1.start + 0.6, name: 'pop' }, { t: e1.start + 1.4, name: 'ping' },
+  { t: T6 + 0.1, name: 'whoosh' }, { t: f1.start - 0.8, name: 'whoosh' }, { t: f3.end + 0.1, name: 'rimshot' },
+  { t: h1.start - 0.35, name: 'tap' }, { t: h1.end + 0.1, name: 'dada' },
+];
+const music = [{ t: 0, mood: 'playful' }, { t: T5, mood: 'warm' }, { t: T6, mood: 'playful' }, { t: T8, mood: 'end' }];
+
+K.run({
+  end: END,
+  cast: {
+    bruno: { actor: bruno, pos: () => [430, 1900, 1.45], seed: 3 },
+    'sir-ramos': { actor: ramos, pos: ramosPos, seed: 7 },
+    kevin: { actor: kevin, pos: kevinPos, seed: 5 },
+  },
+  keys, dir,
+  shots: [{ t: 0, shot: 'room' }],
+  scene(t) { K.setScene('desk'); const st = K.steve(); if (st) st.setAttribute('transform', 'translate(1000 1446) scale(1.05)'); },
+  cam,
+  tint: t => (t > e1.start - 0.5 && t < T6 - 0.1 ? 'rgba(10,8,6,.45)' : t > T6 && t < T7 ? 'rgba(40,24,60,.22)' : t > T2 && t < T8 ? 'rgba(30,26,40,.12)' : ''),
+  frame(t) {
+    // time skip: clock spins five hours
+    const k = prog(t, T6 + 0.05, 1.8);
+    clk.style.opacity = t > T6 && t < T6 + 2.0 ? 1 : 0;
+    cm.setAttribute('transform', `rotate(${k * 360 * 5} 150 150)`);
+    ch.setAttribute('transform', `rotate(${270 + k * 150} 150 150)`);
+    // stapler snaps on nothing
+    snaps.forEach((s, i) => {
+      const s0 = d3.start - 0.6 + i * 0.35, q = prog(t, s0, 0.5);
+      s.style.opacity = t > s0 && t < s0 + 0.5 ? 1 - q : 0;
+      s.style.left = (640 + i * 70) + 'px'; s.style.top = (980 - q * 80) + 'px';
+    });
+  },
+  sfx, music,
+  subsTop: () => 1610,
+});
+</script>
+</body>
+</html>

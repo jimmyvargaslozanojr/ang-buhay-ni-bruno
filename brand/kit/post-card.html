@@ -25,6 +25,45 @@
   .watch { font-size: 34px; white-space: nowrap; }
   .watch small { display: block; font: 800 25px "Segoe UI", Arial; color: #7A5034; margin-top: 6px; }
   .q { font: 800 27px "Segoe UI", Arial; color: #5A3A24; }
+  /* --- extra card styles (Ep. 3 onward) --- */
+  .panel { left: 70px; top: 500px; width: 940px; box-sizing: border-box; background: #FFFDF7; border: 6px solid #1A1210; border-radius: 22px; box-shadow: 0 12px 0 #1A1210; }
+  .poll { padding: 26px 36px 22px; transform: rotate(-1deg); }
+  .poll h4 { margin: 0 0 14px; font-size: 30px; letter-spacing: 3px; color: #7A5034; }
+  .opt { position: relative; display: flex; align-items: center; gap: 18px; margin: 12px 0; padding: 12px 18px; border: 4px solid #1A1210; border-radius: 14px; font: 800 34px "Segoe UI", Arial; overflow: hidden; }
+  .opt i { position: absolute; left: 0; top: 0; bottom: 0; background: #FFD66B; z-index: 0; }
+  .opt > * { position: relative; z-index: 1; }
+  .opt .L { width: 52px; height: 52px; flex: none; border-radius: 50%; background: #1A1210; color: #FFF8EC; display: grid; place-items: center; font: 900 28px "Arial Black"; }
+  .opt .tag { margin-left: auto; font: 900 24px "Arial Black"; color: #C0392B; white-space: nowrap; }
+  .vs { display: flex; padding: 0; overflow: hidden; transform: rotate(-.8deg); }
+  .vs .col { flex: 1; padding: 20px 26px 16px; }
+  .vs .col h5 { margin: 0 0 8px; font-size: 40px; text-align: center; color: #FFF8EC; -webkit-text-stroke: 8px #1A1210; paint-order: stroke fill; }
+  .vs .cell { background: #FFFDF7; border: 4px solid #1A1210; border-radius: 12px; margin: 10px 0; padding: 6px 14px 8px; }
+  .vs .cell small { display: block; font: 800 20px "Segoe UI", Arial; color: #7A5034; }
+  .vs .cell b { font: 900 30px "Arial Black"; }
+  .vsdot { left: 494px; top: 750px; transform: translate(-50%, -50%) rotate(-6deg); background: #1A1210; color: #FFD66B; font-size: 44px; padding: 6px 18px 10px; border-radius: 14px; border: 5px solid #FFF8EC; }
+  .chat { padding: 0; overflow: hidden; transform: rotate(-1deg); background: #ECE5DD; }
+  .chat .bar { display: flex; align-items: center; gap: 16px; background: #2F7DD1; color: #fff; padding: 16px 26px; font-size: 34px; }
+  .chat .bar small { display: block; font: 700 20px "Segoe UI", Arial; opacity: .85; }
+  .chat .av { width: 60px; height: 60px; border-radius: 50%; background: #FFD66B; color: #1A1210; display: grid; place-items: center; font: 900 30px "Arial Black"; border: 4px solid #fff; }
+  .chat .msgs { padding: 18px 26px 22px; display: flex; flex-direction: column; gap: 14px; }
+  .chat .m { max-width: 74%; background: #fff; border-radius: 22px 22px 22px 6px; padding: 14px 22px; font: 700 29px/1.25 "Segoe UI", Arial; box-shadow: 0 3px 0 #0002; }
+  .chat .m.me { align-self: flex-end; background: #2F7DD1; color: #fff; border-radius: 22px 22px 6px 22px; }
+  .chat .m i { display: block; font: 600 18px "Segoe UI", Arial; opacity: .6; text-align: right; font-style: normal; margin-top: 4px; }
+  .quote { left: 70px; top: 470px; width: 940px; font: 900 66px/1.12 "Segoe UI Black", "Arial Black"; }
+  .quote::before { content: "\201C"; position: absolute; left: -18px; top: -120px; font: 900 220px Georgia; opacity: .35; }
+  .quote small { display: block; margin-top: 22px; font: 800 34px "Segoe UI", Arial; opacity: .8; }
+  .receipt { left: 250px; top: 470px; width: 580px; box-sizing: border-box; background: #FFFFFF; padding: 30px 40px 40px; font: 700 30px/1.5 Consolas, "Courier New", monospace; color: #222;
+    transform: rotate(2deg); box-shadow: 0 14px 0 rgba(26,18,16,.35); -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 30px 100%; }
+  .receipt h4 { margin: 0; text-align: center; font: 900 34px Consolas, monospace; }
+  .receipt .c { text-align: center; font-size: 22px; color: #666; }
+  .receipt .r { display: flex; justify-content: space-between; }
+  .receipt hr { border: 0; border-top: 4px dashed #999; margin: 12px 0; }
+  .receipt .tot { font-size: 38px; font-weight: 900; }
+  .receipt .ok { margin-top: 14px; text-align: center; color: #2E8A3A; font-weight: 900; border: 4px solid #2E8A3A; padding: 4px; transform: rotate(-3deg); }
+  .bignote { left: 150px; top: 480px; width: 780px; height: 540px; box-sizing: border-box; background: #FFE27A; padding: 70px 60px; transform: rotate(-3deg);
+    box-shadow: 0 18px 0 rgba(26,18,16,.3); font: 700 64px/1.25 "Segoe Print", "Comic Sans MS", cursive; color: #1A1210; }
+  .bignote::before { content: ""; position: absolute; left: 290px; top: -26px; width: 200px; height: 56px; background: #ffffffaa; transform: rotate(3deg); }
+  .bignote small { display: block; margin-top: 30px; font-size: 54px; color: #C0392B; text-align: right; }
 </style>
 </head>
 <body>
@@ -44,26 +83,116 @@ const CARDS = {
     memo: { title: 'MEETING MINUTES', note: 'Alignment Meeting · 1 hour · Room B', stamp: 'PWEDE NAMANG EMAIL',
       rows: [['Agenda', 'MAGING IMPORTANTE', 'm'], ['Slides', '47', 'm'], ['Decisions', 'WALA', 'n'], ['Next step', 'ISA PANG MEETING', 'n'], ['Pandesal', 'MERON', 'y']] },
     bubble: 'If you know, you know.', question: "Ano'ng pinaka-meaningless na meeting ninyo?" },
+  s01e03: { n: 3, title: "Ang Kape na Hindi Ko In-order", kicker: 'RELATE KA BA?', head: "May kape sa desk ko…<em>na hindi ko in-order.</em>",
+    memo: {"title": "RESIBO NG SARI-SARI STORE", "note": "Nakasulat sa likod", "stamp": "MAY NOTE", "rows": [["Item", "KAPE (MAINIT)", "m"], ["In-order ni Bruno", "HINDI", "n"], ["Note", "\"YOU LOOKED TIRED. L.\"", "y"], ["Suspect", "KEVIN? STEVE? MS. LENG?", "m"], ["Asukal", "NAKALIMUTAN", "n"]]},
+    bubble: 'If you know, you know.', question: "Ano'ng pinaka-kilig na surprise sa opisina ninyo?" },
+  s01e04: { n: 4, title: "Si Steve ang Bagong Manager", kicker: 'RELATE KA BA?', head: "May bagong manager…<em>at halaman siya.</em>",
+    memo: {"title": "ORG CHART UPDATE", "note": "Effective immediately", "stamp": "APPROVED", "rows": [["Operations Manager", "STEVE (HALAMAN)", "m"], ["Budget sa tubig", "MERON", "y"], ["Head of Everything", "BRUNO", "m"], ["Budget ni Bruno", "WALA", "n"], ["Bagong duty", "FULL-TIME PLANT CARE", "n"]]},
+    bubble: 'If you know, you know.', question: "Sino ang \"Steve\" sa opisina ninyo?" },
+  s01e05: { n: 5, title: "Ang Baon", kicker: 'RELATE KA BA?', head: "May extra ulam sa baon ko…<em>at hindi si Nanay.</em>",
+    memo: {"title": "BAON INVENTORY", "note": "Lunch box ni Bruno", "stamp": "MAY KILIG", "rows": [["Kanin", "MERON", "y"], ["Adobo", "EXTRA", "y"], ["Sinigang sachet", "TINAGO KAY KEVIN", "m"], ["Gawa ni Nanay", "HINDI", "n"], ["Gawa ni", "MS. LENG", "y"]]},
+    bubble: 'If you know, you know.', question: "Ano'ng pinaka-awkward na baon ninyo sa opisina?" },
+  s01e06: { n: 6, title: "O.T. Weekend", kicker: 'RELATE KA BA?', head: "\"One more thing lang.\"<em>Limang oras. Sabado.</em>",
+    memo: {"title": "TIMESHEET · SABADO", "note": "Employee: Bruno", "stamp": "RECOGNITION", "rows": [["Task", "\"ONE MORE THING LANG\"", "m"], ["Oras", "5", "n"], ["Due", "MONDAY PA", "m"], ["O.T. pay", "WALA", "n"], ["Kapalit", "RECOGNITION", "y"]]},
+    bubble: 'If you know, you know.', question: "Ilang oras ang \"lang\" ng boss ninyo?" },
+  s01e07: { n: 7, title: "Boss Day Off", kicker: 'RELATE KA BA?', head: "Wala si boss…<em>kaya emergency mode ako.</em>",
+    memo: {"title": "INBOX", "note": "From: Sir Ramos (on leave)", "stamp": "URGENT", "rows": [["Subject", "FW: FW: FW: BASAHIN AGAD", "m"], ["Label", "URGENT 🚨", "n"], ["Laman", "JOKE LANG", "m"], ["Kevin", "NAKA-MUTE", "y"], ["Relax", "HINDI", "n"]]},
+    bubble: 'If you know, you know.', question: "Ano'ng ginagawa ninyo kapag wala ang boss?" },
+  s01e08: { n: 8, title: "Salary Day vs. Bills", kicker: 'RELATE KA BA?', head: "5:00 PM, sweldo.<em>5:01 PM, wala na.</em>",
+    memo: {"title": "WALLET · PAYDAY", "note": "Balance: ₱18,000 → ₱61", "stamp": "DEBITED", "rows": [["Rent", "-₱8,500", "n"], ["Meralco", "-₱3,240", "n"], ["Internet", "-₱1,699", "n"], ["Utang ni Kevin", "-₱1,500", "n"], ["Note ni Ms. Leng", "HINDI NA-DEBIT", "y"]]},
+    bubble: 'If you know, you know.', question: "Ilang minuto tumatagal ang sweldo ninyo?" },
+  s01e09: { n: 9, title: "Ang Christmas Party", kicker: 'RELATE KA BA?', head: "Secret Santa, ₱50 budget…<em>pero may note.</em>",
+    memo: {"title": "SECRET SANTA RESULTS", "note": "Budget: ₱50", "stamp": "MERRY CHRISTMAS", "rows": [["Bigay ni Bruno", "KAPE SACHET + NOTE", "m"], ["Bigay ni Ms. Leng", "MUG + NOTE", "y"], ["Intermission", "SAPILITAN", "n"], ["Best Gift award", "STEVE (TUBIG LANG)", "m"], ["Mukha ni Bruno", "PULA", "y"]]},
+    bubble: 'If you know, you know.', question: "Ano'ng pinaka-memorable na Secret Santa gift ninyo?" },
+  s01e10: { n: 10, title: "Ang Evaluation", kicker: 'RELATE KA BA?', head: "Self-rating: exceeds.<em>Kay Sir: \"recognition.\"</em>",
+    memo: {"title": "PERFORMANCE EVALUATION", "note": "Employee: Bruno", "stamp": "MAY NOTE", "rows": [["Self-rating", "EXCEEDS", "y"], ["Rating ni Sir", "RECOGNITION", "m"], ["Promotion", "WALA", "n"], ["Increase", "WALA", "n"], ["Note sa file", "\"PLEASE DON'T LEAVE.\"", "y"]]},
+    bubble: 'If you know, you know.', question: "Ano'ng self-rating ninyo ngayong taon?" },
+  s01b01: { n: 1, label: "Bonus", title: "Bruno Responds to Your Comments", kicker: 'RELATE KA BA?', head: "Binasa ni Bruno…<em>ang comments ninyo.</em>",
+    memo: {"title": "COMMENT SECTION", "note": "Season 1 · Ep. 1–10", "stamp": "STAPLED", "rows": [["\"Sino si L?\"", "HINDI PA ALAM", "m"], ["Nag-iimbestiga", "SI STEVE", "m"], ["\"Steve promoted. Masakit?\"", "HINDI", "y"], ["Budget nina Steve at Bruno", "PAREHONG WALA", "n"], ["Kevin", "STAPLED", "m"]]},
+    bubble: 'If you know, you know.', question: "Ano pa ang gusto ninyong itanong kay Bruno?" },
+  s01b02: { n: 2, label: "Bonus", title: "Ang Pulitika sa Pantry", kicker: 'RELATE KA BA?', head: "Eleksyon sa pantry…<em>\"haha\" lang ako.</em>",
+    memo: {"title": "PANTRY MINUTES", "note": "Agenda: kumain lang sana", "stamp": "HAHA", "rows": [["Oscar", "MAY LSS SA JINGLE", "m"], ["Vince", "\"TECHNICALLY…\"", "m"], ["Kevin", "MAY PICTURE NG TARPAULIN", "m"], ["Ms. Leng", "MAY KAPE. WALANG AWAY.", "y"], ["Bruno", "\"HAHA\"", "y"]]},
+    bubble: 'If you know, you know.', question: "Sino ang \"Oscar\" sa pantry ninyo?" },
 };
-const C = CARDS[new URLSearchParams(location.search).get('ep') || 's01e01'];
+
+// Ep. 3 onward: each card picks a style and colour theme so the feed doesn't repeat (Ep. 1-2 keep the memo).
+// style: memo | poll | vs | chat | quote | receipt | note.  theme: { bg, ink, accent }.  bruno: his pose on the card.
+const STYLES = {
+  s01e03: { style: 'poll', theme: { bg: 'linear-gradient(160deg,#FFD9E2,#F7A6B8)', accent: '#C2185B' }, bruno: { pose: 'collar', expression: 'kilig' },
+    poll: { title: 'QUICK POLL', q: 'Sino si "L"?', opts: ['Si Kevin (may stapler)', 'Si Steve (halaman)', 'Si Ms. Leng (bagong staff)', 'Si Lola ng sari-sari store'], pick: 2, fill: [22, 18, 64, 9], tag: 'HULA NI BRUNO' } },
+  s01e04: { style: 'vs', theme: { bg: 'linear-gradient(160deg,#E3F5DA,#A9D98F)', accent: '#2E7D32' }, bruno: { pose: 'cup-shrug', expression: 'deadpan' },
+    vs: { left: { name: 'BRUNO', color: '#5B8DB8' }, right: { name: 'STEVE', color: '#4E9A3A' },
+      rows: [['Title', 'HEAD OF EVERYTHING', 'OPERATIONS MANAGER'], ['Budget', 'WALA', 'MAY BUDGET SA TUBIG'], ['Nameplate', 'LANYARD LANG', 'GALING DIVISORIA'], ['Desisyon', 'PLANT CARE', 'UMUGA LANG']] } },
+  s01e05: { style: 'chat', theme: { bg: 'linear-gradient(160deg,#FFF1C4,#F9C74F)', accent: '#B7791F' }, bruno: { pose: 'phone', expression: 'surprised' },
+    chat: { name: 'Nanay', sub: 'online', av: 'N', msgs: [['Anak, may baon ka ba? \'Wag nang bumili ng kape.', 0, '12:04 PM'], ['May baon, Nay. May dumating pa. Extra adobo.', 1, '12:05 PM'], ['Sino ang naglagay? Hindi ako \'yan, anak.', 0, '12:05 PM']] } },
+  s01e06: { style: 'memo', theme: { bg: 'linear-gradient(170deg,#2B3470,#141A44)', ink: '#FFF8EC', accent: '#FFD66B', sub: '#C9CDF0' }, bruno: { pose: 'cup-tired', expression: 'sad' } },
+  s01e07: { style: 'quote', theme: { bg: 'linear-gradient(160deg,#E8604C,#A93226)', ink: '#FFF8EC', accent: '#FFD66B', sub: '#FFE1DC' }, bruno: { pose: 'cup', expression: 'deadpan' },
+    quote: { text: 'Kapag wala ang boss, hindi ako nagre-relax. Nag-a-assume lang ako ng emergency.', by: 'Bruno, Head of Everything' } },
+  s01e08: { style: 'receipt', theme: { bg: 'linear-gradient(160deg,#D8F0DE,#7CC48F)', accent: '#1E7B3A' }, bruno: { pose: 'cup-tired', expression: 'sad' },
+    receipt: { store: 'SWELDO NI BRUNO', sub: 'Payday · 5:00 PM', rows: [['SWELDO', '+18,000'], ['RENT', '-8,500'], ['MERALCO', '-3,240'], ['INTERNET', '-1,699'], ['UTANG NI KEVIN', '-1,500'], ['KAPE FUND', '-3,000']], total: ['NATIRA', '61.00'], ok: 'NOTE NI MS. LENG: HINDI NA-DEBIT' } },
+  s01e09: { style: 'note', theme: { bg: 'linear-gradient(160deg,#C0392B,#8E1F14)', ink: '#FFF8EC', accent: '#FFD66B', sub: '#FFE1DC' }, bruno: { pose: 'collar', expression: 'kilig' },
+    note: { text: 'Pwede mo nang sabihing pwede na.', by: '— Secret Santa mo' } },
+  s01e10: { style: 'vs', theme: { bg: 'linear-gradient(160deg,#E2DAF0,#B9A6D6)', accent: '#5B3E8A' }, bruno: { pose: 'thumbs-up', expression: 'confident' },
+    vs: { left: { name: 'AKO', color: '#5B8DB8' }, right: { name: 'SI SIR', color: '#8E6A8C' },
+      rows: [['Rating', 'EXCEEDS', 'RECOGNITION'], ['Increase', 'SANA', 'WALA'], ['Promotion', 'SANA', 'CERTIFICATE'], ['Note sa file', '"PLEASE DON\'T LEAVE."', '(hindi niya alam)']] } },
+  s01b01: { style: 'chat', theme: { bg: 'linear-gradient(160deg,#D6E6F7,#6FA8DC)', accent: '#1F5F9E' }, bruno: { pose: 'phone', expression: 'deadpan' },
+    chat: { name: 'Comments', sub: 'Ang Buhay ni Bruno', av: 'B', color: '#C0392B', msgs: [['Sino si L?? Si Ms. Leng ba talaga?', 0, '@kapeplease'], ['Hindi ko pa alam. Pero may kape, may note, may pangalan.', 1, 'Bruno'], ['Si Steve, promoted. Ikaw, hindi. Masakit?', 0, '@titosaHR']] } },
+  s01b02: { style: 'memo', theme: { bg: 'linear-gradient(160deg,#FFF6D8,#F6E3A6)', accent: '#8A5A12' }, bruno: { pose: 'cup', expression: 'deadpan' } },
+};
+const KEY = new URLSearchParams(location.search).get('ep') || 's01e01';
+const C = { style: 'memo', ...CARDS[KEY], ...(STYLES[KEY] || {}) };
 const frame = document.getElementById('frame');
 el('div', 'abs dots', frame);
 const logo = el('div', 'abs', frame, logoSVG({ id: 'pc' })); logo.style.cssText += 'left:44px;top:30px;width:300px;filter:drop-shadow(0 6px 0 rgba(26,18,16,.25))';
 el('div', 'abs kicker', frame, C.kicker);
 el('div', 'abs head', frame, C.head);
-const M = C.memo;
-el('div', 'abs memo', frame, `<h4>${M.title}</h4><div style="font:700 24px 'Segoe UI',Arial;color:#9A8066;margin:-4px 0 6px">${M.note}</div>` + M.rows.map(([k, v, c]) => `<div class="row"><span>${k}</span><b class="${c}">${v}</b></div>`).join(''));
-el('div', 'abs stamp', frame, M.stamp);
+// theme: background + ink colours
+const TH = C.theme || {};
+if (TH.bg) frame.style.background = TH.bg;
+const ink = TH.ink || '#1A1210';
+document.querySelector('.kicker').style.color = TH.accent || '#C0392B';
+const hd = document.querySelector('.head'); hd.style.color = ink; if (TH.accent) hd.querySelector('em') && (hd.querySelector('em').style.color = TH.accent);
+if (C.style === 'memo') {
+  const M = C.memo;
+  el('div', 'abs memo', frame, `<h4>${M.title}</h4><div style="font:700 24px 'Segoe UI',Arial;color:#9A8066;margin:-4px 0 6px">${M.note}</div>` + M.rows.map(([k, v, c]) => `<div class="row"><span>${k}</span><b class="${c}">${v}</b></div>`).join(''));
+  el('div', 'abs stamp', frame, M.stamp);
+} else if (C.style === 'poll') {
+  const P = C.poll;
+  el('div', 'abs panel poll', frame, `<h4>${P.title}</h4><div style="font-size:46px;margin-bottom:6px">${P.q}</div>` +
+    P.opts.map((o, i) => `<div class="opt"${i === P.pick ? ' style="border-width:6px"' : ''}><i style="width:${P.fill[i]}%;${i === P.pick ? 'background:#F7A6B8' : ''}"></i><span class="L">${'ABCD'[i]}</span><span>${o}</span>${i === P.pick ? `<span class="tag">${P.tag}</span>` : ''}</div>`).join(''));
+} else if (C.style === 'vs') {
+  const V = C.vs;
+  const col = (side, i) => `<div class="col" style="background:${side.color}"><h5>${side.name}</h5>${V.rows.map(r => `<div class="cell"><small>${r[0]}</small><b>${r[1 + i]}</b></div>`).join('')}</div>`;
+  el('div', 'abs panel vs', frame, col(V.left, 0) + `<div style="width:6px;background:#1A1210"></div>` + col(V.right, 1));
+  el('div', 'abs vsdot', frame, 'VS');
+} else if (C.style === 'chat') {
+  const H = C.chat;
+  el('div', 'abs panel chat', frame, `<div class="bar" style="${H.color ? 'background:' + H.color : ''}"><div class="av">${H.av}</div><div>${H.name}<small>${H.sub}</small></div></div>` +
+    `<div class="msgs">${H.msgs.map(([t, me, tm]) => `<div class="m${me ? ' me' : ''}">${t}<i>${tm}</i></div>`).join('')}</div>`);
+} else if (C.style === 'quote') {
+  const Q = C.quote;
+  const qe = el('div', 'abs quote', frame, `${Q.text}<small>— ${Q.by}</small>`); qe.style.color = ink;
+  hd.style.display = 'none'; document.querySelector('.kicker').style.top = '240px';
+} else if (C.style === 'receipt') {
+  const R = C.receipt;
+  el('div', 'abs receipt', frame, `<h4>${R.store}</h4><div class="c">${R.sub}</div><hr>` + R.rows.map(([k, v]) => `<div class="r"><span>${k}</span><span>${v}</span></div>`).join('') +
+    `<hr><div class="r tot"><span>${R.total[0]}</span><span>₱${R.total[1]}</span></div><div class="ok">${R.ok}</div>`);
+} else if (C.style === 'note') {
+  const N = C.note;
+  el('div', 'abs bignote', frame, `${N.text}<small>${N.by}</small>`);
+}
 
 // Bruno bottom-left with his cup; bubble, watch line and the comment question beside him
 const cast = el('div', 'abs', frame); cast.style.inset = '0';
 const a = await actor(cast, 'bruno', { anchor: [0, 500] });
-a.place(175, 1640, 0.78); a.p.apply({ pose: 'raise-cup', expression: 'deadpan', mouth: 'X', blink: 0, look: [0.4, 0] });
+a.place(175, 1640, 0.78); a.p.apply({ pose: 'raise-cup', expression: 'deadpan', ...(C.bruno || {}), mouth: 'X', blink: 0, look: [0.4, 0] });
 const bub = el('div', 'abs bubble', frame, C.bubble); bub.style.cssText += 'left:350px;top:1070px';
-const w = el('div', 'abs watch', frame, `Panoorin: Ep. ${C.n} "${C.title}"<small>Link sa comments · Ang Buhay ni Bruno</small>`);
+const w = el('div', 'abs watch', frame, `Panoorin: ${C.label ? C.label + ' ' + C.n : 'Ep. ' + C.n} "${C.title}"<small>Link sa comments · Ang Buhay ni Bruno</small>`);
 w.style.cssText += `left:356px;top:${bub.offsetTop + bub.offsetHeight + 22}px`;
 for (let f = 34; w.offsetWidth > 690 && f > 22; ) w.style.fontSize = --f + 'px';  // long titles shrink to fit
+w.style.color = ink; if (TH.sub) w.querySelector('small').style.color = TH.sub;
 const qn = el('div', 'abs q', frame, C.question); qn.style.cssText += `left:356px;top:${w.offsetTop + w.offsetHeight + 14}px`;
+if (TH.sub) qn.style.color = TH.sub;
 window.__ep = { duration: 0, seek() { return true; } };
 await document.fonts.ready;
 document.title = 'ready';

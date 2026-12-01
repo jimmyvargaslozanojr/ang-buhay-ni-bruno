@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Ang Buhay ni Bruno S01 Bonus 1 · Bruno Responds to Your Comments</title></head>
+<body>
+<script type="module">
+import { createEpisode, camTrack, ease, prog, track } from '../../../../brand/kit/episode-kit.js';
+
+const K = await createEpisode({ code: 's01b01', set: 'desk', next: null });
+const { id } = K;
+const S = K.scheduler();
+
+const a1 = S.say(id(1, 1), { pre: 1.0 });
+const T2 = S.t + 0.1;
+const b1 = S.say(id(2, 1), { pre: 1.4 });                 // comment 1: Sino si L?
+const b2 = S.say(id(2, 2), { pre: 0.6 });                 // Hindi ko pa alam...
+const b3 = S.say(id(2, 3), { pre: 0.5 });                 // si Steve ang mag-imbestiga
+const T3 = S.t + 0.6;
+const c1 = S.say(id(3, 1), { pre: 1.2 });                 // comment 2: Steve promoted
+const c2 = S.say(id(3, 2), { pre: 0.5 });                 // Hindi masakit...
+const c3 = S.say(id(3, 3), { pre: 0.7 });                 // Kevin: i-staple ang comment?
+const c4 = S.say(id(3, 4), { pre: 0.3 });                 // i-staple mo na lang ang sarili mo
+const c5 = S.say(id(3, 5), { pre: 0.6 });                 // Done, Bruno. Approved na ako!
+const T4 = S.t + 0.9;
+const d1 = S.say(id(4, 1), { pre: 0.9 });
+const T5 = S.t + 0.3;
+const e1 = S.say(id(5, 1), { pre: 0.9 });
+const END = e1.end + 3.0;
+
+const bruno = await K.cast('bruno');
+const kevin = await K.cast('kevin');
+
+K.pop('KAPE + NOTE + PANGALAN 🔍', 'note', b2.start + 0.4, b2.end - b2.start, 230);
+K.pop('DETECTIVE STEVE 🕵️🌱', 'green', b3.start + 0.6, b3.end - b3.start + 0.3, 230);
+K.pop('PAREHONG WALANG BUDGET 💸', 'note', c2.start + 2.0, c2.end - c2.start - 1.6, 230);
+K.pop('STAPLED ✅📎', 'note', c5.start + 0.3, c5.end - c5.start + 0.5, 230);
+K.pop('O.T. DAHIL SA COMMENTS 💗', 'note', d1.start + 1.0, d1.end - d1.start - 0.6, 240);
+K.show(K.sticky('IF YOU KNOW, YOU KNOW.', 230), e1.start + 0.2, END, { anim: 'drop', rot: -2 });
+K.show(K.sticky('Ano pa ang gusto ninyong<br>itanong kay Bruno? 👇', 1180, 'cta'), e1.end + 0.5, END, { anim: 'drop', rot: 2 });
+
+const comment = (who, av, text, likes) => `
+  <div style="font:700 24px Arial;color:#777;margin:10px 12px 14px">Comments · Ang Buhay ni Bruno</div>
+  <div style="display:flex;gap:18px;background:#fff;border-radius:22px;padding:24px;margin:6px;box-shadow:0 4px 0 #0002">
+    <div style="flex:none;width:84px;height:84px;border-radius:50%;background:#FFE27A;border:4px solid #1A1210;display:grid;place-items:center;font-size:38px">${av}</div>
+    <div style="font:700 40px Arial;color:#1A1210;line-height:1.3"><div style="font-size:26px;color:#777">${who} · 2h</div>${text}
+    <div style="font-size:24px;color:#777;margin-top:12px">👍 ${likes} &nbsp; 💬 Reply</div></div></div>`;
+K.phone('Comments', 'S01 · Ep. 1–10', comment('@kapeplease', '🤔', "Sino si L?? Si Ms. Leng ba talaga 'yan? 👀💌", '1.2K'), b1.start - 0.3, b2.start + 0.2, { color: '#C0392B', av: '💬' });
+const c2card = K.phone('Comments', 'S01 · Ep. 1–10', comment('@titosaHR', '😏', 'Si Steve, promoted. Ikaw, hindi. Masakit? 🌱🏆', '864') +
+  '<div class="staple" style="position:absolute;left:300px;top:250px;width:120px;height:26px;background:#AEB6BF;border:4px solid #1A1210;border-radius:6px;transform:rotate(-12deg)"></div>', c1.start - 0.3, c2.start + 0.2, { color: '#C0392B', av: '💬' });
+const staple = c2card.querySelector('.staple'); staple.style.opacity = 0;
+// the stapled comment Kevin waves around
+const slip = K.overlay('', `<div style="width:420px;background:#fff;border:6px solid #1A1210;border-radius:16px;padding:18px 22px;font:700 26px Arial;color:#1A1210;transform:rotate(-4deg);position:relative">
+  "Si Steve, promoted.<br>Ikaw, hindi. Masakit?"<div style="position:absolute;left:150px;top:-14px;width:110px;height:24px;background:#AEB6BF;border:4px solid #1A1210;border-radius:6px;transform:rotate(-8deg)"></div></div>`, 'insert');
+slip.style.cssText += 'position:absolute;left:0;right:0;top:480px;display:flex;justify-content:center';
+K.show(slip, c4.end + 0.1, c5.end + 0.4, { anim: 'pop' });
+const mag = K.emoji('🔍'); mag.style.fontSize = '110px';
+
+const keys = {
+  bruno: [{ t: 0, expr: 'deadpan', pose: 'lanyard', look: [0, 0.1] }, { t: 0.7, expr: 'deadpan', pose: 'cup', look: [0, 0.1] }],
+  kevin: [{ t: 0, expr: 'excited', pose: 'hold', look: [-0.6, 0] }],
+};
+const dir = [
+  ['bruno', a1, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', b1, 'neutral', 'phone', [0, 0.4]],
+  ['bruno', b2, 'kilig', 'cup', [0, 0.1]],
+  ['bruno', b3, 'deadpan', 'cup-shrug', [0.6, 0.1]],
+  ['bruno', c1, 'neutral', 'phone', [0, 0.4]],
+  ['bruno', c2, 'deadpan', 'cup', [0, 0.1]],
+  ['kevin', c3, 'excited', 'hold', [-0.6, 0]],
+  ['bruno', c3, 'surprised', 'cup', [0.6, 0]],
+  ['bruno', c4, 'deadpan', 'cup', [0.6, 0]],
+  ['kevin', c5, 'happy', 'thumbs-up', [-0.6, 0]],
+  ['bruno', c5, 'sad', 'cup-tired', [0.3, 0.2]],
+  ['bruno', d1, 'kilig', 'cup', [0, 0.1]],
+  ['bruno', e1, 'confident', 'raise-cup', [0, 0]],
+];
+keys.bruno.push({ t: e1.end + 0.3, expr: 'happy', pose: 'raise-cup', look: [0, 0] });
+
+const kevinUp = track([{ t: c3.start - 0.6, v: 2300 }, { t: c3.start - 0.1, v: 1915, e: 'back' }, { t: c5.end + 0.5, v: 1915 }, { t: c5.end + 1.0, v: 2300, e: 'in' }]);
+const kevinPos = t => (t > c3.start - 0.6 && t < c5.end + 1.0 ? [750, kevinUp(t), 1.38] : [0, 0, 1, 0]);
+
+const cam = camTrack([
+  { t: 0, v: [470, 1040, 1.75] }, { t: a1.end, v: [470, 1080, 1.6] },
+  { t: T2, v: [470, 1100, 1.4], cut: true }, { t: b2.start, v: [440, 1090, 1.7], cut: true }, { t: b3.start, v: [880, 1300, 1.7], cut: true }, { t: b3.end + 0.3, v: [880, 1300, 1.85] },
+  { t: T3, v: [470, 1100, 1.4], cut: true }, { t: c2.start, v: [440, 1090, 1.7], cut: true }, { t: c3.start - 0.6, v: [580, 1150, 1.2], cut: true }, { t: c4.start, v: [430, 1090, 1.75], cut: true }, { t: c5.start, v: [580, 1150, 1.25], cut: true },
+  { t: T4, v: [470, 1080, 1.55], cut: true }, { t: d1.end, v: [470, 1050, 1.8] },
+  { t: T5, v: [470, 1120, 1.4], cut: true }, { t: END, v: [470, 1150, 1.3] },
+]);
+
+const sfx = [
+  { t: 0.3, name: 'tap' }, { t: 0.75, name: 'dada' }, { t: 0.25, name: 'sparkle' },
+  { t: b1.start - 0.3, name: 'ping' }, { t: b3.start + 0.6, name: 'sparkle' }, { t: b3.end + 0.1, name: 'rimshot' },
+  { t: c1.start - 0.3, name: 'ping' }, { t: c3.start - 0.5, name: 'boing' }, { t: c4.end + 0.1, name: 'chunk' }, { t: c5.end + 0.1, name: 'rimshot' },
+  { t: e1.start - 0.35, name: 'tap' }, { t: e1.end + 0.1, name: 'dada' },
+];
+const music = [{ t: 0, mood: 'playful' }, { t: T4, mood: 'warm' }, { t: T5, mood: 'end' }];
+
+K.run({
+  end: END,
+  cast: {
+    bruno: { actor: bruno, pos: () => [430, 1900, 1.45], seed: 3 },
+    kevin: { actor: kevin, pos: kevinPos, seed: 5 },
+  },
+  keys, dir,
+  shots: [{ t: 0, shot: 'room' }],
+  scene(t) { K.setScene('desk'); const st = K.steve(); if (st) st.setAttribute('transform', 'translate(930 1446) scale(1.05)'); },
+  cam,
+  tint: t => ((t > b1.start - 0.3 && t < b2.start + 0.2) || (t > c1.start - 0.3 && t < c2.start + 0.2) ? 'rgba(10,8,6,.45)' : ''),
+  frame(t) {
+    const on = t > b3.start && t < T3;
+    mag.style.opacity = on ? 1 : 0; mag.style.left = (700 + Math.sin(t * 3) * 40) + 'px'; mag.style.top = (820 + Math.cos(t * 3) * 20) + 'px';
+  },
+  sfx, music,
+  subsTop: () => 1610,
+});
+</script>
+</body>
+</html>

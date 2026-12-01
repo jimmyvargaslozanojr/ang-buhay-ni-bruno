@@ -1,0 +1,192 @@
+{
+  "episode": "S01E06",
+  "lines": [
+    {
+      "id": "s01e06_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5\u2026 at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e06_scene01_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene01_line01_bruno.wav",
+      "duration": 3.564
+    },
+    {
+      "id": "s01e06_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Sabi ni Sir Ramos, \"One more thing lang.\"",
+      "start_sec": 3.36,
+      "end_sec": 6.42,
+      "filename": "s01e06_scene02_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene02_line01_bruno.wav",
+      "duration": 2.095
+    },
+    {
+      "id": "s01e06_scene02_line02",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "'Yung \"lang\" niya\u2026 limang oras.",
+      "start_sec": 6.72,
+      "end_sec": 9.14,
+      "filename": "s01e06_scene02_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene02_line02_bruno.wav",
+      "duration": 1.606
+    },
+    {
+      "id": "s01e06_scene03_line01",
+      "scene_id": 3,
+      "character": "sir-ramos",
+      "text": "Bruno, due Monday 'to, ha.",
+      "start_sec": 9.44,
+      "end_sec": 11.53,
+      "filename": "s01e06_scene03_line01_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene03_line01_sir-ramos.wav",
+      "duration": 1.625
+    },
+    {
+      "id": "s01e06_scene03_line02",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Sir, Sabado po ngayon.",
+      "start_sec": 11.83,
+      "end_sec": 13.66,
+      "filename": "s01e06_scene03_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene03_line02_bruno.wav",
+      "duration": 1.352
+    },
+    {
+      "id": "s01e06_scene03_line03",
+      "scene_id": 3,
+      "character": "sir-ramos",
+      "text": "Kaya nga. Monday pa.",
+      "start_sec": 13.96,
+      "end_sec": 15.66,
+      "filename": "s01e06_scene03_line03_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene03_line03_sir-ramos.wav",
+      "duration": 2.076
+    },
+    {
+      "id": "s01e06_scene04_line01",
+      "scene_id": 4,
+      "character": "kevin",
+      "text": "Bruno, bakit nandito ka?",
+      "start_sec": 15.96,
+      "end_sec": 17.92,
+      "filename": "s01e06_scene04_line01_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene04_line01_kevin.wav",
+      "duration": 1.22
+    },
+    {
+      "id": "s01e06_scene04_line02",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Same reason. One more thing lang din.",
+      "start_sec": 18.22,
+      "end_sec": 21.03,
+      "filename": "s01e06_scene04_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene04_line02_bruno.wav",
+      "duration": 2.968
+    },
+    {
+      "id": "s01e06_scene04_line03",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Ano'ng ini-staple mo?",
+      "start_sec": 21.33,
+      "end_sec": 23.1,
+      "filename": "s01e06_scene04_line03_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene04_line03_bruno.wav",
+      "duration": 1.102
+    },
+    {
+      "id": "s01e06_scene04_line04",
+      "scene_id": 4,
+      "character": "kevin",
+      "text": "Ang oras ko, Bruno. Wala nang laman.",
+      "start_sec": 23.4,
+      "end_sec": 26.14,
+      "filename": "s01e06_scene04_line04_kevin.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene04_line04_kevin.wav",
+      "duration": 2.577
+    },
+    {
+      "id": "s01e06_scene05_line01",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Sabi ni Nanay, pang-apat na raw 'yung \"lang\" ko.",
+      "start_sec": 26.44,
+      "end_sec": 29.96,
+      "filename": "s01e06_scene05_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene05_line01_bruno.wav",
+      "duration": 2.725
+    },
+    {
+      "id": "s01e06_scene06_line01",
+      "scene_id": 6,
+      "character": "sir-ramos",
+      "text": "Salamat, Bruno! Pwede ka nang umuwi.",
+      "start_sec": 30.26,
+      "end_sec": 33.0,
+      "filename": "s01e06_scene06_line01_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene06_line01_sir-ramos.wav",
+      "duration": 2.805
+    },
+    {
+      "id": "s01e06_scene06_line02",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Sir, may O.T. pay po?",
+      "start_sec": 33.3,
+      "end_sec": 35.07,
+      "filename": "s01e06_scene06_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene06_line02_bruno.wav",
+      "duration": 1.163
+    },
+    {
+      "id": "s01e06_scene06_line03",
+      "scene_id": 6,
+      "character": "sir-ramos",
+      "text": "May recognition.",
+      "start_sec": 35.37,
+      "end_sec": 36.81,
+      "filename": "s01e06_scene06_line03_sir-ramos.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene06_line03_sir-ramos.wav",
+      "duration": 0.825
+    },
+    {
+      "id": "s01e06_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Tama si Nanay. Pinakamahabang salita sa Filipino ang \"lang.\"",
+      "start_sec": 37.11,
+      "end_sec": 41.41,
+      "filename": "s01e06_scene07_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene07_line01_bruno.wav",
+      "duration": 4.33
+    },
+    {
+      "id": "s01e06_scene07_line02",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "\"Lang\" equals limang oras.",
+      "start_sec": 41.71,
+      "end_sec": 43.8,
+      "filename": "s01e06_scene07_line02_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene07_line02_bruno.wav",
+      "duration": 1.642
+    },
+    {
+      "id": "s01e06_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 44.1,
+      "end_sec": 45.93,
+      "filename": "s01e06_scene08_line01_bruno.wav",
+      "temp_wav": "audio/dialogue/temp/s01e06_scene08_line01_bruno.wav",
+      "duration": 1.07
+    }
+  ]
+}

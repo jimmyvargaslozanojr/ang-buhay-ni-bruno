@@ -1,0 +1,146 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 8,
+  "title": "Salary Day vs. Bills",
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "lines": [
+    {
+      "id": "s01e08_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e08_scene01_line01_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "5:00 PM, sweldo. 5:01 PM, GCash na.",
+      "start_sec": 3.36,
+      "end_sec": 6.03,
+      "filename": "s01e08_scene02_line01_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene02_line02",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Hindi pa ako nakakangiti, ubos na.",
+      "start_sec": 6.33,
+      "end_sec": 8.94,
+      "filename": "s01e08_scene02_line02_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene03_line01",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Rent. Meralco. Internet. At… \"utang ni Kevin.\"",
+      "start_sec": 9.24,
+      "end_sec": 12.63,
+      "filename": "s01e08_scene03_line01_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene03_line02",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Bruno, pautang ulit, hanggang bukas lang!",
+      "start_sec": 12.93,
+      "end_sec": 15.99,
+      "filename": "s01e08_scene03_line02_kevin.wav"
+    },
+    {
+      "id": "s01e08_scene03_line03",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Bukas din ang Meralco, Kevin.",
+      "start_sec": 16.29,
+      "end_sec": 18.58,
+      "filename": "s01e08_scene03_line03_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene03_line04",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Eh hanggang 5:03?",
+      "start_sec": 18.88,
+      "end_sec": 20.38,
+      "filename": "s01e08_scene03_line04_kevin.wav"
+    },
+    {
+      "id": "s01e08_scene03_line05",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Kevin, isang minuto na lang ang pag-asa ko.",
+      "start_sec": 20.68,
+      "end_sec": 23.87,
+      "filename": "s01e08_scene03_line05_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene04_line01",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Bilin ni Nanay: 'wag na raw akong bumili ng kape.",
+      "start_sec": 24.17,
+      "end_sec": 27.75,
+      "filename": "s01e08_scene04_line01_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene05_line01",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Nanay… kape na lang ang natitira kong budget.",
+      "start_sec": 28.05,
+      "end_sec": 31.38,
+      "filename": "s01e08_scene05_line01_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene06_line01",
+      "scene_id": 6,
+      "character": "ms-leng",
+      "text": "Bruno, ililibre na lang kita. Dalhan kita bukas?",
+      "start_sec": 31.68,
+      "end_sec": 35.2,
+      "filename": "s01e08_scene06_line01_ms-leng.wav"
+    },
+    {
+      "id": "s01e08_scene06_line02",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "May… note ba?",
+      "start_sec": 35.5,
+      "end_sec": 36.75,
+      "filename": "s01e08_scene06_line02_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene06_line03",
+      "scene_id": 6,
+      "character": "ms-leng",
+      "text": "Depende. May baon ka ba?",
+      "start_sec": 37.05,
+      "end_sec": 39.01,
+      "filename": "s01e08_scene06_line03_ms-leng.wav"
+    },
+    {
+      "id": "s01e08_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Dumating ang sweldo ko. Umalis din agad. Pero ang note ni Ms. Leng… hindi na-debit.",
+      "start_sec": 39.31,
+      "end_sec": 45.11,
+      "filename": "s01e08_scene07_line01_bruno.wav"
+    },
+    {
+      "id": "s01e08_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 45.41,
+      "end_sec": 47.24,
+      "filename": "s01e08_scene08_line01_bruno.wav"
+    }
+  ]
+}

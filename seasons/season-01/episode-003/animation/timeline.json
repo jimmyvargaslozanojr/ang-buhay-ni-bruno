@@ -1,0 +1,294 @@
+{
+  "duration": 102.13499999999999,
+  "intro": 0,
+  "outro_start": 98.935,
+  "cues": [
+    {
+      "id": "s01e03_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01e03_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e03_scene02_line01",
+      "character": "bruno",
+      "start": 5.464,
+      "end": 9.127,
+      "wav": "audio/dialogue/temp/s01e03_scene02_line01_bruno.wav",
+      "text": "May kape sa desk ko na hindi ko in-order. May note pa."
+    },
+    {
+      "id": "s01e03_scene02_line02",
+      "character": "bruno",
+      "start": 9.927,
+      "end": 14.211,
+      "wav": "audio/dialogue/temp/s01e03_scene02_line02_bruno.wav",
+      "text": "\"For Bruno. You looked tired today. L.\""
+    },
+    {
+      "id": "s01e03_scene02_line03",
+      "character": "bruno",
+      "start": 14.911,
+      "end": 19.728,
+      "wav": "audio/dialogue/temp/s01e03_scene02_line03_bruno.wav",
+      "text": "Sino si L? Si Kevin ba? O si Steve, 'yung halaman?"
+    },
+    {
+      "id": "s01e03_scene02_line04",
+      "character": "bruno",
+      "start": 20.328,
+      "end": 23.107,
+      "wav": "audio/dialogue/temp/s01e03_scene02_line04_bruno.wav",
+      "text": "Nakasulat pa sa likod ng resibo ng sari-sari store."
+    },
+    {
+      "id": "s01e03_scene03_line01",
+      "character": "bruno",
+      "start": 24.307,
+      "end": 28.241,
+      "wav": "audio/dialogue/temp/s01e03_scene03_line01_bruno.wav",
+      "text": "Tiningnan ko ang sarili ko sa salamin. Inayos ko ang kwelyo."
+    },
+    {
+      "id": "s01e03_scene03_line02",
+      "character": "bruno",
+      "start": 28.941,
+      "end": 33.302,
+      "wav": "audio/dialogue/temp/s01e03_scene03_line02_bruno.wav",
+      "text": "Nag-toothbrush pa ako sa CR. Para lang hindi maamoy ang pagod."
+    },
+    {
+      "id": "s01e03_scene03_line03",
+      "character": "bruno",
+      "start": 34.202,
+      "end": 37.597,
+      "wav": "audio/dialogue/temp/s01e03_scene03_line03_bruno.wav",
+      "text": "May foam pa sa labi. Kilig na amoy toothpaste."
+    },
+    {
+      "id": "s01e03_scene04_line01",
+      "character": "bruno",
+      "start": 39.497,
+      "end": 41.571,
+      "wav": "audio/dialogue/temp/s01e03_scene04_line01_bruno.wav",
+      "text": "Dumating si Ms. Leng, 'yung bagong staff."
+    },
+    {
+      "id": "s01e03_scene04_line02",
+      "character": "ms-leng",
+      "start": 42.171,
+      "end": 48.236,
+      "wav": "audio/dialogue/temp/s01e03_scene04_line02_ms-leng.wav",
+      "text": "Ikaw pala si Bruno! Dinalhan kita ng kape. Akala ko ikaw 'yung laging nasa meeting."
+    },
+    {
+      "id": "s01e03_scene04_line03",
+      "character": "bruno",
+      "start": 49.036,
+      "end": 52.494,
+      "wav": "audio/dialogue/temp/s01e03_scene04_line03_bruno.wav",
+      "text": "Ah. Ako nga. 'Yung may ID."
+    },
+    {
+      "id": "s01e03_scene05_line01",
+      "character": "kevin",
+      "start": 53.394,
+      "end": 54.496,
+      "wav": "audio/dialogue/temp/s01e03_scene05_line01_kevin.wav",
+      "text": "Bruno, you're blushing!"
+    },
+    {
+      "id": "s01e03_scene05_line02",
+      "character": "bruno",
+      "start": 54.996,
+      "end": 57.523,
+      "wav": "audio/dialogue/temp/s01e03_scene05_line02_bruno.wav",
+      "text": "Hindi. Mainit lang ang kape."
+    },
+    {
+      "id": "s01e03_scene05_line03",
+      "character": "kevin",
+      "start": 58.023,
+      "end": 59.172,
+      "wav": "audio/dialogue/temp/s01e03_scene05_line03_kevin.wav",
+      "text": "Mainit din ang feelings mo!"
+    },
+    {
+      "id": "s01e03_scene05_line04",
+      "character": "bruno",
+      "start": 59.772,
+      "end": 62.777,
+      "wav": "audio/dialogue/temp/s01e03_scene05_line04_bruno.wav",
+      "text": "Kevin, mainit na nga ang ulo ko, dadagdagan mo pa."
+    },
+    {
+      "id": "s01e03_scene06_line01",
+      "character": "bruno",
+      "start": 64.377,
+      "end": 69.625,
+      "wav": "audio/dialogue/temp/s01e03_scene06_line01_bruno.wav",
+      "text": "Kinabukasan, dinalhan ko rin siya ng kape. Kaso, nakalimutan ko ang asukal."
+    },
+    {
+      "id": "s01e03_scene06_line02",
+      "character": "ms-leng",
+      "start": 70.325,
+      "end": 74.841,
+      "wav": "audio/dialogue/temp/s01e03_scene06_line02_ms-leng.wav",
+      "text": "Okay lang. Mas gusto ko ng mapait. Parang promotion."
+    },
+    {
+      "id": "s01e03_scene06_line03",
+      "character": "bruno",
+      "start": 75.541,
+      "end": 79.483,
+      "wav": "audio/dialogue/temp/s01e03_scene06_line03_bruno.wav",
+      "text": "Parang promotion ko nga. Walang tamis, pero may aftertaste."
+    },
+    {
+      "id": "s01e03_scene07_line01",
+      "character": "bruno",
+      "start": 80.783,
+      "end": 82.387,
+      "wav": "audio/dialogue/temp/s01e03_scene07_line01_bruno.wav",
+      "text": "Pag-uwi, may text si Nanay."
+    },
+    {
+      "id": "s01e03_scene07_line02",
+      "character": "bruno",
+      "start": 84.487,
+      "end": 91.865,
+      "wav": "audio/dialogue/temp/s01e03_scene07_line02_bruno.wav",
+      "text": "Sabi ko, \"Oo, Nanay. Pero may note. At sa note, may pangalan. At sa pangalan… may kilig.\""
+    },
+    {
+      "id": "s01e03_scene08_line01",
+      "character": "bruno",
+      "start": 94.265,
+      "end": 95.335,
+      "wav": "audio/dialogue/temp/s01e03_scene08_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 9.727,
+      "name": "whoosh"
+    },
+    {
+      "t": 10.227,
+      "name": "sparkle"
+    },
+    {
+      "t": 23.857,
+      "name": "whoosh"
+    },
+    {
+      "t": 29.241,
+      "name": "brush"
+    },
+    {
+      "t": 30.541,
+      "name": "brush"
+    },
+    {
+      "t": 34.802,
+      "name": "boing"
+    },
+    {
+      "t": 39.897,
+      "name": "sparkle"
+    },
+    {
+      "t": 49.336,
+      "name": "pop"
+    },
+    {
+      "t": 52.994,
+      "name": "boing"
+    },
+    {
+      "t": 62.927,
+      "name": "rimshot"
+    },
+    {
+      "t": 80.483,
+      "name": "horn"
+    },
+    {
+      "t": 82.587,
+      "name": "ping"
+    },
+    {
+      "t": 85.087,
+      "name": "pop"
+    },
+    {
+      "t": 92.065,
+      "name": "ping"
+    },
+    {
+      "t": 90.665,
+      "name": "sparkle"
+    },
+    {
+      "t": 93.915,
+      "name": "tap"
+    },
+    {
+      "t": 95.435,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 38.397,
+      "mood": "warm"
+    },
+    {
+      "t": 53.094,
+      "mood": "playful"
+    },
+    {
+      "t": 63.677,
+      "mood": "warm"
+    },
+    {
+      "t": 93.365,
+      "mood": "end"
+    },
+    {
+      "t": 98.935,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 98.935,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

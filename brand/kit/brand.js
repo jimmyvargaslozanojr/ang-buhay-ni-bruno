@@ -60,9 +60,9 @@ export function logoSVG({ id = 'lg', cup = true } = {}) {
 }
 
 /** Title card over the episode's fixed intro shot: logo drops in, episode tag slaps on, both leave at `out`. */
-export function titleCard(parent, { season, episode, title }) {
+export function titleCard(parent, { season, episode, title, type }) {
   injectCSS();
-  const box = el('div', 'bb-title', parent, `${logoSVG({ id: 'tc' })}<div class="ep">${season > 1 ? 'S' + season + ' · ' : ''}EP. ${episode} · ${(title || '').toUpperCase()}</div>`);
+  const box = el('div', 'bb-title', parent, `${logoSVG({ id: 'tc' })}<div class="ep">${season > 1 ? 'S' + season + ' · ' : ''}${type === 'bonus' ? 'BONUS' : 'EP. ' + episode} · ${(title || '').toUpperCase()}</div>`);
   const ep = box.querySelector('.ep');
   return {
     el: box,

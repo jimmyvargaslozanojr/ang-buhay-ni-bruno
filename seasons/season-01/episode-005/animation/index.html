@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Ang Buhay ni Bruno S01E05 · Ang Baon</title></head>
+<body>
+<script type="module">
+import { createEpisode, camTrack, ease, prog, track } from '../../../../brand/kit/episode-kit.js';
+
+const K = await createEpisode({ code: 's01e05', set: 'desk' });
+const { id } = K;
+const S = K.scheduler();
+
+const a1 = S.say(id(1, 1), { pre: 1.0 });
+const T2 = S.t + 0.1;
+const b1 = S.say(id(2, 1), { pre: 0.8 });                 // May extra ulam sa baon ko...
+const b2 = S.say(id(2, 2), { pre: 0.4 });                 // At hindi rin si Nanay.
+const T3 = S.t + 0.5;
+const c1 = S.say(id(3, 1), { pre: 1.2 });                 // Leng: Ginawan kita ng extra.
+const c2 = S.say(id(3, 2), { pre: 0.5 });                 // Adobo, kanin, sachet...
+const T4 = S.t + 0.3;
+const d1 = S.say(id(4, 1), { pre: 0.6 });                 // Kevin: blushing!
+const d2 = S.say(id(4, 2), { pre: 0.2 });                 // Mainit lang ang... ulam.
+const d3 = S.say(id(4, 3), { pre: 0.3 });                 // Leng: Room temp na 'yan
+const d4 = S.say(id(4, 4), { pre: 0.5 });                 // Kevin: Ano 'yang tinatago mo?
+const d5 = S.say(id(4, 5), { pre: 0.4 });                 // Sinigang, Kevin. Pang-kilig.
+const T5 = S.t + 0.5;
+const e1 = S.say(id(5, 1), { pre: 0.8 });                 // May text si Nanay.
+S.wait(2.4);
+const e2 = S.say(id(5, 2), { pre: 0.2 });                 // Sagot niya: Hindi ako 'yan, anak.
+const T6 = S.t + 0.6;
+const f1 = S.say(id(6, 1), { pre: 1.0 });                 // Leng: Ako 'yon. Sorry...
+const f2 = S.say(id(6, 2), { pre: 0.7 });                 // Okay lang. Pwede bang araw-araw?
+const T7 = S.t + 0.9;
+const g1 = S.say(id(7, 1), { pre: 1.0 });                 // Dati, ang baon ko...
+const T8 = S.t + 0.3;
+const h1 = S.say(id(8, 1), { pre: 0.9 });
+const END = h1.end + 3.0;
+
+const bruno = await K.cast('bruno');
+const leng = await K.cast('ms-leng');
+const kevin = await K.cast('kevin');
+const sceneAt = t => t < T3 || t >= T7 ? 'desk' : 'pantry';
+
+K.pop('EXTRA ULAM: SINO? 🍱', 'note', b1.start + 1.4, b2.end - b1.start - 1.0, 230);
+K.pop('GINAWAN KA<br>NG EXTRA 💌', 'note', c1.start + 0.5, c1.end - c1.start + 0.4, 230);
+K.pop('MAINIT LANG ANG…<br>ULAM? 🍱😳', 'note', d2.start + 0.4, d3.end - d2.start, 230);
+K.pop('SACHET NG KILIG 🍲💗', 'note', d5.start + 0.8, d5.end - d5.start + 0.5, 230);
+K.pop("HINDI AKO 'YAN,<br>ANAK 📱", 'note small', e2.start + 0.9, e2.end - e2.start, 110);
+K.pop('PWEDE BANG<br>ARAW-ARAW? 🥺', 'note', f2.start + 1.0, f2.end - f2.start + 0.6, 230);
+K.pop('ULAM + KILIG 🍱💗', 'note', g1.start + 2.4, g1.end - g1.start - 1.8, 240);
+K.show(K.sticky('IF YOU KNOW, YOU KNOW.', 230), h1.start + 0.2, END, { anim: 'drop', rot: -2 });
+K.show(K.sticky('Ano\'ng pinaka-awkward na<br>baon ninyo sa opisina? 👇', 1180, 'cta'), h1.end + 0.5, END, { anim: 'drop', rot: 2 });
+
+// the baon (world space): on Bruno's desk, then on the pantry counter
+const baonSVG = `<svg width="300" height="150" viewBox="0 0 300 150" style="overflow:visible">
+  <path d="M 10 40 L 290 40 L 276 140 Q 274 148 264 148 L 36 148 Q 26 148 24 140 Z" fill="#E9EEF2" stroke="#1A1210" stroke-width="6"/>
+  <path d="M 150 44 V 144" stroke="#1A1210" stroke-width="5"/>
+  <ellipse cx="82" cy="62" rx="62" ry="22" fill="#FFFFFF" stroke="#C9CED6" stroke-width="3"/>${[[50, 54], [80, 50], [110, 58], [66, 66], [96, 68]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="8" ry="5" fill="#F7F2EA"/>`).join('')}
+  ${[[180, 56], [214, 50], [248, 58], [196, 72], [232, 72]].map(([x, y]) => `<path d="M ${x - 16} ${y} q 16 -18 32 0 q -16 16 -32 0 Z" fill="#7A3E1E" stroke="#3A1A08" stroke-width="3"/>`).join('')}
+  <path d="M 170 40 q 30 -30 60 -4" fill="none" stroke="#FFF" stroke-width="6" opacity="0.6"/>
+  <rect x="200" y="-40" width="90" height="54" rx="6" fill="#4CC65A" stroke="#1A1210" stroke-width="4" transform="rotate(10 245 -13)"/><text x="245" y="-6" text-anchor="middle" font-family="Arial Black" font-size="14" fill="#FFF" transform="rotate(10 245 -13)">SINIGANG</text></svg>`;
+const baon = K.overlay('', baonSVG, 'props'); baon.style.cssText += 'position:absolute;opacity:0';
+const sachet = K.overlay('', `<svg width="120" height="80" viewBox="0 0 120 80"><rect x="4" y="4" width="112" height="72" rx="8" fill="#4CC65A" stroke="#1A1210" stroke-width="5"/>
+  <path d="M 4 14 h 112 M 4 66 h 112" stroke="#2E8A3A" stroke-width="4" stroke-dasharray="6 5"/><text x="60" y="48" text-anchor="middle" font-family="Arial Black" font-size="17" fill="#FFF">SINIGANG</text></svg>`, 'props');
+sachet.style.cssText += 'position:absolute;left:470px;top:1250px;opacity:0;transform-origin:0 50%';
+const hearts = [0, 1, 2].map(() => { const e = K.emoji('💗'); e.style.fontSize = '90px'; return e; });
+
+const keys = {
+  bruno: [{ t: 0, expr: 'deadpan', pose: 'lanyard', look: [0, 0.1] }, { t: 0.7, expr: 'deadpan', pose: 'cup', look: [0, 0.1] }],
+  'ms-leng': [{ t: 0, expr: 'happy', pose: 'hold', look: [-0.6, 0] }],
+  kevin: [{ t: 0, expr: 'excited', pose: 'point', look: [0.6, 0] }],
+};
+const dir = [
+  ['bruno', a1, 'deadpan', 'cup', [0, 0.1]],
+  ['bruno', b1, 'thinking', 'idle', [0.3, 0.5]],
+  ['bruno', b2, 'deadpan', 'shrug', [0, 0.1]],
+  ['ms-leng', c1, 'happy', 'present', [-0.6, 0.2]],
+  ['bruno', c1, 'surprised', 'idle', [0.6, 0]],
+  ['bruno', c2, 'kilig', 'idle', [0.3, 0.5]],
+  ['ms-leng', c2, 'happy', 'hold', [-0.6, 0]],
+  ['kevin', d1, 'excited', 'point', [0.6, 0]],
+  ['bruno', d1, 'surprised', 'idle', [-0.6, 0]],
+  ['bruno', d2, 'kilig', 'collar', [-0.6, 0]],
+  ['ms-leng', d3, 'happy', 'hold', [-0.6, 0]],
+  ['bruno', d3, 'worried', 'idle', [0.6, 0]],
+  ['kevin', d4, 'thinking', 'point', [0.8, 0.2]],
+  ['bruno', d4, 'worried', 'crossed', [-0.4, 0]],
+  ['bruno', d5, 'deadpan', 'idle', [-0.6, 0]],
+  ['kevin', d5, 'happy', 'thumbs-up', [0.6, 0]],
+  ['bruno', e1, 'neutral', 'phone', [-0.2, 0.4]],
+  ['bruno', e2, 'surprised', 'phone', [-0.2, 0.4]],
+  ['ms-leng', f1, 'worried', 'shrug', [-0.6, 0]],
+  ['bruno', f1, 'surprised', 'idle', [0.6, 0]],
+  ['bruno', f2, 'kilig', 'collar', [0.6, 0]],
+  ['ms-leng', f2, 'kilig', 'hold', [-0.6, 0]],
+  ['bruno', g1, 'kilig', 'cup', [0, 0.1]],
+  ['bruno', h1, 'confident', 'raise-cup', [0, 0]],
+];
+keys['ms-leng'].push({ t: f2.end + 0.3, expr: 'happy', pose: 'wave', look: [-0.6, 0] });
+keys.bruno.push({ t: h1.end + 0.3, expr: 'happy', pose: 'raise-cup', look: [0, 0] });
+
+const lengIn = track([{ t: c1.start - 1.0, v: 1400 }, { t: c1.start - 0.1, v: 790, e: 'out' }]);
+const kevinUp = track([{ t: d1.start - 0.5, v: 2300 }, { t: d1.start - 0.1, v: 1880, e: 'back' }, { t: d5.end + 0.2, v: 1880 }, { t: d5.end + 0.6, v: 2300, e: 'in' }]);
+const brunoPos = t => (sceneAt(t) === 'pantry' ? [330, 1900, 1.38] : [430, 1900, 1.45]);
+const lengPos = t => (sceneAt(t) === 'pantry' && t > c1.start - 1.0 && !(t > T5 && t < T6 - 0.2) ? [lengIn(t), 1900, 1.32] : [0, 0, 1, 0]);
+const kevinPos = t => (t > d1.start - 0.5 && t < d5.end + 0.6 ? [110, kevinUp(t), 1.2] : [0, 0, 1, 0]);
+
+const cam = camTrack([
+  { t: 0, v: [470, 1040, 1.75] }, { t: a1.end, v: [470, 1080, 1.6] },
+  { t: T2, v: [540, 1300, 1.7], cut: true }, { t: b1.end, v: [560, 1320, 1.9] }, { t: b2.start, v: [470, 1090, 1.55], cut: true }, { t: b2.end + 0.3, v: [470, 1080, 1.65] },
+  { t: T3, v: [560, 1160, 1.15], cut: true }, { t: c1.start + 0.2, v: [760, 1100, 1.5], cut: true }, { t: c2.start, v: [540, 1330, 2.1], cut: true }, { t: c2.end, v: [540, 1330, 2.3] },
+  { t: T4, v: [300, 1120, 1.35], cut: true }, { t: d3.start, v: [760, 1100, 1.55], cut: true }, { t: d4.start, v: [330, 1120, 1.4], cut: true }, { t: d5.start + 0.4, v: [420, 1200, 1.7] },
+  { t: T5, v: [470, 1100, 1.4], cut: true }, { t: T6 - 0.2, v: [470, 1100, 1.4] },
+  { t: T6, v: [560, 1160, 1.15], cut: true }, { t: f1.start, v: [780, 1100, 1.6], cut: true }, { t: f2.start, v: [340, 1090, 1.6], cut: true }, { t: f2.end + 0.5, v: [560, 1150, 1.2], cut: true },
+  { t: T7, v: [470, 1080, 1.55], cut: true }, { t: g1.end, v: [470, 1050, 1.8] },
+  { t: T8, v: [470, 1120, 1.4], cut: true }, { t: END, v: [470, 1150, 1.3] },
+]);
+
+K.chat('Nanay ❤️', 'online', [
+  { text: 'Anak, may baon ka ba? \'Wag nang bumili ng kape. 🙏', time: '12:04 PM', at: e1.end + 0.1 },
+  { text: 'May baon, Nanay. May dumating pa. 🍱', me: true, time: '12:05 PM', at: e1.end + 1.4 },
+  { text: 'Sino ang naglagay? Hindi ako \'yan, anak. 🤨', time: '12:05 PM', at: e2.start + 0.7 },
+], e1.start - 0.3, T6 - 0.2);
+
+const sfx = [
+  { t: 0.3, name: 'tap' }, { t: 0.75, name: 'dada' }, { t: 0.25, name: 'sparkle' },
+  { t: T2 + 0.2, name: 'pop' }, { t: b2.end + 0.1, name: 'boing' },
+  { t: T3 + 0.05, name: 'whoosh' }, { t: c1.start + 0.4, name: 'sparkle' },
+  { t: d1.start - 0.4, name: 'boing' }, { t: d4.start - 0.2, name: 'crinkle' }, { t: d5.start + 0.4, name: 'crinkle' }, { t: d5.start + 0.8, name: 'sparkle' },
+  { t: e1.end + 0.1, name: 'ping' }, { t: e1.end + 1.4, name: 'pop' }, { t: e2.start + 0.7, name: 'ping' }, { t: e2.end + 0.2, name: 'rimshot' },
+  { t: f2.start + 1.0, name: 'sparkle' },
+  { t: h1.start - 0.35, name: 'tap' }, { t: h1.end + 0.1, name: 'dada' },
+];
+const music = [{ t: 0, mood: 'playful' }, { t: T3, mood: 'warm' }, { t: T4, mood: 'playful' }, { t: T6, mood: 'warm' }, { t: T8, mood: 'end' }];
+
+K.run({
+  end: END,
+  cast: {
+    bruno: { actor: bruno, pos: brunoPos, seed: 3 },
+    'ms-leng': { actor: leng, pos: lengPos, seed: 9 },
+    kevin: { actor: kevin, pos: kevinPos, seed: 5 },
+  },
+  keys, dir,
+  shots: [{ t: 0, shot: 'room' }],
+  scene(t) { K.setScene(sceneAt(t)); const st = K.steve(); if (st) st.setAttribute('transform', 'translate(930 1446) scale(1.05)'); },
+  cam,
+  tint: t => (t > e1.start - 0.3 && t < T6 - 0.2 ? 'rgba(10,8,6,.45)' : ''),
+  frame(t) {
+    const sc = sceneAt(t);
+    baon.style.opacity = t > T2 && t < T8 ? 1 : 0;
+    baon.style.left = (sc === 'pantry' ? 390 : 400) + 'px'; baon.style.top = (sc === 'pantry' ? 1296 : 1294) + 'px';
+    // the sachet peeks out from behind Bruno once he hides it
+    const hid = t > d4.start - 0.3 && t < T5;
+    sachet.style.opacity = hid ? 1 : 0;
+    sachet.style.transform = `rotate(${-20 + Math.sin(t * 8) * 4}deg) translateX(${hid ? 0 : -60}px)`;
+    hearts.forEach((h, i) => {
+      const s = [c1.start + 0.3, d5.start + 0.8, f2.start + 1.0][i], k = prog(t, s, 1.6);
+      h.style.opacity = t > s && t < s + 1.6 ? Math.sin(Math.PI * k) : 0;
+      h.style.left = [760, 440, 520][i] + 'px'; h.style.top = (880 - k * 240) + 'px'; h.style.transform = `scale(${0.6 + k * 0.6})`;
+    });
+  },
+  sfx, music,
+  subsTop: () => 1610,
+});
+</script>
+</body>
+</html>

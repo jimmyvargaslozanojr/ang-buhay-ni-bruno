@@ -1,0 +1,155 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 5,
+  "title": "Ang Baon",
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "lines": [
+    {
+      "id": "s01e05_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e05_scene01_line01_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "May extra ulam sa baon ko. Hindi ako ang naglagay.",
+      "start_sec": 3.36,
+      "end_sec": 7.01,
+      "filename": "s01e05_scene02_line01_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene02_line02",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "At hindi rin si Nanay.",
+      "start_sec": 7.31,
+      "end_sec": 9.14,
+      "filename": "s01e05_scene02_line02_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene03_line01",
+      "scene_id": 3,
+      "character": "ms-leng",
+      "text": "Ginawan kita ng extra. Adobo 'yan.",
+      "start_sec": 9.44,
+      "end_sec": 12.05,
+      "filename": "s01e05_scene03_line01_ms-leng.wav"
+    },
+    {
+      "id": "s01e05_scene03_line02",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Adobo, kanin, at isang sachet ng sinigang. Baon na baon talaga.",
+      "start_sec": 12.35,
+      "end_sec": 16.85,
+      "filename": "s01e05_scene03_line02_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene04_line01",
+      "scene_id": 4,
+      "character": "kevin",
+      "text": "Bruno, you're blushing!",
+      "start_sec": 17.15,
+      "end_sec": 19.05,
+      "filename": "s01e05_scene04_line01_kevin.wav"
+    },
+    {
+      "id": "s01e05_scene04_line02",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Hindi. Mainit lang ang… ulam.",
+      "start_sec": 19.35,
+      "end_sec": 21.64,
+      "filename": "s01e05_scene04_line02_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene04_line03",
+      "scene_id": 4,
+      "character": "ms-leng",
+      "text": "Room temp na 'yan, Bruno.",
+      "start_sec": 21.94,
+      "end_sec": 23.96,
+      "filename": "s01e05_scene04_line03_ms-leng.wav"
+    },
+    {
+      "id": "s01e05_scene04_line04",
+      "scene_id": 4,
+      "character": "kevin",
+      "text": "Ano 'yang tinatago mo?",
+      "start_sec": 24.26,
+      "end_sec": 26.09,
+      "filename": "s01e05_scene04_line04_kevin.wav"
+    },
+    {
+      "id": "s01e05_scene04_line05",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Sinigang, Kevin. Pang-kilig.",
+      "start_sec": 26.39,
+      "end_sec": 28.61,
+      "filename": "s01e05_scene04_line05_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene05_line01",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "May text si Nanay.",
+      "start_sec": 28.91,
+      "end_sec": 30.48,
+      "filename": "s01e05_scene05_line01_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene05_line02",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Sagot niya: \"Hindi ako 'yan, anak.\"",
+      "start_sec": 30.78,
+      "end_sec": 33.45,
+      "filename": "s01e05_scene05_line02_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene06_line01",
+      "scene_id": 6,
+      "character": "ms-leng",
+      "text": "Ako 'yon. Sorry, nag-overthink lang.",
+      "start_sec": 33.75,
+      "end_sec": 36.49,
+      "filename": "s01e05_scene06_line01_ms-leng.wav"
+    },
+    {
+      "id": "s01e05_scene06_line02",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Okay lang. Pwede bang araw-araw?",
+      "start_sec": 36.79,
+      "end_sec": 39.27,
+      "filename": "s01e05_scene06_line02_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Dati, ang baon ko, ulam lang. Ngayon… ulam plus kilig.",
+      "start_sec": 39.57,
+      "end_sec": 43.48,
+      "filename": "s01e05_scene07_line01_bruno.wav"
+    },
+    {
+      "id": "s01e05_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 43.78,
+      "end_sec": 45.61,
+      "filename": "s01e05_scene08_line01_bruno.wav"
+    }
+  ]
+}

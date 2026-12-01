@@ -1,0 +1,254 @@
+{
+  "duration": 68.44599999999997,
+  "intro": 0,
+  "outro_start": 65.246,
+  "cues": [
+    {
+      "id": "s01b02_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01b02_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01b02_scene02_line01",
+      "character": "oscar",
+      "start": 6.064,
+      "end": 7.423,
+      "wav": "audio/dialogue/temp/s01b02_scene02_line01_oscar.wav",
+      "text": "Bruno, sino ang iboboto mo?"
+    },
+    {
+      "id": "s01b02_scene02_line02",
+      "character": "bruno",
+      "start": 8.123,
+      "end": 9.54,
+      "wav": "audio/dialogue/temp/s01b02_scene02_line02_bruno.wav",
+      "text": "Oscar, kumakain ako."
+    },
+    {
+      "id": "s01b02_scene03_line01",
+      "character": "oscar",
+      "start": 10.44,
+      "end": 12.377,
+      "wav": "audio/dialogue/temp/s01b02_scene03_line01_oscar.wav",
+      "text": "May campaign jingle, LSS ako buong linggo!"
+    },
+    {
+      "id": "s01b02_scene03_line02",
+      "character": "vince",
+      "start": 12.977,
+      "end": 15.746,
+      "wav": "audio/dialogue/temp/s01b02_scene03_line02_vince.wav",
+      "text": "Technically, campaign material 'yon, hindi music."
+    },
+    {
+      "id": "s01b02_scene03_line03",
+      "character": "bruno",
+      "start": 16.546,
+      "end": 17.116,
+      "wav": "audio/dialogue/temp/s01b02_scene03_line03_bruno.wav",
+      "text": "Pwede na."
+    },
+    {
+      "id": "s01b02_scene04_line01",
+      "character": "kevin",
+      "start": 18.416,
+      "end": 22.413,
+      "wav": "audio/dialogue/temp/s01b02_scene04_line01_kevin.wav",
+      "text": "May tarpaulin sa harap ng bahay namin. Hindi ko kilala, pero nakangiti."
+    },
+    {
+      "id": "s01b02_scene04_line02",
+      "character": "vince",
+      "start": 23.013,
+      "end": 24.963,
+      "wav": "audio/dialogue/temp/s01b02_scene04_line02_vince.wav",
+      "text": "Based sa poster, kandidato 'yan."
+    },
+    {
+      "id": "s01b02_scene04_line03",
+      "character": "oscar",
+      "start": 25.563,
+      "end": 26.724,
+      "wav": "audio/dialogue/temp/s01b02_scene04_line03_oscar.wav",
+      "text": "Eh di iboto natin ang ngiti!"
+    },
+    {
+      "id": "s01b02_scene04_line04",
+      "character": "bruno",
+      "start": 27.424,
+      "end": 29.679,
+      "wav": "audio/dialogue/temp/s01b02_scene04_line04_bruno.wav",
+      "text": "Kevin, tanggalin mo 'yan bago ka ma-trapo."
+    },
+    {
+      "id": "s01b02_scene05_line01",
+      "character": "ms-leng",
+      "start": 31.079,
+      "end": 34.14,
+      "wav": "audio/dialogue/temp/s01b02_scene05_line01_ms-leng.wav",
+      "text": "Basta, huwag kayong mag-away. May kape."
+    },
+    {
+      "id": "s01b02_scene05_line02",
+      "character": "bruno",
+      "start": 34.84,
+      "end": 38.81,
+      "wav": "audio/dialogue/temp/s01b02_scene05_line02_bruno.wav",
+      "text": "Salamat, Ms. Leng. 'Yan ang tunay na public service."
+    },
+    {
+      "id": "s01b02_scene06_line01",
+      "character": "bruno",
+      "start": 40.11,
+      "end": 44.562,
+      "wav": "audio/dialogue/temp/s01b02_scene06_line01_bruno.wav",
+      "text": "Bilin ni Nanay: 'wag makipag-away sa group chat. Baka ma-screenshot."
+    },
+    {
+      "id": "s01b02_scene06_line02",
+      "character": "bruno",
+      "start": 45.462,
+      "end": 46.798,
+      "wav": "audio/dialogue/temp/s01b02_scene06_line02_bruno.wav",
+      "text": "Kaya \"haha\" lang ako."
+    },
+    {
+      "id": "s01b02_scene07_line01",
+      "character": "bruno",
+      "start": 47.898,
+      "end": 54.137,
+      "wav": "audio/dialogue/temp/s01b02_scene07_line01_bruno.wav",
+      "text": "Tuwing eleksyon, lahat may opinyon. Pero pagdating ng botohan: pila, pawis, at ballpen na may tali."
+    },
+    {
+      "id": "s01b02_scene08_line01",
+      "character": "bruno",
+      "start": 55.337,
+      "end": 59.376,
+      "wav": "audio/dialogue/temp/s01b02_scene08_line01_bruno.wav",
+      "text": "Hindi ako nag-politics. Nag-participate lang ako… sa pantry."
+    },
+    {
+      "id": "s01b02_scene09_line01",
+      "character": "bruno",
+      "start": 60.576,
+      "end": 61.646,
+      "wav": "audio/dialogue/temp/s01b02_scene09_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 5.064,
+      "name": "crunch"
+    },
+    {
+      "t": 9.64,
+      "name": "crunch"
+    },
+    {
+      "t": 10.84,
+      "name": "jingle"
+    },
+    {
+      "t": 17.216,
+      "name": "rimshot"
+    },
+    {
+      "t": 17.716,
+      "name": "whoosh"
+    },
+    {
+      "t": 18.716,
+      "name": "pop"
+    },
+    {
+      "t": 25.863,
+      "name": "boing"
+    },
+    {
+      "t": 29.779,
+      "name": "rimshot"
+    },
+    {
+      "t": 30.179,
+      "name": "whoosh"
+    },
+    {
+      "t": 36.04,
+      "name": "sparkle"
+    },
+    {
+      "t": 40.41,
+      "name": "ping"
+    },
+    {
+      "t": 45.762,
+      "name": "pop"
+    },
+    {
+      "t": 54.937,
+      "name": "murmur"
+    },
+    {
+      "t": 56.537,
+      "name": "murmur"
+    },
+    {
+      "t": 60.226,
+      "name": "tap"
+    },
+    {
+      "t": 61.746,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 39.71,
+      "mood": "warm"
+    },
+    {
+      "t": 54.937,
+      "mood": "playful"
+    },
+    {
+      "t": 60.276,
+      "mood": "end"
+    },
+    {
+      "t": 65.246,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 65.246,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}
