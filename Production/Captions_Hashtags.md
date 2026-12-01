@@ -61,6 +61,7 @@ Kopyahin ang caption + hashtags sa bawat post. Tagalog-first, tanong sa dulo par
 | S5E04 | "Unang customer ng branch: si Nanay. 'Ano'ng sine-serve ninyo?' 'Kape.' 'At ulam?' 😩👵 Sino ang unang customer ninyo? 👇" | #Nanay #Customer #Baon |
 | S5E05 | "Audit daw. KPI ko? Note ni Ms. Leng. 'Hindi 'yan measurable.' 'Pwede.' 💌📊 Ano'ng pinaka-absurdong KPI ninyo? 👇" | #Audit #KPI #Measurable |
 | S5E06 | "Hindi ako nag-grow ng branch. Nag-grow lang ako ng pasensya. 🌱💗 May bagong employee pala… at siya ang boss 👀 Ano'ng gusto ninyo sa Season 6? 👇" | #Finale #PwedeNa #Season6 |
+| **S5B01** | "May dalawa akong kababata — ngayon workmates ko na rin. Isang funny, isang smart, isang… Oscar. 🍿📓 'Noong bata tayo' hits different kapag opisina na ang tambayan. Sino ang Oscar at Vince ng barkada ninyo? 👇" | #Barkada #Kababata #OscarAndVince #OfficeFriends #Pwedena |
 
 ---
 

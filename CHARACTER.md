@@ -51,6 +51,8 @@ Si **Bruno**, 32, isang ordinaryong Pinoy 9-to-5 employee na paulit-ulit na "pro
 | **Nanay** | Anchor sa bahay | Text / phone call. Blunt, practical, Pinoy-mother humor. *"Anak, kumain ka na? Hindi lang kape ang merienda."* **Hindi siya misis — si Bruno ay single.** |
 | **Sir Ramos** | Boss | Laging may "quick meeting" na walang agenda. Mahilig mag-*"circle back"* at mag-promote nang walang budget. |
 | **Kevin** | Coworker | Ang laging **nagpa-panic at kumukuha ng random object** (stapler, notes, "nods"). Wingman ni Bruno sa kilig. |
+| **Oscar** | Kababata + workmate | Ang **funny, slight dumb** ng barkada. May chichirya palagi. *"Wait, may idea ako!"* → palpak pero nakakatawa. Kabatch ni Bruno (32). **Hindi tanga, hindi villain.** |
+| **Vince** | Kababata + workmate | Ang **smart** ng barkada. May planner, highlighter, at memo. *"Technically…"* → deadpan correction. Kabatch ni Bruno (32). **Smart pero humble, hindi robot.** |
 | **Ms. Leng** | love interest / kilig | Bagong staff, early 30s. Witty, mahiyain pero diretso. Laging may coffee at sticky note. Tinatawag si Bruno na **"Bruno."** lang. |
 | **Steve** | Office plant | Binibigyan ng tubig araw-araw at "promoted" pa — mas recognised kaysa kay Bruno. Hindi sinasabi, pero pinapakita. |
 
@@ -64,6 +66,9 @@ Si **Bruno**, 32, isang ordinaryong Pinoy 9-to-5 employee na paulit-ulit na "pro
 4. **Promotion na walang dala** → "Head of Everything," "Plant Caretaker," atbp.
 5. **Nanay vs. kape** → Nanay: "Hindi lang kape ang merienda." Bruno: "Oo, pero may note."
 6. **Force intermission number** → pinasayaw si Bruno sa Christmas party (Ep. 9); coffee cup ang dance prop, lanyard ang "galaw." Kevin ang recorder, Ms. Leng pumapalakpak.
+7. **"Oscar's idea"** → *"Wait, may idea ako!"* tapos palpak ang execution; **chichirya** ang prop. Si Vince ang kadalasang nag-correct. Debut: S5B01.
+8. **"Vince's technically"** → *"Technically…"* / *"Based on the memo…"*; deadpan at sobrang precise. Minsan siya na rin ang napapagod sa sariling explanation. Debut: S5B01.
+9. **Ang barkada** → Bruno (pagod pero may sagot) + Oscar (nagpapasaya) + Vince (may solusyon). *"Noong bata tayo…"* ang shared language nila.
 
 ---
 
@@ -192,13 +197,17 @@ Ang **[question]** sa outro ay palitan per episode.
 - Bruno = **32, single, Operations Manager + Branch Manager, may increase** — pagod pa rin.
 - Ballpen **hindi na kiniclick**. Ms. Leng: **"Laging may note."** → ngayon **Assistant ng branch**.
 - Nanay lumalabas sa opisina; Kevin = Head of Staplers (part-time branch staff **at** customer).
+- **Bagong team members:** sina **Oscar** (funny, slight dumb, may chichirya) at **Vince** (smart, may memo) — **kababata at workmates** ni Bruno, sumali sa branch (S5E02).
 - Steve at Chloe full-time may tubig; Steve ang "Best Performing Asset."
 - **Branch hindi pinalawak** — "Pwede na" ang desisyon ni Bruno.
 - **Tease:** may bagong employee, at **siya ang boss** (Season 6).
 
+**Special:** **S5B01 "Ang Barkada"** — debut spotlight nina Oscar at Vince. Dito ipinakita ang childhood-friends-turned-workmates dynamic.
+
 **Rule:** kahit branch manager na, "Pwede na" pa rin ang sagot, at **"If you know, you know"** pa rin ang outro.
 
 **Season 5 episodes:** S5E01 Bagong Branch · S5E02 Ang Team · S5E03 Grand Opening · S5E04 Unang Customer · S5E05 Ang Audit · S5E06 Pwede Na, Branch.
+**Season 5 special:** **S5B01 Ang Barkada** — debut nina Oscar at Vince.
 
 ---
 
@@ -250,3 +259,30 @@ Bawat episode ay may **isang dedicated comic beat** — hindi lang "magandang pu
 - **Self-rating joke** — "Head of Exceeds," "self-rate," "report card ng elementary" — laging **sarili** ang nagbibigay ng grade, hindi si Sir.
 
 **Rule:** ang joke ay dapat **makita** (visual gag), **marinig** (SFX), at **mabasa** (on-screen text) — kahit naka-mute ang manonood. Huwag ulitin ang eksaktong gag; i-rotate ang type at ang prop.
+
+---
+
+## 16. Barkada: Oscar & Vince (locked)
+
+**Sino sila:** Kababata ni Bruno since childhood; ngayon **workmates** na rin sa branch (simula S5). Parehong **32**, kabatch ni Bruno.
+
+| Tauhan | Role | Signature |
+|---|---|---|
+| **Oscar** | Ang **funny, slight dumb** | Chichirya · *"Wait, may idea ako!"* · *"Akala ko…"* · *"Noong bata tayo…"* |
+| **Vince** | Ang **smart** | Planner + highlighter + salamin · *"Technically…"* · *"Based on the memo…"* |
+
+**Barkada dynamic:**
+- **Bruno** = pagod pero may sagot (*"Pwede na."*)
+- **Oscar** = nagpapatawa, nagpapasaya — pero kalokohan ang "idea."
+- **Vince** = nag-aayos ng gulo, may process — pero sobrang technical.
+- Tatlo sila = kumpleto. *"Noong bata tayo…"* ang shared language nila.
+
+**Rules:**
+- **Oscar:** slight dumb, **hindi tanga**; may EQ; **hindi villain**; **hindi love interest**.
+- **Vince:** smart pero **humble**; may dry humor; **hindi robot**; **hindi love interest**.
+- May sariling boses sina Oscar at Vince — hindi sila tagapagsalita ni Bruno.
+- Kapag kailangan ng comic beat sa branch, **i-rotate** sila — huwag laging si Oscar ang punchline, huwag laging si Vince ang correct.
+- Ang **chichirya** ni Oscar at **memo/planner** ni Vince ay dapat may aktwal na gamit sa eksena, hindi decor.
+- **"Noong bata tayo…"** — pwedeng mag-open ng flashback joke, pero huwag gawing full flashback episode (short-form pa rin).
+
+**Debut:** [`Season5/Episodes/S5B01_Ang_Barkada.md`](Season5/Episodes/S5B01_Ang_Barkada.md).

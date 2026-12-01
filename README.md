@@ -17,6 +17,7 @@ Index ng lahat ng files para sa series.
 | [`Episodes/Ep09_Ang_Christmas_Party.md`](Episodes/Ep09_Ang_Christmas_Party.md) | P50 Secret Santa + note na may pangalan |
 | [`Episodes/Ep10_Ang_Evaluation.md`](Episodes/Ep10_Ang_Evaluation.md) | Finale: "Please don't leave" sa file ni Bruno |
 | [`Episodes/Bonus_Bruno_Reacts.md`](Episodes/Bonus_Bruno_Reacts.md) | Reusable template: Bruno replies sa comments |
+| [`Season5/Episodes/S5B01_Ang_Barkada.md`](Season5/Episodes/S5B01_Ang_Barkada.md) | **Special:** debut nina Oscar at Vince — kababata + workmates ni Bruno |
 | [`Season2/README.md`](Season2/README.md) | **Season 2 index** — Team Building · Ballpen · Workload · "Pwede na" |
 | [`Season3/README.md`](Season3/README.md) | **Season 3 index** — Bagong Project · Kevin · Halaman · Nanay · Increase |
 | [`Production/Shot_Prop_Checklist.md`](Production/Shot_Prop_Checklist.md) | Shot list, props, SFX, at editing rules |
@@ -33,6 +34,7 @@ Index ng lahat ng files para sa series.
 - **Fixed intro (0:00–0:03):** *"Ako si Bruno. 9-to-5… at may kape pa ako."*
 - **Fixed outro (huling 5 sec):** *"If you know, you know."*
 - **Kilig:** wholesome lang, hindi creepy.
+- **Barkada:** **Oscar** (funny, slight dumb, may chichirya) + **Vince** (smart, may memo) — kababata at workmates ni Bruno, sumali sa branch team.
 
 ## Compilation idea
 Pagsamahin ang Ep. 1–10 sa isang ~10-minutong *"Bruno: Ang Unang Linggo."* Tapos i-tease ang Bonus episode sa dulo.

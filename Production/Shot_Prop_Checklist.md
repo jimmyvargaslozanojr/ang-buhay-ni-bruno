@@ -19,6 +19,9 @@ Gamitin para sa Season 2 (at reusable sa lahat ng episode).
 | **Phone (text/voice note)** | Nanay, Sir Ramos | S2E01–S2E06 |
 | **Meeting room + PowerPoint** | "Quick recap" / "Optimization" | S2E01, S2E05 |
 | **Folder / evaluation form** | Recognition, transition doc | S2E04, S2E05 |
+| **Chichirya / boy bawang** | Oscar's "brain food"; inaalok kahit sa meeting | S5E02, S5B01 |
+| **Planner + highlighter** | Vince's memo; *"Based on the memo…"* | S5E02, S5B01 |
+| **Salamin (Vince)** | Wardrobe; deadpan look | S5B01 |
 
 ---
 
@@ -73,6 +76,16 @@ Gamitin para sa Season 2 (at reusable sa lahat ng episode).
 - [ ] Sir try mag-add ng project → "Pwede na."
 - [ ] Tease: "May bagong project pala si Sir…"
 
+### S5B01 — Ang Barkada (Oscar & Vince)
+- [ ] Intro: cup tap-tap
+- [ ] Branch entry: Oscar may chichirya, Vince may planner
+- [ ] Oscar: "Branch = table manager" + chichirya crunch
+- [ ] Vince: "Technically…" + planner/memo close-up
+- [ ] Oscar's idea: signage, **natumba ang kape**, Vince catch
+- [ ] Ms. Leng + Kevin bati; Kevin gustong maging kababata
+- [ ] "Noong bata tayo… tatlo pa rin" + music swell
+- [ ] Punchline + outro (Oscar at Vince sumaludo sa likod)
+
 ---
 
 ## 3. SFX Library
@@ -88,6 +101,9 @@ Gamitin para sa Season 2 (at reusable sa lahat ng episode).
 | Sparkle + **1 heart** | Kilig (isang puso lang) |
 | Notification ping | Texts/voice notes |
 | Watering can | Steve |
+| Chichirya crunch | Oscar's snack beat |
+| Tight record scratch | *"Wait, may idea ako!"* → palpak |
+| Highlighter squeak | Vince's memo beat |
 
 ---
 
@@ -108,4 +124,6 @@ Gamitin para sa Season 2 (at reusable sa lahat ng episode).
 - Si Ms. Leng = early 30s, laging may note, tinatawag si Bruno na "Bruno."
 - Ballpen: kiniclick sa S2E02 → **hindi na kiniclick mula S2E03**.
 - Steve hindi nagsasalita.
+- **Oscar** = funny, slight dumb (hindi tanga); **Vince** = smart pero humble. Parehong **32**, kababata + workmates ni Bruno.
+- Ang **chichirya** ni Oscar at **memo/planner** ni Vince ay may aktwal na gamit sa eksena, hindi decor.
 - Fixed intro/outro pare-pareho sa Season 1 at Season 2.
