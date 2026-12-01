@@ -1,0 +1,322 @@
+{
+  "duration": 84.84799999999997,
+  "intro": 0,
+  "outro_start": 81.648,
+  "cues": [
+    {
+      "id": "s01e02_scene01_line01",
+      "character": "bruno",
+      "start": 1,
+      "end": 4.564,
+      "wav": "audio/dialogue/temp/s01e02_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "s01e02_scene02_line01",
+      "character": "bruno",
+      "start": 5.864,
+      "end": 9.672,
+      "wav": "audio/dialogue/temp/s01e02_scene02_line01_bruno.wav",
+      "text": "May \"quick meeting\" daw. Sabi ni Sir Ramos, \"important.\""
+    },
+    {
+      "id": "s01e02_scene02_line02",
+      "character": "bruno",
+      "start": 10.872,
+      "end": 13.874,
+      "wav": "audio/dialogue/temp/s01e02_scene02_line02_bruno.wav",
+      "text": "Eh ang agenda… \"maging importante.\""
+    },
+    {
+      "id": "s01e02_scene03_line01",
+      "character": "bruno",
+      "start": 15.274,
+      "end": 19.189,
+      "wav": "audio/dialogue/temp/s01e02_scene03_line01_bruno.wav",
+      "text": "Nakita ko ang invite: \"Alignment Meeting. 1 hour.\""
+    },
+    {
+      "id": "s01e02_scene03_line02",
+      "character": "bruno",
+      "start": 20.089,
+      "end": 22.259,
+      "wav": "audio/dialogue/temp/s01e02_scene03_line02_bruno.wav",
+      "text": "Tinanong ko si Kevin, \"Ano'ng a-alignin?\""
+    },
+    {
+      "id": "s01e02_scene03_line03",
+      "character": "kevin",
+      "start": 22.559,
+      "end": 24.91,
+      "wav": "audio/dialogue/temp/s01e02_scene03_line03_kevin.wav",
+      "text": "Hindi ko alam. Pero may PowerPoint!"
+    },
+    {
+      "id": "s01e02_scene04_line01",
+      "character": "bruno",
+      "start": 26.51,
+      "end": 30.58,
+      "wav": "audio/dialogue/temp/s01e02_scene04_line01_bruno.wav",
+      "text": "Isang oras kaming nag-\"alignment.\" May slide about slides."
+    },
+    {
+      "id": "s01e02_scene04_line02",
+      "character": "bruno",
+      "start": 31.38,
+      "end": 32.987,
+      "wav": "audio/dialogue/temp/s01e02_scene04_line02_bruno.wav",
+      "text": "May discussion about the discussion."
+    },
+    {
+      "id": "s01e02_scene04_line03",
+      "character": "sir-ramos",
+      "start": 33.787,
+      "end": 35.167,
+      "wav": "audio/dialogue/temp/s01e02_scene04_line03_sir-ramos.wav",
+      "text": "Okay team, let's circle back."
+    },
+    {
+      "id": "s01e02_scene04_line04",
+      "character": "bruno",
+      "start": 35.767,
+      "end": 36.876,
+      "wav": "audio/dialogue/temp/s01e02_scene04_line04_bruno.wav",
+      "text": "Para saan pa ang bilog?"
+    },
+    {
+      "id": "s01e02_scene04_line05",
+      "character": "bruno",
+      "start": 37.976,
+      "end": 42.584,
+      "wav": "audio/dialogue/temp/s01e02_scene04_line05_bruno.wav",
+      "text": "May pandesal pa sa mesa. Hindi nakakabusog… pero nakakapag-meeting."
+    },
+    {
+      "id": "s01e02_scene05_line01",
+      "character": "sir-ramos",
+      "start": 44.884,
+      "end": 47.616,
+      "wav": "audio/dialogue/temp/s01e02_scene05_line01_sir-ramos.wav",
+      "text": "Bruno, i-send mo na lang pala sa email 'yung summary."
+    },
+    {
+      "id": "s01e02_scene05_line02",
+      "character": "bruno",
+      "start": 48.416,
+      "end": 53.224,
+      "wav": "audio/dialogue/temp/s01e02_scene05_line02_bruno.wav",
+      "text": "Sir… 'yan po ang sinabi ko kanina. Bago mag-meeting."
+    },
+    {
+      "id": "s01e02_scene06_line01",
+      "character": "bruno",
+      "start": 54.724,
+      "end": 60.678,
+      "wav": "audio/dialogue/temp/s01e02_scene06_line01_bruno.wav",
+      "text": "Tahimik ang buong room. Si Kevin, nagtaas ng kamay. Tumayo pa sa upuan."
+    },
+    {
+      "id": "s01e02_scene06_line02",
+      "character": "kevin",
+      "start": 61.278,
+      "end": 63.932,
+      "wav": "audio/dialogue/temp/s01e02_scene06_line02_kevin.wav",
+      "text": "Sir! Pwede rin bang i-email ang nods namin?"
+    },
+    {
+      "id": "s01e02_scene06_line03",
+      "character": "bruno",
+      "start": 64.832,
+      "end": 66.759,
+      "wav": "audio/dialogue/temp/s01e02_scene06_line03_bruno.wav",
+      "text": "Kevin, umupo ka bago ka ma-email."
+    },
+    {
+      "id": "s01e02_scene07_line01",
+      "character": "bruno",
+      "start": 69.159,
+      "end": 73.717,
+      "wav": "audio/dialogue/temp/s01e02_scene07_line01_bruno.wav",
+      "text": "Kaya bukas, kapag may meeting, tatanungin ko muna: \"Pwede bang email na lang, Sir?\""
+    },
+    {
+      "id": "s01e02_scene07_line02",
+      "character": "bruno",
+      "start": 74.317,
+      "end": 75.778,
+      "wav": "audio/dialogue/temp/s01e02_scene07_line02_bruno.wav",
+      "text": "Hindi na po ako nag-a-align."
+    },
+    {
+      "id": "s01e02_scene08_line01",
+      "character": "bruno",
+      "start": 76.978,
+      "end": 78.048,
+      "wav": "audio/dialogue/temp/s01e02_scene08_line01_bruno.wav",
+      "text": "If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.3,
+      "name": "tap"
+    },
+    {
+      "t": 0.75,
+      "name": "dada"
+    },
+    {
+      "t": 0.25,
+      "name": "sparkle"
+    },
+    {
+      "t": 6.064,
+      "name": "ping"
+    },
+    {
+      "t": 9.872,
+      "name": "pop"
+    },
+    {
+      "t": 11.772,
+      "name": "ping"
+    },
+    {
+      "t": 11.872,
+      "name": "boing"
+    },
+    {
+      "t": 15.174,
+      "name": "ping"
+    },
+    {
+      "t": 20.689,
+      "name": "whoosh"
+    },
+    {
+      "t": 25.01,
+      "name": "sparkle"
+    },
+    {
+      "t": 25.71,
+      "name": "murmur"
+    },
+    {
+      "t": 28.01,
+      "name": "murmur"
+    },
+    {
+      "t": 28.71,
+      "name": "click"
+    },
+    {
+      "t": 31.18,
+      "name": "click"
+    },
+    {
+      "t": 33.687,
+      "name": "click"
+    },
+    {
+      "t": 43.284,
+      "name": "click"
+    },
+    {
+      "t": 43.384,
+      "name": "tick"
+    },
+    {
+      "t": 43.684,
+      "name": "tick"
+    },
+    {
+      "t": 43.984,
+      "name": "tick"
+    },
+    {
+      "t": 44.284,
+      "name": "tick"
+    },
+    {
+      "t": 44.584,
+      "name": "tick"
+    },
+    {
+      "t": 44.884,
+      "name": "tick"
+    },
+    {
+      "t": 48.366,
+      "name": "scratch"
+    },
+    {
+      "t": 54.524,
+      "name": "murmur"
+    },
+    {
+      "t": 59.378,
+      "name": "squeak"
+    },
+    {
+      "t": 64.032,
+      "name": "boing"
+    },
+    {
+      "t": 66.859,
+      "name": "rimshot"
+    },
+    {
+      "t": 67.259,
+      "name": "squeak"
+    },
+    {
+      "t": 68.709,
+      "name": "whoosh"
+    },
+    {
+      "t": 76.628,
+      "name": "tap"
+    },
+    {
+      "t": 78.148,
+      "name": "dada"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "playful"
+    },
+    {
+      "t": 43.284,
+      "mood": "dip"
+    },
+    {
+      "t": 53.424,
+      "mood": "playful"
+    },
+    {
+      "t": 68.659,
+      "mood": "warm"
+    },
+    {
+      "t": 76.378,
+      "mood": "end"
+    },
+    {
+      "t": 81.648,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 81.648,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {}
+}

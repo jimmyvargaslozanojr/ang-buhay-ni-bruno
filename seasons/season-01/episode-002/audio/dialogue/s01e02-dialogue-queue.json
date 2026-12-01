@@ -1,0 +1,182 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 2,
+  "title": "Ang Meeting na Pwede Namang Email",
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "lines": [
+    {
+      "id": "s01e02_scene01_line01",
+      "scene_id": 1,
+      "character": "bruno",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako.",
+      "start_sec": 0.0,
+      "end_sec": 3.06,
+      "filename": "s01e02_scene01_line01_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene02_line01",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "May \"quick meeting\" daw. Sabi ni Sir Ramos, \"important.\"",
+      "start_sec": 3.36,
+      "end_sec": 7.4,
+      "filename": "s01e02_scene02_line01_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene02_line02",
+      "scene_id": 2,
+      "character": "bruno",
+      "text": "Eh ang agenda… \"maging importante.\"",
+      "start_sec": 7.7,
+      "end_sec": 10.37,
+      "filename": "s01e02_scene02_line02_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene03_line01",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Nakita ko ang invite: \"Alignment Meeting. 1 hour.\"",
+      "start_sec": 10.67,
+      "end_sec": 14.32,
+      "filename": "s01e02_scene03_line01_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene03_line02",
+      "scene_id": 3,
+      "character": "bruno",
+      "text": "Tinanong ko si Kevin, \"Ano'ng a-alignin?\"",
+      "start_sec": 14.62,
+      "end_sec": 17.68,
+      "filename": "s01e02_scene03_line02_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene03_line03",
+      "scene_id": 3,
+      "character": "kevin",
+      "text": "Hindi ko alam. Pero may PowerPoint!",
+      "start_sec": 17.98,
+      "end_sec": 20.65,
+      "filename": "s01e02_scene03_line03_kevin.wav"
+    },
+    {
+      "id": "s01e02_scene04_line01",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Isang oras kaming nag-\"alignment.\" May slide about slides.",
+      "start_sec": 20.95,
+      "end_sec": 25.12,
+      "filename": "s01e02_scene04_line01_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene04_line02",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "May discussion about the discussion.",
+      "start_sec": 25.42,
+      "end_sec": 28.16,
+      "filename": "s01e02_scene04_line02_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene04_line03",
+      "scene_id": 4,
+      "character": "sir-ramos",
+      "text": "Okay team, let's circle back.",
+      "start_sec": 28.46,
+      "end_sec": 30.75,
+      "filename": "s01e02_scene04_line03_sir-ramos.wav"
+    },
+    {
+      "id": "s01e02_scene04_line04",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "Para saan pa ang bilog?",
+      "start_sec": 31.05,
+      "end_sec": 32.95,
+      "filename": "s01e02_scene04_line04_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene04_line05",
+      "scene_id": 4,
+      "character": "bruno",
+      "text": "May pandesal pa sa mesa. Hindi nakakabusog… pero nakakapag-meeting.",
+      "start_sec": 33.25,
+      "end_sec": 38.01,
+      "filename": "s01e02_scene04_line05_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene05_line01",
+      "scene_id": 5,
+      "character": "sir-ramos",
+      "text": "Bruno, i-send mo na lang pala sa email 'yung summary.",
+      "start_sec": 38.31,
+      "end_sec": 42.16,
+      "filename": "s01e02_scene05_line01_sir-ramos.wav"
+    },
+    {
+      "id": "s01e02_scene05_line02",
+      "scene_id": 5,
+      "character": "bruno",
+      "text": "Sir… 'yan po ang sinabi ko kanina. Bago mag-meeting.",
+      "start_sec": 42.46,
+      "end_sec": 46.24,
+      "filename": "s01e02_scene05_line02_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene06_line01",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Tahimik ang buong room. Si Kevin, nagtaas ng kamay. Tumayo pa sa upuan.",
+      "start_sec": 46.54,
+      "end_sec": 51.56,
+      "filename": "s01e02_scene06_line01_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene06_line02",
+      "scene_id": 6,
+      "character": "kevin",
+      "text": "Sir! Pwede rin bang i-email ang nods namin?",
+      "start_sec": 51.86,
+      "end_sec": 55.05,
+      "filename": "s01e02_scene06_line02_kevin.wav"
+    },
+    {
+      "id": "s01e02_scene06_line03",
+      "scene_id": 6,
+      "character": "bruno",
+      "text": "Kevin, umupo ka bago ka ma-email.",
+      "start_sec": 55.35,
+      "end_sec": 57.89,
+      "filename": "s01e02_scene06_line03_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene07_line01",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Kaya bukas, kapag may meeting, tatanungin ko muna: \"Pwede bang email na lang, Sir?\"",
+      "start_sec": 58.19,
+      "end_sec": 63.99,
+      "filename": "s01e02_scene07_line01_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene07_line02",
+      "scene_id": 7,
+      "character": "bruno",
+      "text": "Hindi na po ako nag-a-align.",
+      "start_sec": 64.29,
+      "end_sec": 66.51,
+      "filename": "s01e02_scene07_line02_bruno.wav"
+    },
+    {
+      "id": "s01e02_scene08_line01",
+      "scene_id": 8,
+      "character": "bruno",
+      "text": "If you know, you know.",
+      "start_sec": 66.81,
+      "end_sec": 68.64,
+      "filename": "s01e02_scene08_line01_bruno.wav"
+    }
+  ]
+}

@@ -103,6 +103,18 @@ const SETS = {
     <g transform="translate(540 1200)"><rect x="-400" y="-60" width="800" height="150" rx="10" fill="#FFF8EC" stroke="#1A1210" stroke-width="6" transform="rotate(-1.5)"/>
       <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI, Arial" font-weight="800" font-size="40" fill="#1A1210" transform="rotate(-1.5)">"For accepting extra work</text>
       <text x="0" y="52" text-anchor="middle" font-family="Segoe UI, Arial" font-weight="800" font-size="40" fill="#1A1210" transform="rotate(-1.5)">without complaining."</text></g>`,
+  // meeting room: projector screen (fill #slide-g per frame), wall clock (.clock-h / .clock-m hands), conference table in the front layer
+  meeting: `<rect width="1080" height="1920" fill="#C7D0D6"/><rect y="0" width="1080" height="210" fill="#E9ECEE"/>
+    ${[0, 1, 2].map(i => `<rect x="${110 + i * 330}" y="40" width="200" height="40" rx="8" fill="#FFFDF2" stroke="#9AA4AC" stroke-width="5"/>`).join('')}
+    <rect x="0" y="1180" width="1080" height="16" fill="#A9B4BC"/><rect x="0" y="1196" width="1080" height="400" fill="#B4BEC6"/>
+    <g transform="translate(120 330)"><rect x="-14" y="-30" width="868" height="30" rx="10" fill="#3A3E46"/>
+      <rect x="0" y="0" width="840" height="560" fill="#FDFDFB" stroke="#5A6470" stroke-width="8"/><g id="slide-g"></g>
+      <path d="M 420 560 v 30" stroke="#3A3E46" stroke-width="8"/></g>
+    <g transform="translate(850 200)"><circle r="78" fill="#FFFDF7" stroke="#1A1210" stroke-width="10"/>
+      ${[...Array(12)].map((_, i) => `<path d="M 0 -64 v 12" stroke="#1A1210" stroke-width="${i % 3 ? 4 : 8}" transform="rotate(${i * 30})"/>`).join('')}
+      <path class="clock-h" d="M 0 8 V -38" stroke="#1A1210" stroke-width="10" stroke-linecap="round"/><path class="clock-m" d="M 0 10 V -58" stroke="#C0392B" stroke-width="6" stroke-linecap="round"/><circle r="8" fill="#1A1210"/></g>
+    <g transform="translate(60 980)"><rect width="150" height="170" rx="10" fill="#FFD66B" stroke="#8A6A10" stroke-width="4" transform="rotate(-4)"/><text x="72" y="70" text-anchor="middle" font-family="Arial Black" font-size="24" fill="#1A1210" transform="rotate(-4)">MEETING</text><text x="72" y="104" text-anchor="middle" font-family="Arial Black" font-size="24" fill="#1A1210" transform="rotate(-4)">ROOM B</text><text x="72" y="140" text-anchor="middle" font-family="Arial" font-weight="700" font-size="20" fill="#7A5A10" transform="rotate(-4)">(booked 9-5)</text></g>
+    <rect x="0" y="1596" width="1080" height="324" fill="url(#floor)"/>`,
 };
 const FRONTS = {
   desk: `<g id="desk-g"><rect x="-20" y="1440" width="1120" height="44" rx="10" fill="url(#deskTop)" stroke="#1A1210" stroke-width="6"/>
@@ -114,6 +126,14 @@ const FRONTS = {
     <g id="steve-g" transform="translate(860 1446) scale(1.15)">${steveSVG({ id: 'ep' })}</g></g>`,
   jeepney: `<rect x="-20" y="1430" width="1120" height="70" rx="14" fill="#8A2E2E" stroke="#1A1210" stroke-width="6"/><rect x="0" y="1495" width="1080" height="430" fill="#6A2424"/>
     <path d="M 0 1470 H 1080" stroke="#fff" stroke-width="5" opacity="0.25"/>`,
+  // conference table (top edge y 1420) with pandesal, mugs and a laptop; seated cast stand behind it
+  meeting: `<g id="table-g"><path d="M -40 1420 H 1120 V 1500 H -40 Z" fill="#6E4A30" stroke="#1A1210" stroke-width="7"/><path d="M -40 1420 H 1120" stroke="#9A6A44" stroke-width="10"/>
+    <rect x="-40" y="1500" width="1160" height="420" fill="#4A3020"/><path d="M 0 1560 H 1080" stroke="#2E1E14" stroke-width="6" opacity="0.6"/>
+    <g transform="translate(400 1424)"><path d="M -70 0 L -58 -120 L 58 -120 L 70 0 Z" fill="#D9B98A" stroke="#1A1210" stroke-width="6"/><path d="M -58 -120 l 10 -14 l 20 10 l 18 -12 l 20 12 l 18 -10 l 14 14" fill="#D9B98A" stroke="#1A1210" stroke-width="5" stroke-linejoin="round"/>
+      <text x="0" y="-52" text-anchor="middle" font-family="Arial Black" font-size="22" fill="#8A4A20">PANDESAL</text>
+      ${[[-110, -14], [100, -14], [-150, -38]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="40" ry="26" fill="#D98E48" stroke="#1A1210" stroke-width="5"/><path d="M ${x - 22} ${y - 8} q 22 -12 44 0" fill="none" stroke="#F2C590" stroke-width="5"/>`).join('')}</g>
+    <g transform="translate(250 1420)"><path d="M -110 0 L -96 -120 L 96 -120 L 110 0 Z" fill="#3A3E46" stroke="#1A1210" stroke-width="6"/><circle cx="0" cy="-62" r="12" fill="#9AA4AC"/></g>
+    <g transform="translate(720 1424)"><path d="M -30 0 L -34 -62 L 34 -62 L 30 0 Z" fill="#FFF" stroke="#1A1210" stroke-width="6"/><rect x="-34" y="-44" width="68" height="20" fill="#C0392B"/><path d="M 32 -50 q 26 0 24 18 q -2 16 -26 14" fill="none" stroke="#1A1210" stroke-width="6"/></g></g>`,
   office: '', board: '',
 };
 
@@ -157,9 +177,9 @@ export async function createEpisode({ code, set = 'desk', next }) {
     sticky(html, y = 250, cls = '') { const e = el('div', 'sticky ' + cls, $('pops'), html); e.style.top = y + 'px'; return e; },
     emoji(text) { return el('div', 'emoji', $('pops'), text); },
     overlay(cls, html, parent = 'pops') { return el('div', cls, $(parent), html); },
-    /** Chat phone (Nanay is text-only). msgs: [{text, me, at}] -> bubbles pop in at their times; phone shows a..b. */
-    chat(name, sub, msgs, a, b) {
-      const ph = el('div', 'k-phone', $('insert'), `<div class="app"><div class="av">👩</div><div>${name}<small>${sub}</small></div></div><div class="body"></div>`);
+    /** Chat phone (Nanay is text-only). msgs: [{text, me, at}] -> bubbles pop in at their times; phone shows a..b. av = avatar emoji. */
+    chat(name, sub, msgs, a, b, av = '👩') {
+      const ph = el('div', 'k-phone', $('insert'), `<div class="app"><div class="av">${av}</div><div>${name}<small>${sub}</small></div></div><div class="body"></div>`);
       const body = ph.querySelector('.body');
       for (const m of msgs) { const e = el('div', 'msg' + (m.me ? ' me' : ''), body, m.text + (m.time ? `<i>${m.time}</i>` : '')); timed.push({ e, a: m.at, b: 1e9, anim: 'pop' }); }
       timed.push({ e: ph, a, b, anim: 'slide', from: 400 });
@@ -168,7 +188,7 @@ export async function createEpisode({ code, set = 'desk', next }) {
     /** Show an element between a and b. o: {box: css, anim: 'pop'|'slide'|'slideX'|'fade'|'drop', from: px, base: transform prefix} */
     show(e, a, b, o = {}) { timed.push({ e, a, b, ...o }); return e; },
     type(e, text, a, dur) { typers.push({ e, text, a, dur }); return e; },
-    /** Swap the set mid-episode (desk | office | jeepney | board), front layer follows. */
+    /** Swap the set mid-episode (desk | office | jeepney | board | meeting), front layer follows. */
     setScene(name) { if (K._set !== name) { $('setg').innerHTML = SETS[name] || ''; $('frontg').innerHTML = FRONTS[name] || ''; fixFront(); K._set = name; } },
     steve() { return $('frontg').querySelector('#steve-g'); },
   };

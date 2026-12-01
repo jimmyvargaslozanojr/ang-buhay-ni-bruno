@@ -40,6 +40,10 @@ const CARDS = {
     memo: { title: 'PROMOTION PACKAGE', note: 'Para kay: Bruno', stamp: 'APPROVED',
       rows: [['Bagong title', 'HEAD OF EVERYTHING', 'm'], ['Budget', 'WALA', 'n'], ['Increase', 'WALA', 'n'], ['Recognition', 'MERON', 'y'], ['Bonus duty', 'MAG-ALAGA KAY STEVE', 'm']] },
     bubble: 'If you know, you know.', question: "Ano'ng promotion mo na walang increase?" },
+  s01e02: { n: 2, title: 'Ang Meeting na Pwede Namang Email', kicker: 'RELATE KA BA?', head: 'Isang oras na meeting…<em>para sa isang linyang email.</em>',
+    memo: { title: 'MEETING MINUTES', note: 'Alignment Meeting · 1 hour · Room B', stamp: 'PWEDE NAMANG EMAIL',
+      rows: [['Agenda', 'MAGING IMPORTANTE', 'm'], ['Slides', '47', 'm'], ['Decisions', 'WALA', 'n'], ['Next step', 'ISA PANG MEETING', 'n'], ['Pandesal', 'MERON', 'y']] },
+    bubble: 'If you know, you know.', question: "Ano'ng pinaka-meaningless na meeting ninyo?" },
 };
 const C = CARDS[new URLSearchParams(location.search).get('ep') || 's01e01'];
 const frame = document.getElementById('frame');
@@ -58,6 +62,7 @@ a.place(175, 1640, 0.78); a.p.apply({ pose: 'raise-cup', expression: 'deadpan', 
 const bub = el('div', 'abs bubble', frame, C.bubble); bub.style.cssText += 'left:350px;top:1070px';
 const w = el('div', 'abs watch', frame, `Panoorin: Ep. ${C.n} "${C.title}"<small>Link sa comments · Ang Buhay ni Bruno</small>`);
 w.style.cssText += `left:356px;top:${bub.offsetTop + bub.offsetHeight + 22}px`;
+for (let f = 34; w.offsetWidth > 690 && f > 22; ) w.style.fontSize = --f + 'px';  // long titles shrink to fit
 const qn = el('div', 'abs q', frame, C.question); qn.style.cssText += `left:356px;top:${w.offsetTop + w.offsetHeight + 14}px`;
 window.__ep = { duration: 0, seek() { return true; } };
 await document.fonts.ready;

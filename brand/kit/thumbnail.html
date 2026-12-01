@@ -31,7 +31,7 @@ const q = new URLSearchParams(location.search);
 const kind = q.get('kind') || 'youtube';
 const epKey = q.get('ep') || 's01e01';
 
-// Per episode: big text lines, sticker (strike = red line through the struck word), cast with pose per format.
+// Per episode: big text lines, sticker ({pre, word, post}: red line through word; or {text}: plain), cast with pose per format.
 const EPISODES = {
   s01e01: { n: 1, big: ['HEAD OF', 'EVERYTHING'], sticker: { pre: 'BUDGET: ', word: 'MERON', post: ' WALA' },
     youtube: { big: { cx: 690, top: 46, size: 118, rot: -4 }, sticker: { cx: 690, top: 330, size: 50, rot: 3 }, ep: { left: 36, top: 30, size: 34 } },
@@ -39,6 +39,13 @@ const EPISODES = {
     cast: [
       { name: 'sir-ramos', state: { pose: 'present', expression: 'happy', mouth: 'A', look: [-0.6, 0.1] }, youtube: { x: 1100, y: 1060, k: 1.02 }, shorts: { x: 820, y: 2060, k: 1.3 } },
       { name: 'bruno', state: { pose: 'cup', expression: 'deadpan', mouth: 'X', look: [0.15, 0.05] }, youtube: { x: 250, y: 1130, k: 1.22 }, shorts: { x: 360, y: 2240, k: 1.62 } },
+    ] },
+  s01e02: { n: 2, big: ['1-HOUR', 'MEETING'], sticker: { text: 'PWEDE NAMANG EMAIL' },
+    youtube: { big: { cx: 690, top: 50, size: 128, rot: -4 }, sticker: { cx: 690, top: 300, size: 52, rot: 3 }, ep: { left: 36, top: 30, size: 34 } },
+    shorts: { big: { cx: 540, top: 470, size: 170, rot: -4 }, sticker: { cx: 540, top: 820, size: 70, rot: 3 }, ep: { left: 60, top: 70, size: 44 }, logo: { cx: 540, top: 120, w: 520 } },
+    cast: [
+      { name: 'kevin', state: { pose: 'wave', expression: 'excited', mouth: 'A', look: [-0.6, -0.1] }, youtube: { x: 1120, y: 1060, k: 1.0 }, shorts: { x: 830, y: 2020, k: 1.3 } },
+      { name: 'bruno', state: { pose: 'cup-tired', expression: 'deadpan', mouth: 'X', look: [0.15, 0.05] }, youtube: { x: 250, y: 1130, k: 1.22 }, shorts: { x: 360, y: 2240, k: 1.62 } },
     ] },
 };
 const E = EPISODES[epKey], L = E[kind];
@@ -63,7 +70,7 @@ if (kind === 'shorts') frame.insertAdjacentHTML('beforeend', `<svg class="abs" s
 
 function place(node, p) { node.style.fontSize = p.size + 'px'; node.style.top = p.top + 'px'; node.style.transform = `translateX(-50%) rotate(${p.rot || 0}deg)`; node.style.left = p.cx + 'px'; }
 const big = el('div', 'abs big', frame, E.big.join('<br>')); place(big, L.big);
-const st = el('div', 'abs sticker', frame, `${E.sticker.pre}<s>${E.sticker.word}<i class="strike"></i></s>${E.sticker.post}`); place(st, L.sticker);
+const st = el('div', 'abs sticker', frame, E.sticker.word ? `${E.sticker.pre}<s>${E.sticker.word}<i class="strike"></i></s>${E.sticker.post}` : E.sticker.text); place(st, L.sticker);
 const ep = el('div', 'abs ep', frame, `EP. ${E.n}`); ep.style.cssText += `left:${L.ep.left}px;top:${L.ep.top}px;font-size:${L.ep.size}px`;
 if (L.logo) { const lg = el('div', 'abs', frame, logoSVG({ id: 'tl' })); lg.style.cssText += `width:${L.logo.w}px;left:${L.logo.cx - L.logo.w / 2}px;top:${L.logo.top}px;filter:drop-shadow(0 10px 0 rgba(26,18,16,.35))`; }
 else { const lg = el('div', 'abs', frame, logoSVG({ id: 'tl' })); lg.style.cssText += 'width:210px;right:24px;top:18px;filter:drop-shadow(0 6px 0 rgba(26,18,16,.35))'; }
