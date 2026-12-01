@@ -11,7 +11,7 @@
       "end_sec": 3.06,
       "filename": "s01e01_scene01_line01_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene01_line01_bruno.wav",
-      "duration": 4.017
+      "duration": 3.564
     },
     {
       "id": "s01e01_scene02_line01",
@@ -23,7 +23,7 @@
       "end_sec": 7.34,
       "filename": "s01e01_scene02_line01_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene02_line01_bruno.wav",
-      "duration": 4.163
+      "duration": 2.797
     },
     {
       "id": "s01e01_scene03_line01",
@@ -35,7 +35,7 @@
       "end_sec": 9.66,
       "filename": "s01e01_scene03_line01_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene03_line01_bruno.wav",
-      "duration": 2.094
+      "duration": 1.379
     },
     {
       "id": "s01e01_scene03_line02",
@@ -47,7 +47,7 @@
       "end_sec": 13.48,
       "filename": "s01e01_scene03_line02_sir-ramos.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene03_line02_sir-ramos.wav",
-      "duration": 3.251
+      "duration": 3.409
     },
     {
       "id": "s01e01_scene03_line03",
@@ -59,7 +59,7 @@
       "end_sec": 15.61,
       "filename": "s01e01_scene03_line03_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene03_line03_bruno.wav",
-      "duration": 1.412
+      "duration": 1.225
     },
     {
       "id": "s01e01_scene03_line04",
@@ -71,7 +71,7 @@
       "end_sec": 18.07,
       "filename": "s01e01_scene03_line04_sir-ramos.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene03_line04_sir-ramos.wav",
-      "duration": 2.189
+      "duration": 1.371
     },
     {
       "id": "s01e01_scene03_line05",
@@ -83,7 +83,7 @@
       "end_sec": 23.32,
       "filename": "s01e01_scene03_line05_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene03_line05_bruno.wav",
-      "duration": 4.7
+      "duration": 4.031
     },
     {
       "id": "s01e01_scene04_line01",
@@ -95,7 +95,7 @@
       "end_sec": 26.43,
       "filename": "s01e01_scene04_line01_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene04_line01_bruno.wav",
-      "duration": 2.731
+      "duration": 2.987
     },
     {
       "id": "s01e01_scene04_line02",
@@ -107,7 +107,7 @@
       "end_sec": 28.63,
       "filename": "s01e01_scene04_line02_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene04_line02_bruno.wav",
-      "duration": 1.969
+      "duration": 1.429
     },
     {
       "id": "s01e01_scene05_line01",
@@ -119,7 +119,7 @@
       "end_sec": 32.19,
       "filename": "s01e01_scene05_line01_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene05_line01_bruno.wav",
-      "duration": 3.418
+      "duration": 2.438
     },
     {
       "id": "s01e01_scene05_line02",
@@ -131,7 +131,7 @@
       "end_sec": 36.66,
       "filename": "s01e01_scene05_line02_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene05_line02_bruno.wav",
-      "duration": 3.792
+      "duration": 3.132
     },
     {
       "id": "s01e01_scene05_line03",
@@ -143,7 +143,7 @@
       "end_sec": 38.86,
       "filename": "s01e01_scene05_line03_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene05_line03_bruno.wav",
-      "duration": 1.45
+      "duration": 1.336
     },
     {
       "id": "s01e01_scene05_line04",
@@ -155,7 +155,7 @@
       "end_sec": 42.55,
       "filename": "s01e01_scene05_line04_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene05_line04_bruno.wav",
-      "duration": 3.681
+      "duration": 3.694
     },
     {
       "id": "s01e01_scene06_line01",
@@ -167,7 +167,7 @@
       "end_sec": 47.74,
       "filename": "s01e01_scene06_line01_sir-ramos.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene06_line01_sir-ramos.wav",
-      "duration": 3.924
+      "duration": 3.328
     },
     {
       "id": "s01e01_scene06_line02",
@@ -179,7 +179,7 @@
       "end_sec": 51.3,
       "filename": "s01e01_scene06_line02_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene06_line02_bruno.wav",
-      "duration": 3.383
+      "duration": 2.705
     },
     {
       "id": "s01e01_scene06_line03",
@@ -191,7 +191,7 @@
       "end_sec": 53.82,
       "filename": "s01e01_scene06_line03_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene06_line03_bruno.wav",
-      "duration": 2.567
+      "duration": 2.607
     },
     {
       "id": "s01e01_scene07_line01",
@@ -203,7 +203,7 @@
       "end_sec": 56.73,
       "filename": "s01e01_scene07_line01_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene07_line01_bruno.wav",
-      "duration": 2.786
+      "duration": 1.744
     },
     {
       "id": "s01e01_scene07_line02",
@@ -215,7 +215,7 @@
       "end_sec": 60.88,
       "filename": "s01e01_scene07_line02_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene07_line02_bruno.wav",
-      "duration": 3.795
+      "duration": 2.702
     },
     {
       "id": "s01e01_scene08_line01",
@@ -227,7 +227,7 @@
       "end_sec": 63.01,
       "filename": "s01e01_scene08_line01_bruno.wav",
       "temp_wav": "audio/dialogue/temp/s01e01_scene08_line01_bruno.wav",
-      "duration": 1.04
+      "duration": 1.07
     }
   ]
 }
