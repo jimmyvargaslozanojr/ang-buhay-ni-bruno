@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 3,
+  "episode": 1,
+  "type": "episode",
+  "title": "Ang Bagong Project",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "ms-leng"
+  ],
+  "locations": [],
+  "arc": "New project",
+  "outro_question": "Ano'ng pinaka-corporate na project name na narinig ninyo?",
+  "status": "script",
+  "script": "script/episode-001-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, ballpen sa kamay (hindi kiniclick)",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May bagong project. Sabi ni Sir Ramos, 'Pwede na tayong mag-relax.' Tapos sinabi niya ang P-word."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Kickoff, logo, t-shirt",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Project Synergy. May kickoff. May logo. May t-shirt. Wala akong idea. Yung t-shirt, hindi kasya sa akin; kay Kevin, masyadong masikip."
+        }
+      ],
+      "sfx": "Camera click"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, confused; ipinapakita ang masikip niyang t-shirt",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, anong synergy?' Sabi ko, 'Kapag sinabi nilang synergy… sila ang magsasabi, tayo ang magtatrabaho.' Kevin: 'Eh ako, Head of Staplers?' 'Ikaw, Head of Synergy Staplers.' 'May typo ba?' 'May. Ganda pa rin.'"
+        }
+      ],
+      "sfx": "Rimshot 🥁"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, t-shirt, ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, may note sa t-shirt?' Sabi ko, 'Laging may note.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, assignment",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir: 'Bruno, ikaw ang Project Lead.' Sabi ko, 'Sir, pwede na po ba ako mag-relax?' Sabi niya, 'After the project.'"
+        }
+      ],
+      "sfx": "Sad trombone 🎺"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-lead ng project. Nag-lead lang ako ng pagod."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "P-WORD: SYNERGY 🅿️"
+    },
+    {
+      "start_sec": 8,
+      "text": "PROJECT SYNERGY 👕❓"
+    },
+    {
+      "start_sec": 18,
+      "text": "SILA ANG MAGPAPASABI 😩"
+    },
+    {
+      "start_sec": 18,
+      "text": "HEAD OF SYNERGY STAPLERS 📎😂"
+    },
+    {
+      "start_sec": 26,
+      "text": "LAGING MAY NOTE 💌"
+    },
+    {
+      "start_sec": 34,
+      "text": "AFTER THE PROJECT ♻️"
+    },
+    {
+      "start_sec": 43,
+      "text": "LEAD NG PAGOD 😩📋"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-corporate na project name na narinig ninyo? 👇 COMMENT"
+    }
+  ]
+}

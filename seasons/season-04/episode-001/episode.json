@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 4,
+  "episode": 1,
+  "type": "episode",
+  "title": "Ang Manager Meeting",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "ms-leng"
+  ],
+  "locations": [],
+  "arc": "New title, old reality",
+  "outro_question": "May meeting ba kayo na ikaw lang ang walang budget?",
+  "status": "script",
+  "script": "script/episode-001-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, meeting room, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Manager na ako. Unang manager meeting. At iisa lang ako ang walang budget."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Other managers, notebooks; Bruno, coffee",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May spreadsheet. May dashboard. May 'ownership.' Ako, may coffee."
+        }
+      ],
+      "sfx": "Camera click"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, sumilip sa door; itinaas ang stapler, ipinakita sa Bruno",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, manager ka na, bakit nandito pa rin kita?' Sabi ko, 'Kevin, manager ako ng parehong trabaho.' Kevin: 'Pwede ba 'ko ring i-manager ang stapler?' 'Kevin, ikaw ang Head niyan.' 'Eh di manager na rin ako.' 'Salamat. Manager na tayo pareho — walang budget pareho.'"
+        }
+      ],
+      "sfx": "Rimshot ×2 🥁🥁"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, note sa folder",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, may note sa folder mo.' Sabi ko, 'Laging may note.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos: \"Own the outcome\"",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Bruno, own the outcome.' Sabi ko, 'Sir, output ko, output ko pa rin. Pero ang outcome, sa inyo.' Parang utang na loob — ako ang may utang, siya ang may credit."
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nagbago ng trabaho. Nagbago lang ng pangalan ng pagod."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "MANAGER, WALANG BUDGET 💼💀"
+    },
+    {
+      "start_sec": 8,
+      "text": "SILA: DASHBOARD / AKO: ☕"
+    },
+    {
+      "start_sec": 18,
+      "text": "MANAGER NG PAREHONG TRABAHO ♻️"
+    },
+    {
+      "start_sec": 18,
+      "text": "MANAGER PAREHO, WALANG BUDGET 💀"
+    },
+    {
+      "start_sec": 26,
+      "text": "LAGING MAY NOTE 💌"
+    },
+    {
+      "start_sec": 34,
+      "text": "OUTPUT AKO, OUTCOME SIYA 😩"
+    },
+    {
+      "start_sec": 43,
+      "text": "BAGONG PANGALAN NG PAGOD 🏷️"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "May meeting ba kayo na ikaw lang ang walang budget? 👇 COMMENT"
+    }
+  ]
+}

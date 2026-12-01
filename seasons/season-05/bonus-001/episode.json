@@ -1,0 +1,226 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 5,
+  "episode": 1,
+  "type": "bonus",
+  "title": "Ang Barkada",
+  "duration": 58,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "oscar",
+    "vince",
+    "ms-leng",
+    "kevin",
+    "nanay"
+  ],
+  "locations": [],
+  "arc": "",
+  "outro_question": "Sino ang Oscar at Vince ng barkada ninyo?",
+  "status": "script",
+  "script": "script/bonus-001-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno sa branch mesa; dalawang lalaki pumasok — Oscar may chichirya, Vince may planner",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May dalawa akong kababata. Ngayon… workmates ko na rin sila."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Oscar, nakangiti, inaalok ng chichirya",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Oscar: 'Bruno! Noong bata tayo, ikaw ang nag-aayos ng baon natin. Ngayon, branch manager ka na!' Sabi ko, 'Oscar, isang mesa lang 'to.' 'Ah. Eh di table manager.'"
+        }
+      ],
+      "sfx": "Rimshot + chichirya crunch 🥁🍿"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Vince, planner, salamin, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Vince: 'Technically, branch manager ka pa rin. Based on the memo, isang mesa = isang branch.' Sabi ko, 'Salamat, Vince.' Oscar: 'Wait, may idea ako!'"
+        }
+      ],
+      "sfx": "Camera click + record scratch"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Oscar naglalagay ng signage sa mesa; natumba ang kape; nahuli ni Vince",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Naglagay si Oscar ng signage: 'BRANCH.' Natumba ang kape. Nahuli ni Vince. 'Oscar, hindi 'yon ang sinabi ng memo.' 'Akala ko…' 'Ganito palagi. Isang matalino, isang… Oscar.'"
+        }
+      ],
+      "sfx": "Crash + record scratch + rimshot"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng + Kevin pumasok; Oscar nag-joke; Vince nag-explain; Kevin na-confuse",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Pumasok si Ms. Leng at Kevin. Oscar: 'Good morning, Ma'am!' Vince: 'Oscar, Ms. Leng.' Kevin: 'Ah, may bagong team?' Sabi ko, 'Kevin, kababata ko sila.' 'Pwede ba 'ko ring maging kababata?' 'Kevin, staff ka.'"
+        }
+      ],
+      "sfx": "Rimshot + sparkle ✨"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, tipid na ngiti; Oscar at Vince sa likod, nagtatalo",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Noong bata tayo, tatlo kaming laging magkasama. Ngayon… tatlo pa rin. May kape pa."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nagka-barkada. Nagka-barkada lang ako… sa opisina."
+        }
+      ],
+      "sfx": "Soft music"
+    },
+    {
+      "scene_id": 9,
+      "name": "",
+      "location": "",
+      "start_sec": 53,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug; Oscar at Vince sumaludo sa likod",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "KABABATA → WORKMATES 🤝"
+    },
+    {
+      "start_sec": 8,
+      "text": "BRANCH = TABLE 🪑😅"
+    },
+    {
+      "start_sec": 18,
+      "text": "TECHNICALLY… 📓🧐"
+    },
+    {
+      "start_sec": 26,
+      "text": "OSCAR'S IDEA 🍿💥"
+    },
+    {
+      "start_sec": 26,
+      "text": "AKALA KO… 😅"
+    },
+    {
+      "start_sec": 34,
+      "text": "KABABATA + STAFF? 🤝📎"
+    },
+    {
+      "start_sec": 43,
+      "text": "TATLO PA RIN ☕🤝"
+    },
+    {
+      "start_sec": 50,
+      "text": "BARKADA SA OPISINA 🏢🤝"
+    },
+    {
+      "start_sec": 53,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 53,
+      "text": "Sino ang Oscar at Vince ng barkada ninyo? 👇 COMMENT"
+    }
+  ]
+}

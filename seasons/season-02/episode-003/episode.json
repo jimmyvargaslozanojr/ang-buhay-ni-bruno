@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 2,
+  "episode": 3,
+  "type": "episode",
+  "title": "Ang Note sa Ballpen",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "ms-leng",
+    "kevin",
+    "sir-ramos"
+  ],
+  "locations": [],
+  "arc": "Kilig + boundary",
+  "outro_question": "Kailan kayo huling nagsabi ng \"pwede na\"?",
+  "status": "script",
+  "script": "script/episode-003-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno binasa ang note, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May note sa ilalim ng mug: 'Huwag ka nang mag-click. Sumabi ka na lang.' Sticky note 'yon, galing sa notebook niyang binili sa Divisoria."
+        }
+      ],
+      "sfx": "Sparkle ✨"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin nakatitig; walang kape sa mug; humamoy sa mug, tapos sa mukha ni Bruno",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, ang init ng mukha mo!' Sabi ko, 'Mainit lang ang kape.' Kevin: 'Pero walang kape sa mug. Bigay 'yon ni Ms. Leng.' Sabi ko, 'Kevin, umamoy ka ba ng kape o ng katotohanan?' Kevin: 'Pareho, Bruno. Pareho.'"
+        }
+      ],
+      "sfx": "Rimshot + sparkle 🥁✨"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, ngiti, bahagyang hiya",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Sorry. Kinuha ko ballpen mo para may dahilan kang magtingin sa desk ko.' Sabi ko, 'Pwede ba 'yon araw-araw?' Sabi niya, 'Pwede.'"
+        }
+      ],
+      "sfx": "1 heart 💗"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, bagong assignment",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Bruno, may bagong role ka — Head of Clicking.' Sabi ko, 'Sir, hindi na ako nag-click.' Sabi niya, 'Eh di Head of Everything pa rin.'"
+        }
+      ],
+      "sfx": "Sad trombone 🎺"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno hawak ballpen, hindi in-click",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Pinilit kong i-click. Hindi na siya umiimik. Parang ako."
+        }
+      ],
+      "sfx": "Click SFX na hindi tumunog"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-click. Nagsabi ako. At sa pagkakataong 'to… sapat na."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "HUWAG MAG-CLICK. SUMABI KA. 💌"
+    },
+    {
+      "start_sec": 8,
+      "text": "WALANG KAPE SA MUG ☕😳"
+    },
+    {
+      "start_sec": 8,
+      "text": "AMOY KATOTOHANAN 👃💗"
+    },
+    {
+      "start_sec": 18,
+      "text": "PWDE BA ARAW-ARAW? 🥺"
+    },
+    {
+      "start_sec": 26,
+      "text": "HEAD OF EVERYTHING ♻️💀"
+    },
+    {
+      "start_sec": 34,
+      "text": "HINDI NA UMIIMIK 🖊️🤐"
+    },
+    {
+      "start_sec": 43,
+      "text": "Nagsabi AKO 🗣️💗"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Kailan kayo huling nagsabi ng 'pwede na'? 👇 COMMENT"
+    }
+  ]
+}

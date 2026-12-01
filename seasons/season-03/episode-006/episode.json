@@ -1,0 +1,205 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 3,
+  "episode": 6,
+  "type": "episode",
+  "title": "Pwede Na, Talaga",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "ms-leng",
+    "steve",
+    "chloe"
+  ],
+  "locations": [],
+  "arc": "Finale / payoff",
+  "outro_question": "Ano'ng gusto ninyong makita sa Season 4?",
+  "status": "script",
+  "script": "script/episode-006-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, folder, serious",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Tinawag ako ni Sir Ramos. 'Bruno, may increase ka. At title — Operations Manager.' Sabi ko, 'Pwede na.' May GCash notification na hindi lang 'recognition.'"
+        }
+      ],
+      "sfx": "Sparkle ✨"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, excited; hinanap ang sariling note sa bulsa, wala",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, may increase ka na!' Sabi ko, 'Oo, Kevin. May increase na ako. At may note.' Kevin: 'Pwede ba 'ko ring mag-increase?' 'Kevin, ikaw may increase na sa title.' 'Pero walang note.' 'Ah. Eh di hindi ka pa talaga.'"
+        }
+      ],
+      "sfx": "Rimshot + sparkle 🥁✨"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, coffee + note, ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Pwede na talaga?' Sabi ko, 'Oo. Pero… may note pa rin?' Sabi niya, 'Laging may note.'"
+        }
+      ],
+      "sfx": "1 heart 💗"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Steve at Chloe, may tubig",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Pwede na rin kay Steve. At kay Chloe. Kahit si Chloe, binigyan na ng tubig."
+        }
+      ],
+      "sfx": "Watering can SFX"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, ballpen, hindi kiniclick",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ko na kiniclick ang ballpen. Hindi ko na kailangan. May sagot na ako."
+        }
+      ],
+      "sfx": "Soft music"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako naghintay ng promotion. Naghintay lang ako ng araw na pwede na talaga."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "INCREASE + TITLE 🎉 / PWDE NA 😌"
+    },
+    {
+      "start_sec": 8,
+      "text": "MAY INCREASE. MAY NOTE. 💌"
+    },
+    {
+      "start_sec": 8,
+      "text": "WALANG NOTE, HINDI TALAGA 😅"
+    },
+    {
+      "start_sec": 18,
+      "text": "LAGING MAY NOTE 💌☕"
+    },
+    {
+      "start_sec": 26,
+      "text": "PWDE NA RIN KAY CHLOE 🌿💧"
+    },
+    {
+      "start_sec": 34,
+      "text": "HINDI NA KAILANGAN 🖊️😌"
+    },
+    {
+      "start_sec": 43,
+      "text": "PWDE NA TALAGA 💗☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng gusto ninyong makita sa Season 4? 👇 COMMENT"
+    }
+  ]
+}

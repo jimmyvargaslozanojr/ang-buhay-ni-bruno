@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 2,
+  "episode": 4,
+  "type": "episode",
+  "title": "Too Much Workload",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "kevin",
+    "ms-leng",
+    "nanay"
+  ],
+  "locations": [],
+  "arc": "Workload overload",
+  "outro_question": "Ilang role mo sa trabaho ngayon?",
+  "status": "script",
+  "script": "script/episode-004-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, pile of tasks, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ni Sir Ramos, 'May dagdag lang.' Yung 'dagdag'… apat na role, dalawang deadline, at isang plant."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno points to titles on desk",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako na pala ang Head of Everything, Assistant ng Morale, Plant Caretaker, at Acting Manager of Missing Items. Mga titulong hindi kasya sa business card."
+        }
+      ],
+      "sfx": "Camera click ×4"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, impressed; binasa ang business card ni Bruno, walang kasya",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, ang dami mong title!' Sabi ko, 'Kevin, wala akong increase. Pero maraming recognition.' Kevin: 'Pwede ba 'ko ring maging Head of Titles?' 'Kevin, ikaw na Head of Staplers.' 'Pwede pareho?' 'Pwede ka ring umuwi na.'"
+        }
+      ],
+      "sfx": "Rimshot 🥁"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, coffee in hand",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, kumain ka na?' Sabi ko, 'Mainit lang ang kape.' Sabi niya, 'Hindi 'yon pagkain, Bruno.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Phone buzz — Nanay",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May text si Nanay: 'Anak, ilang trabaho mo na?' Sabi ko, 'Apat, Nanay.' Sabi niya, 'Bakit hindi ka pa umuwi?'"
+        }
+      ],
+      "sfx": "Notification ping"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako overloaded. Over-titled lang ako. Walang kasamang over-pay."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "DAGDAG LANG 😩📚"
+    },
+    {
+      "start_sec": 8,
+      "text": "4 TITLES, 0 INCREASE 💀"
+    },
+    {
+      "start_sec": 18,
+      "text": "RECOGNITION: MARAMI 💿"
+    },
+    {
+      "start_sec": 18,
+      "text": "HEAD OF PAREHO 📎😅"
+    },
+    {
+      "start_sec": 26,
+      "text": "HINDI 'YON PAGKAIN 🍱"
+    },
+    {
+      "start_sec": 34,
+      "text": "BAKIT HINDI KA PA UMUWI? 📱"
+    },
+    {
+      "start_sec": 43,
+      "text": "OVER-TITLED, UNDER-PAID 📉"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ilang role mo sa trabaho ngayon? 👇 COMMENT"
+    }
+  ]
+}

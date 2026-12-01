@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 2,
+  "type": "episode",
+  "title": "Ang Meeting na Pwede Namang Email",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "steve"
+  ],
+  "locations": [],
+  "arc": "Work / office absurdity",
+  "outro_question": "Ano'ng pinaka-meaningless na meeting ninyo?",
+  "status": "script",
+  "script": "script/episode-002-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps sa cup + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, phone in hand, reaction shot",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May 'quick meeting' daw. Sabi ni Sir Ramos, 'important.' Eh ang agenda… 'maging importante.'"
+        }
+      ],
+      "sfx": "Light comedic sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Desk, calendar notification pop-up",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Nikita ko ang invite: 'Alignment Meeting – 1 hour.' Sabi ko kay Kevin, 'Ano'ng a-alignin?' Sabi niya, 'Hindi ko alam. Pero may powerpoint.'"
+        }
+      ],
+      "sfx": "Notification ping"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Meeting room, 10 slides, lahat nodding",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Isang oras kaming nag-'alignment.' May slide about slides. May discussion about the discussion. Si Sir Ramos, sabi niya, 'Let's circle back.' I mean, para saan pa ang bilog? May pandesal pa sa mesa — hindi nakakabusog, pero nakakapag-meeting."
+        }
+      ],
+      "sfx": "Soft meeting murmur"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 28,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno tiningnan ang orasan; Kevin may hawak na stapler",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Pagkatapos ng isang oras, sabi ni Sir, 'Bruno, i-send mo na lang pala sa email 'yung summary.' Sabi ko, 'Sir… yan po ang sinabi ko kanina. Bago mag-meeting.'"
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 38,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin dahan-dahang nagtaas ng kamay, tumayo, umangkas ng upuan; Bruno dahan-dahang ibinaba ang sariling kamay",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Tahimik buong room. Si Kevin, nagtaas ng kamay — tumayo pa, umangkas ng upuan. 'Sir, pwede ba ring i-email ang nods namin?' Sabi ko, 'Kevin, umupo ka bago ka ma-email.'"
+        }
+      ],
+      "sfx": "Chair squeak + rimshot 🥁"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 45,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kaya bukas, kapag may meeting, tanong ko muna: 'Pwede bang email na lang, Sir? Hindi na po ako nag-a-align.'"
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno itinaas ang cup, tipid na ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "AGENDA: MAGING IMPORTANTE 📋"
+    },
+    {
+      "start_sec": 8,
+      "text": "ALIGNMENT MEETING – 1 HR ⏰"
+    },
+    {
+      "start_sec": 18,
+      "text": "SLIDE ABOUT SLIDES 🔄"
+    },
+    {
+      "start_sec": 28,
+      "text": "YAN PO ANG SINABI KO KANINA 💀"
+    },
+    {
+      "start_sec": 38,
+      "text": "EMAIL THE NODS 🙆‍♂️📧"
+    },
+    {
+      "start_sec": 38,
+      "text": "UMOUPA KA, KEVIN 🪑"
+    },
+    {
+      "start_sec": 45,
+      "text": "HINDI NA AKO NAG-A-ALIGN 🙅‍♂️"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-meaningless na meeting ninyo? 👇 COMMENT"
+    }
+  ]
+}

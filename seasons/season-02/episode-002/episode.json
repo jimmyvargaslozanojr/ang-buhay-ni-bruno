@@ -1,0 +1,204 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 2,
+  "episode": 2,
+  "type": "episode",
+  "title": "Ang Nawawalang Ballpen",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "kevin",
+    "sir-ramos",
+    "ms-leng",
+    "steve"
+  ],
+  "locations": [],
+  "arc": "Ballpen mystery",
+  "outro_question": "Sino ang unang hinihinala mo kapag may nawawala sa opisina?",
+  "status": "script",
+  "script": "script/episode-002-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, empty pen holder, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Nawala ang ballpen ko. May hinala ako kay Kevin. Kay Steve. At sa sarili ko."
+        }
+      ],
+      "sfx": "Light mystery sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno demonstre ng click",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kiniklick ko 'yan tuwing may meeting. 47 clicks kahapon. Ngayon… zero. Yung ballpen, binili ko sa sari-sari store, P10. May takip na hindi na kasya."
+        }
+      ],
+      "sfx": "Click SFX ×3, then silence"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin may hawak na staple remover; may stapler pa sa bulsa",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, hindi ko 'yan kinuha. Pero may hawak akong staple remover.' Sabi ko, 'Kevin, 'yan nga ang problema.' Kevin: 'Pero hindi ko 'yan ginamit.' 'Eh bakit may stapler ka pa sa bulsa?' 'Reserve, Bruno. Reserve.'"
+        }
+      ],
+      "sfx": "Rimshot + click 🥁🖊️"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, file, ballpen sa dibdib",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Bruno, nandito ba 'to? Ginamit ko para pumirma ng Recognition.' Sabi ko, 'Sir, hindi ko na kailangan ng recognition.'"
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, mug, tipid na ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, nasa desk mo 'yan. Naiwan sa ilalim ng mug.' Sabi ko, 'Yung mug na bigay mo?' Sabi niya, 'Oo. At may note sa ilalim.'"
+        }
+      ],
+      "sfx": "Sparkle ✨"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nawalan ng ballpen. Nawalan lang ako ng atensyon."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "BALLPEN: NAWALA 🖊️❓"
+    },
+    {
+      "start_sec": 8,
+      "text": "47 CLICKS → 0 🖊️"
+    },
+    {
+      "start_sec": 18,
+      "text": "HINDI KO KINUHA… 📎😅"
+    },
+    {
+      "start_sec": 18,
+      "text": "RESERVE ANG STAPLER 📎💀"
+    },
+    {
+      "start_sec": 26,
+      "text": "GINAMIT SA RECOGNITION 💿"
+    },
+    {
+      "start_sec": 34,
+      "text": "MAY NOTE SA ILALIM 💌"
+    },
+    {
+      "start_sec": 43,
+      "text": "NAWALA ANG ATENSYON 👀"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Sino ang unang hinihinala mo kapag may nawawala sa opisina? 👇 COMMENT"
+    }
+  ]
+}

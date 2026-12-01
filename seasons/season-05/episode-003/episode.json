@@ -1,0 +1,204 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 5,
+  "episode": 3,
+  "type": "episode",
+  "title": "Grand Opening",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "kevin",
+    "ms-leng",
+    "sir-ramos",
+    "steve"
+  ],
+  "locations": [],
+  "arc": "Ceremony",
+  "outro_question": "Ano'ng pinaka-barat na grand opening ninyo?",
+  "status": "script",
+  "script": "script/episode-003-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, ribbon, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Grand opening daw. May ribbon. May tape. Wala akong gunting. May tarpaulin naman — may typo ulit: 'GRAND OPINING.'"
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, stapler, cut ang ribbon; hindi naputol — tinahi ang ribbon",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, gamitin ang stapler.' Sabi ko, 'Kevin, pang-cut 'yan?' Sabi niya, 'Pwede. Gunting ang peg, stapler ang gamit.' Nag KA-CHUNK. Hindi naputol. Kevin: 'Bruno, tinahi niya ang ribbon.' Sabi ko, 'Kevin, may bagong ribbon tayo.'"
+        }
+      ],
+      "sfx": "KA-CHUNK + fabric tear + rimshot 📎🥁"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, note, ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Congrats. May ikalawang note para sa bukas.' Sabi ko, 'Laging may note.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Steve, tubig, \"cut\" sa ribbon",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Si Steve, may tubig. Pwede pala siyang mag-cut gamit ang… tubig. Hindi na nga lang namin pinilit."
+        }
+      ],
+      "sfx": "Watering can SFX"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, speech",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Opening lang 'yan. Bukas, full operations.' Sabi ko, 'Pwede na.' Sabi niya, 'Alam ko. Sabi mo na.'"
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-grand opening. Grand lang ang pagod, opening lang ang mesa."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "RIBBON ✅ GUNTING ❌"
+    },
+    {
+      "start_sec": 8,
+      "text": "STAPLER BILANG GUNTING 📎✂️"
+    },
+    {
+      "start_sec": 8,
+      "text": "TINAHI ANG RIBBON 🧵😩"
+    },
+    {
+      "start_sec": 18,
+      "text": "NOTE PARA SA BUKAS 💌"
+    },
+    {
+      "start_sec": 26,
+      "text": "STEVE: MAY TUBIG 💧"
+    },
+    {
+      "start_sec": 34,
+      "text": "BUKAS, FULL OPS 😩"
+    },
+    {
+      "start_sec": 43,
+      "text": "GRAND LANG ANG PAGOD 🪑😩"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-barat na grand opening ninyo? 👇 COMMENT"
+    }
+  ]
+}

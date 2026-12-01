@@ -1,30 +1,41 @@
-# ANG BUHAY NI BRUNO — Content Folder
+# Ang Buhay ni Bruno
 
-Index ng lahat ng files para sa series.
+Tagalog-first na office comedy tungkol kay Bruno, 32, single, 9-to-5, at laging may kape. Para sa lahat ng Pinoy employee na "promoted" nang walang increase.
+
+- **Format:** 9:16, 1080×1920, 30 fps · 30–60 sec
+- **Language:** Tagalog-first
+- **Platforms:** see `../../PLATFORMS.md`
+
+Project slug: `ang-buhay-ni-bruno`. The folders are the same as in `projects/pipz-the-frog/` (from `projects/_template/`):
+
+```
+characters/      CHARACTER-BIBLE.md + one folder per character (<name>/character-reference.md, later <name>/puppet/)
+seasons/         season-NN/README.md + episode-NNN/ and bonus-NNN/, each with episode.json, script/, storyboard/,
+                 audio/, subtitles/, animation/, renders/, exports/
+brand/           captions-hashtags.md (channel text); kit/ for the code that makes banners, intro and outro
+styles/          shot-prop-checklist.md (shot list, props, SFX, editing rules)
+tools/           one-off scripts for this series only
+PUBLISHING-LOG.md
+```
+
+Each `episode.json` was generated from the episode's cue sheet in `script/`. The script is still the source of truth: dialogue is listed under `bruno` (he narrates and quotes the others), and `location`, `camera` and scene names are still empty.
+
+---
+
+## Index
 
 | File | Laman |
 |---|---|
-| [`CHARACTER.md`](CHARACTER.md) | Character & continuity bible — **basahin muna bago magsulat** |
-| [`Characters/README.md`](Characters/README.md) | **Character folder** — individual dossiers + relationship map |
-| [`Episodes/Ep01_Ang_Promotion.md`](Episodes/Ep01_Ang_Promotion.md) | Pilot: "Head of Everything" na walang budget |
-| [`Episodes/Ep02_Ang_Meeting.md`](Episodes/Ep02_Ang_Meeting.md) | 1-oras na meeting para sa 1-line update |
-| [`Episodes/Ep03_Ang_Kape.md`](Episodes/Ep03_Ang_Kape.md) | Kilig debut: ang kape na hindi ko in-order |
-| [`Episodes/Ep04_Ang_Manager.md`](Episodes/Ep04_Ang_Manager.md) | Si Steve ang bagong manager; si Bruno, assistant ng morale |
-| [`Episodes/Ep05_Ang_Baon.md`](Episodes/Ep05_Ang_Baon.md) | Extra ulam mula kay Ms. Leng; text si Nanay |
-| [`Episodes/Ep06_Overtime_Weekend.md`](Episodes/Ep06_Overtime_Weekend.md) | "One more thing lang" = limang oras |
-| [`Episodes/Ep07_Boss_Day_Off.md`](Episodes/Ep07_Boss_Day_Off.md) | Wala si Sir, pero may "urgent" joke |
-| [`Episodes/Ep08_Salary_Day.md`](Episodes/Ep08_Salary_Day.md) | 5:01 PM, GCash na; kape lang ang natitira |
-| [`Episodes/Ep09_Ang_Christmas_Party.md`](Episodes/Ep09_Ang_Christmas_Party.md) | P50 Secret Santa + note na may pangalan |
-| [`Episodes/Ep10_Ang_Evaluation.md`](Episodes/Ep10_Ang_Evaluation.md) | Finale: "Please don't leave" sa file ni Bruno |
-| [`Episodes/Bonus_Bruno_Reacts.md`](Episodes/Bonus_Bruno_Reacts.md) | Reusable template: Bruno replies sa comments |
-| [`Episodes/Bonus_Pulitika_Sa_Pantry.md`](Episodes/Bonus_Pulitika_Sa_Pantry.md) | Light, non-partisan na usapang pulitika sa pantry |
-| [`Season5/Episodes/S5B01_Ang_Barkada.md`](Season5/Episodes/S5B01_Ang_Barkada.md) | **Special:** debut nina Oscar at Vince — kababata + workmates ni Bruno |
-| [`Season2/README.md`](Season2/README.md) | **Season 2 index** — Team Building · Ballpen · Workload · "Pwede na" |
-| [`Season3/README.md`](Season3/README.md) | **Season 3 index** — Bagong Project · Kevin · Halaman · Nanay · Increase |
-| [`Production/Shot_Prop_Checklist.md`](Production/Shot_Prop_Checklist.md) | Shot list, props, SFX, at editing rules |
-| [`Production/Captions_Hashtags.md`](Production/Captions_Hashtags.md) | Captions + hashtags para sa lahat ng episode |
-| [`Season4/README.md`](Season4/README.md) | **Season 4 index** — Manager · Report · Coffee · Nanay · Kevin · Unang Taon |
-| [`Season5/README.md`](Season5/README.md) | **Season 5 index** — Branch · Team · Opening · Customer · Audit · Finale |
+| [`characters/CHARACTER-BIBLE.md`](characters/CHARACTER-BIBLE.md) | Character & continuity bible — **basahin muna bago magsulat** |
+| [`characters/README.md`](characters/README.md) | **Character folder** — individual dossiers + relationship map |
+| [`seasons/season-01/README.md`](seasons/season-01/README.md) | **Season 1 index** — Promotion · Meeting · Kape · Christmas Party · Evaluation + 2 bonus |
+| [`seasons/season-02/README.md`](seasons/season-02/README.md) | **Season 2 index** — Team Building · Ballpen · Workload · "Pwede na" |
+| [`seasons/season-03/README.md`](seasons/season-03/README.md) | **Season 3 index** — Bagong Project · Kevin · Halaman · Nanay · Increase |
+| [`seasons/season-04/README.md`](seasons/season-04/README.md) | **Season 4 index** — Manager · Report · Coffee · Nanay · Kevin · Unang Taon |
+| [`seasons/season-05/README.md`](seasons/season-05/README.md) | **Season 5 index** — Branch · Team · Opening · Customer · Audit · Finale + Ang Barkada |
+| [`styles/shot-prop-checklist.md`](styles/shot-prop-checklist.md) | Shot list, props, SFX, at editing rules |
+| [`brand/captions-hashtags.md`](brand/captions-hashtags.md) | Captions + hashtags para sa lahat ng episode |
+| [`PUBLISHING-LOG.md`](PUBLISHING-LOG.md) | Petsa, link at views ng bawat upload |
 
 ---
 
@@ -36,7 +47,7 @@ Index ng lahat ng files para sa series.
 - **Fixed outro (huling 5 sec):** *"If you know, you know."*
 - **Kilig:** wholesome lang, hindi creepy.
 - **Barkada:** **Oscar** (funny, slight dumb, may chichirya) + **Vince** (smart, may memo) — kababata at workmates ni Bruno, sumali sa branch team.
-- **Pulitika:** light at **non-partisan** lang — walang tunay na pangalan, walang partido; ang joke ay ang election season, hindi ang tao. Tingnan ang §17 ng `CHARACTER.md`.
+- **Pulitika:** light at **non-partisan** lang — walang tunay na pangalan, walang partido; ang joke ay ang election season, hindi ang tao. Tingnan ang §17 ng `characters/CHARACTER-BIBLE.md`.
 
 ## Compilation idea
 Pagsamahin ang Ep. 1–10 sa isang ~10-minutong *"Bruno: Ang Unang Linggo."* Tapos i-tease ang Bonus episode sa dulo.

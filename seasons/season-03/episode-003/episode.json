@@ -1,0 +1,204 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 3,
+  "episode": 3,
+  "type": "episode",
+  "title": "Ang Bagong Halaman",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "ms-leng",
+    "steve",
+    "chloe"
+  ],
+  "locations": [],
+  "arc": "Plant politics",
+  "outro_question": "May office plant ba kayo? Ano ang pangalan?",
+  "status": "script",
+  "script": "script/episode-003-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, bagong halaman sa tabi ni Steve",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May bagong halaman sa opisina. Chloe. Manager daw. Si Steve, nagselos. Chloe, binili sa Divisoria, P50; si Steve, galing sa office giveaway."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, watering can; itinaas ni Bruno ang sariling cup, tinaboy sa tabi ni Steve",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ni Sir Ramos, 'Dalawang halaman na. Doubled ang budget.' Sabi ko, 'Sir, may increase na pala?' Sabi niya, 'Sa tubig.' Sabi ko, 'Pwede ba 'yung increase, sa akin?' Sabi niya, 'Ikaw hindi low-maintenance.'"
+        }
+      ],
+      "sfx": "Watering can + rimshot 💧🥁"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, alin ang mas gusto mo?' Sabi ko, 'Yung may note.' Laging may note."
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Chloe nalalaylay; Steve maganda pa rin",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Isang linggo, nalalaylay si Chloe. Si Steve, tuloy ang ganda. Low-maintenance daw siya."
+        }
+      ],
+      "sfx": "Rimshot 🥁"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno hawak ballpen, hindi kiniclick",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ko, 'Pwede na si Steve.' Hindi siya nag-click. Hindi siya nagreklamo. Tulad ko."
+        }
+      ],
+      "sfx": "Soft music"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-compete sa halaman. Nag-compete lang ako sa budget ng tubig."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "CHLOE: MANAGER 🌿 / STEVE: 😒"
+    },
+    {
+      "start_sec": 8,
+      "text": "INCREASE SA TUBIG LANG 💧"
+    },
+    {
+      "start_sec": 8,
+      "text": "HINDI KA LOW-MAINTENANCE 😩🌱"
+    },
+    {
+      "start_sec": 18,
+      "text": "YUNG MAY NOTE 💌🌿"
+    },
+    {
+      "start_sec": 26,
+      "text": "LOW-MAINTENANCE = STEVE 🌱"
+    },
+    {
+      "start_sec": 34,
+      "text": "TULAD KO 🖊️🤐"
+    },
+    {
+      "start_sec": 43,
+      "text": "BUDGET NG TUBIG 💧😩"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "May office plant ba kayo? Ano ang pangalan? 👇 COMMENT"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 4,
+  "episode": 6,
+  "type": "episode",
+  "title": "Ang Unang Taon",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "nanay",
+    "ms-leng",
+    "steve",
+    "chloe"
+  ],
+  "locations": [],
+  "arc": "Finale / recap",
+  "outro_question": "Ano'ng gusto ninyong makita sa Season 5?",
+  "status": "script",
+  "script": "script/episode-006-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, wall of memories, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Isang taon na pala. Head of Everything. Assistant ng Morale. Plant Caretaker. Operations Manager."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Quick flash cuts: meeting, ballpen, mug, baon",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May meeting na pwede namang email. May ballpen na nawala. May mug na may note. May baon mula kay Nanay."
+        }
+      ],
+      "sfx": "Rapid whoosh SFX"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, Steve, Chloe; ipinakita ni Kevin ang iisang cup ni Bruno",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Si Kevin, Head of Staplers na. Si Steve at Chloe, may tubig na. Ako… may kape pa. Kevin: 'Bruno, isang taon na, iisa pa rin ang cup mo?' 'Oo, Kevin. Pero iba-iba ang note.' 'Ah. Eh di hindi ka na nag-iisa.'"
+        }
+      ],
+      "sfx": "Rimshot + sparkle 🥁✨"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Nanay + Ms. Leng, magkatabi",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Nanay: 'Kumain ka.' Ms. Leng: 'Laging may note.' Sabi ko, 'Pwede na.' Dalawang utos, iisang 'po' — iba ang pag-aalaga, iisang Bruno."
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, folder",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Bruno, may bagong branch.' Sabi ko, 'Sir… pwede na.' Sabi niya, 'Alam ko. Kaya ikaw ang mag-a-open.'"
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, tipid na ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nagbago ng buhay. Nagbago lang ang dami ng kape ko."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "4 TITLES, 1 TAON 📋"
+    },
+    {
+      "start_sec": 8,
+      "text": "FLASHBACK ♻️📎💌🍱"
+    },
+    {
+      "start_sec": 18,
+      "text": "LAHAT MAY TITLES ☕🌱📎"
+    },
+    {
+      "start_sec": 18,
+      "text": "HINDI NA NAG-IISA 💌😌"
+    },
+    {
+      "start_sec": 26,
+      "text": "KUMAIN + NOTE = PWDE NA 💌🍱"
+    },
+    {
+      "start_sec": 34,
+      "text": "BAGONG BRANCH 🏢👀"
+    },
+    {
+      "start_sec": 43,
+      "text": "ISANG TAON, ISANG CUP ☕😌"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng gusto ninyong makita sa Season 5? 👇 COMMENT"
+    }
+  ]
+}

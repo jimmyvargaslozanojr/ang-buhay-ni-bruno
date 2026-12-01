@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 7,
+  "type": "episode",
+  "title": "Boss Day Off",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "kevin",
+    "ms-leng",
+    "sir-ramos"
+  ],
+  "locations": [],
+  "arc": "Work / absurdity",
+  "outro_question": "Ano'ng ginawa ninyo nang wala ang boss ninyo?",
+  "status": "script",
+  "script": "script/episode-007-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps sa cup + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, empty office, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Wala si Sir Ramos. Sa sobrang tahimik, narinig ko ang sarili kong utak."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin leaning in, bumulong pero narinig pa rin; Bruno itinaas ang kamay para i-mute",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Pwede ba tayong mag-ingay?' Sabi ko, 'Hintayin muna natin ang utak ko.' Bumulong si Kevin. Narinig pa rin. 'Sir, even my whisper has a meeting.' Sabi ko, 'Kevin, i-mute mo ang sarili mo.'"
+        }
+      ],
+      "sfx": "Mic-mute SFX + rimshot 🥁"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, coffee in hand",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'May meeting pa rin ba?' Sabi ko, 'Wala. Pero may urgent email from Sir. May group chat din — tahimik, parang nanonood lang sa akin."
+        }
+      ],
+      "sfx": "Notification ping"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Phone speaker — voice note ni Sir Ramos",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Voice note ni Sir: 'Bruno, i-forward mo sa Kevin. Then kay Ms. Leng. Then sa sarili mo.'"
+        }
+      ],
+      "sfx": "Voice note static"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin binuksan ang email; mukhang joke",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Binuksan ni Kevin. Joke lang pala. Sabi niya, 'Sir, joke lang 'yan.' Sabi ko, 'Pero ang label… urgent.'"
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kapag wala ang boss, hindi ako nagre-relax. Nag-a-assume lang ako ng emergency."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno itinaas ang cup, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "TAHIMIK ANG OFFICE 🤫"
+    },
+    {
+      "start_sec": 8,
+      "text": "HINTAYIN ANG UTAKO 🧠"
+    },
+    {
+      "start_sec": 8,
+      "text": "I-MUTE ANG SARILI 🔇😅"
+    },
+    {
+      "start_sec": 18,
+      "text": "URGENT 📧 (FROM WALA)"
+    },
+    {
+      "start_sec": 26,
+      "text": "FORWARD → FORWARD → FORWARD 🔁"
+    },
+    {
+      "start_sec": 34,
+      "text": "LABEL: URGENT. LAMAN: JOKE 😩"
+    },
+    {
+      "start_sec": 43,
+      "text": "NAG-A-ASSUME NG EMERGENCY 🚨"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng ginawa ninyo nang wala ang boss ninyo? 👇 COMMENT"
+    }
+  ]
+}

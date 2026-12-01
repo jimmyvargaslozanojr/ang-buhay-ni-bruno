@@ -1,0 +1,250 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 9,
+  "type": "episode",
+  "title": "Ang Christmas Party",
+  "duration": 58,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "ms-leng",
+    "kevin",
+    "sir-ramos",
+    "steve"
+  ],
+  "locations": [],
+  "arc": "Kilig / season",
+  "outro_question": "Ano'ng pinaka-barat na Secret Santa ninyo?",
+  "status": "script",
+  "script": "script/episode-009-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps sa cup + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, Christmas decors, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Secret Santa daw. Budget: P50. Sabi ni Sir Ramos, 'Pwede pang mag-increase ang attachment.' May parol pa sa harap, gawa sa papel ni Kevin."
+        }
+      ],
+      "sfx": "Light jingle 🎄"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno nagbabalot: coffee sachet + note",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Nahuli ko si Ms. Leng. Coffee sachet + sticky note ang balot ko. Sabi ni Kevin, 'P50 ka nag-wrap?' Sabi ko, 'May note pa.'"
+        }
+      ],
+      "sfx": "Wrapping paper SFX"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 16,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng nag-abot ng mug kay Bruno",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng naman, nagbigay ng mug na may 'Head of Everything.' Note: 'Pwede ka na ngayong sumabi ng pwede na.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 24,
+      "duration_sec": 6,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin nakatitig kay Bruno",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, ang init ng mukha mo!' Sabi ko, 'Mainit lang ang kape.' Kevin: 'Pero ang mug, hindi kape.'"
+        }
+      ],
+      "sfx": "Rimshot 🥁"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 30,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "FORCE INTERMISSION NUMBER — Bruno awkward dance, coffee cup ang prop; nalikot ang lanyard sa leeg; Kevin nagre-record; Ms. Leng pumapalakpak",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May 'force intermission number.' Sabi ni Sir Ramos, 'Bruno, sayaw ka.' Sabi ko, 'Sir, hindi ako dancer.' Sabi niya, 'Pwede na. Lanyard lang ang galaw.' Ginawa ko — nalikot ang lanyard sa leeg ko. Kevin: 'Sir, may sequel po ba?'"
+        }
+      ],
+      "sfx": "Upbeat dance beat + lanyard snap + phone recording 🎵📱"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 40,
+      "duration_sec": 4,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, hingal, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako sumayaw. Nag-intermission lang ako nang sapilitan."
+        }
+      ],
+      "sfx": "Rimshot 🥁"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 44,
+      "duration_sec": 6,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos nag-anounce; Steve may tubig",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Best Gift award? Si Steve. Binigyan lang ng tubig. Sabi ni Sir, 'He's more than that.'"
+        }
+      ],
+      "sfx": "Applause sting"
+    },
+    {
+      "scene_id": 9,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, tipid na ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-receive ng regalo. Nag-receive ako ng note na may pangalan."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 10,
+      "name": "",
+      "location": "",
+      "start_sec": 53,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno itinaas ang cup, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "BUDGET: P50 🎁"
+    },
+    {
+      "start_sec": 8,
+      "text": "P50 + NOTE 💌☕"
+    },
+    {
+      "start_sec": 16,
+      "text": "PWDE NA → PWDE NA 😳💗"
+    },
+    {
+      "start_sec": 24,
+      "text": "MAINIT LANG ANG KAPE ☕😳"
+    },
+    {
+      "start_sec": 30,
+      "text": "FORCE INTERMISSION 💃☕"
+    },
+    {
+      "start_sec": 30,
+      "text": "LANYARD LANG ANG GALAW 🪪"
+    },
+    {
+      "start_sec": 30,
+      "text": "MAY SEQUEL PA? 😩💃"
+    },
+    {
+      "start_sec": 40,
+      "text": "SAPILITANG INTERMISSION 😩💃"
+    },
+    {
+      "start_sec": 44,
+      "text": "BEST GIFT: 🌱💧"
+    },
+    {
+      "start_sec": 50,
+      "text": "NOTE NA MAY PANGALAN 💌"
+    },
+    {
+      "start_sec": 53,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 53,
+      "text": "Ano'ng pinaka-barat na Secret Santa ninyo? 👇 COMMENT"
+    }
+  ]
+}

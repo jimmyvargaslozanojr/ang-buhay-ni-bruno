@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 6,
+  "type": "episode",
+  "title": "O.T. Weekend",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "nanay"
+  ],
+  "locations": [],
+  "arc": "Work / unpaid overtime",
+  "outro_question": "Ilang oras ang pinakamahabang O.T. ninyo?",
+  "status": "script",
+  "script": "script/episode-006-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps sa cup + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, sabado, nasa opisina",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ni Sir Ramos, 'one more thing lang.' Yung 'lang' niya… limang oras."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos (voice), Bruno at desk",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabado. Sabi niya, 'Due Monday.' Sabi ko, 'Sir, Sabado na.' Sabi niya, 'Monday pa.'"
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin may hawak na stapler, nakaupo rin; nag-click nang walang papel",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, bakit nandito ka?' Sabi ko, 'Same reason. One more thing lang din.' Nag-click si Kevin ng stapler — walang papel. 'Ano'ng istinaplado mo?' 'Ang oras ko, Bruno. Wala nang laman.'"
+        }
+      ],
+      "sfx": "KA-CHUNK sa wala + rimshot 🥁"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Phone buzz — Nanay",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May text si Nanay: 'Anak, weekend na. Umuwi ka na.' Sabi ko, 'Hintay, Nanay. One more thing lang.' Sabi niya, 'Yung \"lang\" mo, apat na beses na. At kahit umuwi ka, may ulam pa sa ref.'"
+        }
+      ],
+      "sfx": "Notification ping"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, Bruno pagod na pagod",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "After limang oras, sabi ni Sir, 'Salamat! Pwede ka nang umuwi.' Sabi ko, 'May O.T. pay po?' Sabi niya, 'May recognition.'"
+        }
+      ],
+      "sfx": "Sad trombone 🎺"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi nga ni Nanay, pinakamahabang salita sa Pilipino ang 'lang.' Totoo. 'Lang' = limang oras."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno itinaas ang cup, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "ONE MORE THING LANG ⏳"
+    },
+    {
+      "start_sec": 8,
+      "text": "SABADO → MONDAY 🔁"
+    },
+    {
+      "start_sec": 18,
+      "text": "ONE MORE THING LANG DIN 📎"
+    },
+    {
+      "start_sec": 18,
+      "text": "STAPLED ANG WALA 📎💀"
+    },
+    {
+      "start_sec": 26,
+      "text": "'LANG' ×4 📱💀"
+    },
+    {
+      "start_sec": 34,
+      "text": "O.T. PAY → RECOGNITION 💿"
+    },
+    {
+      "start_sec": 43,
+      "text": "'LANG' = 5 ORAS ⏰😩"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ilang oras ang pinakamahabang O.T. ninyo? 👇 COMMENT"
+    }
+  ]
+}

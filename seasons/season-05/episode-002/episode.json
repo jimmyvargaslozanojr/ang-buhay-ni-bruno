@@ -1,0 +1,209 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 5,
+  "episode": 2,
+  "type": "episode",
+  "title": "Ang Team",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "kevin",
+    "ms-leng",
+    "steve",
+    "chloe",
+    "sir-ramos"
+  ],
+  "locations": [],
+  "arc": "Team building, take 2",
+  "outro_question": "Sino ang pinaka-absurdong teammate ninyo?",
+  "status": "script",
+  "script": "script/episode-002-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, org chart, deadpan; dalawang bagong pangalan sa chart — Oscar at Vince",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May org chart na ang branch. Ako sa gitna. Ang iba… nasa labas. May 'Ate' at 'Kuya' pa sa labels — kahit si Steve, 'Kuya Steve.' At ngayon, kasama na ang dalawang kababata ko."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin may stapler; Steve at Chloe sa tabi; Oscar may chichirya, Vince may planner",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin — Head of Staplers, part-time. Steve at Chloe — full-time may tubig. Oscar — full-time may chichirya. Vince — full-time may memo. Ako — full-time may kape."
+        }
+      ],
+      "sfx": "Camera click"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, proud; hinawakan ang cup ni Bruno, itatabla sanang i-staple",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, hawak ko na ang stapler AT ang agenda.' Sabi ko, 'Kevin, yun na pala ang promotion.' Kevin: 'Pwede ba 'ko ring hawakan ang coffee?' Sabi ko, 'Kevin, baka ma-staple mo.' Sabi niya, 'Hintay. Itatabla ko muna.'"
+        }
+      ],
+      "sfx": "KA-CHUNK + rimshot 📎🥁"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, note",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Pwede mo 'ko i-delegate ang kape?' Sabi ko, 'Laging may note.' Note: 'Ako na bahala sa'yo.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, announcement",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Ms. Leng is now your Assistant.' Sabi ko, 'Pwede na.' Sabi ni Ms. Leng, 'Pero may note pa rin.'"
+        }
+      ],
+      "sfx": "Soft music"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-build ng team. Nag-build lang ako ng dahilan para may note araw-araw."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "ORG CHART 🧩😩"
+    },
+    {
+      "start_sec": 3,
+      "text": "ORG CHART + 2 KABABATA 🧩🤝"
+    },
+    {
+      "start_sec": 8,
+      "text": "KEVIN 📎 / STEVE 🌱 / CHLOE 🌿 / OSCAR 🍿 / VINCE 📓 / AKO ☕"
+    },
+    {
+      "start_sec": 18,
+      "text": "STAPLER + AGENDA 📎📋"
+    },
+    {
+      "start_sec": 18,
+      "text": "ITATABLA ANG KAPE ☕📎😅"
+    },
+    {
+      "start_sec": 26,
+      "text": "AKO NA BAHALA SA'YO 💌"
+    },
+    {
+      "start_sec": 34,
+      "text": "ASSISTANT + NOTE 💌✅"
+    },
+    {
+      "start_sec": 43,
+      "text": "DAHILAN PARA SA NOTE 💌😌"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Sino ang pinaka-absurdong teammate ninyo? 👇 COMMENT"
+    }
+  ]
+}

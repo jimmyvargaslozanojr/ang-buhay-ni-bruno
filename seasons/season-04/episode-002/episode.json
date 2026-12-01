@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 4,
+  "episode": 2,
+  "type": "episode",
+  "title": "Ang Weekly Report",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "ms-leng",
+    "kevin",
+    "sir-ramos"
+  ],
+  "locations": [],
+  "arc": "Paperwork",
+  "outro_question": "Ano'ng pinaka-meaningless na report na sinulat ninyo?",
+  "status": "script",
+  "script": "script/episode-002-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, blank report, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May weekly report daw. Hindi ko alam ang isusulat. Pero may template."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Template: 12 sections",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Labindalawang sections. 'Key wins,' 'Learnings,' 'Blockers.' Blockers ko? Ako. May 'copy furnished' pa kay Ate HR — kahit siya, hindi na nag-reply."
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, helpful; tinuro ang sariling pangalan sa template",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, isulat mo na lang na \"on track.\"' Sabi ko, 'Kevin, hindi nga tayo on track.' Sabi niya, 'Pero maganda pakinggan.' Sabi ko, 'Kevin, isulat na lang na \"maganda pakinggan.\"' Sabi niya, 'Eh di on track na 'yon.'"
+        }
+      ],
+      "sfx": "Rimshot 🥁"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, tinulungan, note",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Tinulungan ako ni Ms. Leng. May note sa gilid: 'Hindi ka blocker. Ikaw ang dahilan kaya may report.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, reply",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Approved. Add lang ng summary.' Summary ng summary. Laging may dagdag."
+        }
+      ],
+      "sfx": "Sad trombone 🎺"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-report. Nagpapatunay lang ako na nagtatrabaho ako."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "WEEKLY REPORT 📄❓"
+    },
+    {
+      "start_sec": 8,
+      "text": "BLOCKER: AKO 😩📄"
+    },
+    {
+      "start_sec": 18,
+      "text": "ON TRACK (PERO HINDI) 📈😅"
+    },
+    {
+      "start_sec": 18,
+      "text": "MAGANDA PAKINGGAN = ON TRACK 📄😩"
+    },
+    {
+      "start_sec": 26,
+      "text": "IKAW ANG DAHILAN 💌"
+    },
+    {
+      "start_sec": 34,
+      "text": "SUMMARY NG SUMMARY ♻️"
+    },
+    {
+      "start_sec": 43,
+      "text": "PATUNAY NG TRABAHO 📄😩"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-meaningless na report na sinulat ninyo? 👇 COMMENT"
+    }
+  ]
+}

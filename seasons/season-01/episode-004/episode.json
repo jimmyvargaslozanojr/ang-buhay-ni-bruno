@@ -1,0 +1,225 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 4,
+  "type": "episode",
+  "title": "Si Steve ang Bagong Manager",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "ms-leng",
+    "steve"
+  ],
+  "locations": [],
+  "arc": "Office absurdity",
+  "outro_question": "Sino ang mas may kapangyarihan sa opisina ninyo — boss o halaman?",
+  "status": "script",
+  "script": "script/episode-004-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps sa cup + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, deadpan; Steve ang halaman sa background",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May bagong manager sa opisina. Hindi siya tao. Hindi si Sir Ramos. Siya’y… halaman."
+        }
+      ],
+      "sfx": "Light comedic sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Close-up: bagong nameplate kay Steve",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May nameplate si Steve: 'Steve — Operations Manager.' Ako, 'Head of Everything.' Pero walang kasamang budget. Yung nameplate, gawa sa Divisoria, may tape pa sa likod."
+        }
+      ],
+      "sfx": "Camera click"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos sa pantry, Bruno beside him",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ni Sir Ramos, 'Steve will handle morale.' Sabi ko, 'Sir, ako nga hindi pa na-morale-alt.' Sabi niya, 'Ikaw ang assistant ng morale.'"
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng nagdidilig kay Steve; ngiti; quick cut kay Bruno",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Dumaan si Ms. Leng. 'Good morning, Manager!' kay Steve. Tapos sa akin, 'Good morning, Bruno.' Sabi ko… 'Mainit lang ang kape.'"
+        }
+      ],
+      "sfx": "Sparkle ✨ + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin nag-salute kay Steve; tumalsik ang tubig sa mukha ni Kevin, nanatiling naka-salute",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Si Kevin, nag-salute kay Steve. Sabi niya, 'Sir, anong priority nyo?' Walang sagot si Steve. Pero… may tubig. Nag-salute ulit si Kevin. Umuga si Steve — tumalsik ang tubig sa mukha niya. 'Sagot na po 'yon, Sir!'"
+        }
+      ],
+      "sfx": "Rimshot + water drop 🥁💧"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 4,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, deadpan; Bruno freeze",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Then Sir Ramos: 'Steve's first decision — Bruno, full-time plant care.' Sabi ko, 'Sir, promoted ba ako o demoted?' Sabi niya, 'Both. Recognition lang.'"
+        }
+      ],
+      "sfx": "Sad trombone 🎺"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 47,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, hinila ang kwelyo",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-iingit. Nag-iingit lang ako sa halaman na may budget para sa tubig."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 9,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno itinaas ang cup, tipid na ngiti, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "BAGONG MANAGER: 🌱"
+    },
+    {
+      "start_sec": 8,
+      "text": "STEVE: OP MANAGER 🌱 / BRUNO: HEAD OF EVERYTHING (WALA)"
+    },
+    {
+      "start_sec": 18,
+      "text": "ASSISTANT NG MORALE 😩"
+    },
+    {
+      "start_sec": 26,
+      "text": "MAINIT LANG ANG KAPE ☕😳"
+    },
+    {
+      "start_sec": 34,
+      "text": "PRIORITY: TUBIG 💧"
+    },
+    {
+      "start_sec": 34,
+      "text": "SINAGOT NG TUBIG 💦😅"
+    },
+    {
+      "start_sec": 43,
+      "text": "PROMOTED + DEMOTED = RECOGNITION 💀"
+    },
+    {
+      "start_sec": 47,
+      "text": "MAY BUDGET PA SA TUBIG 💧😩"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Sino ang mas may kapangyarihan sa opisina ninyo — boss o halaman? 👇 COMMENT"
+    }
+  ]
+}

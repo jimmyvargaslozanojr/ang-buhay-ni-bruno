@@ -1,0 +1,230 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 2,
+  "type": "bonus",
+  "title": "Ang Pulitika sa Pantry",
+  "duration": 58,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "oscar",
+    "vince",
+    "kevin",
+    "ms-leng",
+    "nanay"
+  ],
+  "locations": [],
+  "arc": "",
+  "outro_question": "Ano'ng pinaka-hilarious na usapang pulitika sa pantry ninyo?",
+  "status": "script",
+  "script": "script/bonus-002-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Pantry; Oscar may chichirya, biglang tanong",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Oscar: 'Sino iboboto ninyo?' Sabi ko, 'Oscar, kumakain ako.'"
+        }
+      ],
+      "sfx": "Light sting + chichirya crunch 🍿"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Oscar, naka-LSS; Vince, planner",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Oscar: 'May campaign jingle 'yan, LSS ako buong linggo.' Vince: 'Technically, campaign material 'yon, hindi music.' Sabi ko, 'Pwede na.'"
+        }
+      ],
+      "sfx": "Jingle sting + record scratch 🎵"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, phone; tarpaulin sa background",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'May tarpaulin sa harap ng bahay. Hindi ko kilala, pero may ngiti.' Vince: 'Based on the poster, 'yan ang incumbent.' Oscar: 'Eh di iboto natin ang ngiti.' Sabi ko, 'Kevin, tanggalin mo 'yan bago ka ma-trapo.'"
+        }
+      ],
+      "sfx": "Rimshot 🥁"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, kape, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Basta, huwag kayong mag-away. May kape.' Sabi ko, 'Salamat. Ito ang tunay na public service.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Phone buzz — Nanay",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Text ni Nanay: 'Anak, huwag kang makipag-away sa group chat. Baka ma-screenshot ka.' Sabi ko, 'Opo, Nanay. Nagre-react lang ako ng \"haha.\"'"
+        }
+      ],
+      "sfx": "Notification ping 📱"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Tuwing eleksyon, lahat may opinion. Pero pagdating sa botohan — pila, pawis, at ballpen na may tali."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-politics. Nag-participate lang ako… sa pantry."
+        }
+      ],
+      "sfx": "Soft music"
+    },
+    {
+      "scene_id": 9,
+      "name": "",
+      "location": "",
+      "start_sec": 53,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug; Oscar at Vince sa likod, nagtatalo pa rin",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "USAPANG PULITIKA 🍿🗳️"
+    },
+    {
+      "start_sec": 8,
+      "text": "LSS = BOTO? 🎵🗳️"
+    },
+    {
+      "start_sec": 8,
+      "text": "CAMPAIGN MATERIAL, HINDI MUSIC 📓"
+    },
+    {
+      "start_sec": 18,
+      "text": "IBOTO ANG NGITI 😁🗳️"
+    },
+    {
+      "start_sec": 18,
+      "text": "BAGO KA MA-TRAPO 🧹"
+    },
+    {
+      "start_sec": 26,
+      "text": "KAPE = PUBLIC SERVICE ☕😌"
+    },
+    {
+      "start_sec": 34,
+      "text": "BAKA MA-SCREENSHOT 📱😅"
+    },
+    {
+      "start_sec": 43,
+      "text": "PILA + PAWIS + BALLPEN NA MAY TALI 🗳️😩"
+    },
+    {
+      "start_sec": 50,
+      "text": "PANTRY POLITICS 🍿🗳️"
+    },
+    {
+      "start_sec": 53,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 53,
+      "text": "Ano'ng pinaka-hilarious na usapang pulitika sa pantry ninyo? 👇 COMMENT"
+    }
+  ]
+}

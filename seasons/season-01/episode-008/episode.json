@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 1,
+  "episode": 8,
+  "type": "episode",
+  "title": "Salary Day vs. Bills",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "kevin",
+    "nanay",
+    "ms-leng"
+  ],
+  "locations": [],
+  "arc": "Payday reality",
+  "outro_question": "Saan napupunta ang sweldo ninyo sa unang limang minuto?",
+  "status": "script",
+  "script": "script/episode-008-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Close-up: Bruno inaayos lanyard, tap-tap sa coffee cup, tingin sa camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps sa cup + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, phone notification, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "5:00 PM sweldo. 5:01 PM, utang na. Hindi ako nag-friendly lang — nag-Gcash agad."
+        }
+      ],
+      "sfx": "Notification ping"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Phone screen, list of debits; Kevin nakatingin sa phone ni Bruno, hinawakan ang screen",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Rent, Meralco, internet, at… 'utang ni Kevin.' Sabi ni Kevin, 'Pautang hanggang bukas.' Sabi ko, 'Bukas din ang Meralco, Kevin. At ang load ko, 5:02 na, zero na naman.' Kevin: 'Pwede ba hanggang 5:03?' 'Kevin, iisang minuto na lang ang pag-asa ko.'"
+        }
+      ],
+      "sfx": "Rimshot + ping 🥁📱"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Phone buzz — Nanay",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May text si Nanay: 'Nagpadala ka na ba?' Sabi ko, 'Oo, Nanay. 5:01.' Sabi niya, 'Salamat. 'Wag bibili ng kape bukas.'"
+        }
+      ],
+      "sfx": "Notification ping"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno hawak ang cup, tipid na ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ko, 'Nanay, kape lang ang natitira kong budget.'"
+        }
+      ],
+      "sfx": "Sad trombone 🎺"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, coffee in hand, ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, libre na nga kita eh. Dalhan pa kita bukas?' Sabi ko, 'Pero… may note?' Sabi niya, 'Depende. May baon ka ba?'"
+        }
+      ],
+      "sfx": "Sparkle ✨ + 1 heart 💗"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sweldo ko, dumating. Umalis. Pero may note si Ms. Leng — hindi na-debit."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno itinaas ang cup, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "5:01 PM → GCASH 💸"
+    },
+    {
+      "start_sec": 8,
+      "text": "BUKAS DIN ANG MERALCO ⚡"
+    },
+    {
+      "start_sec": 8,
+      "text": "5:03 NA, WALA NA 💸⏰"
+    },
+    {
+      "start_sec": 18,
+      "text": "'WAG BILI NG KAPE ☕🚫"
+    },
+    {
+      "start_sec": 26,
+      "text": "BUDGET: KAPE LANG ☕😩"
+    },
+    {
+      "start_sec": 34,
+      "text": "MAY NOTE PA BA? 💌"
+    },
+    {
+      "start_sec": 43,
+      "text": "HINDI NA-DEBIT ANG NOTE 💗"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Saan napupunta ang sweldo ninyo sa unang limang minuto? 👇 COMMENT"
+    }
+  ]
+}

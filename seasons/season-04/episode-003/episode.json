@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 4,
+  "episode": 3,
+  "type": "episode",
+  "title": "Ang Coffee Budget",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "ms-leng",
+    "steve"
+  ],
+  "locations": [],
+  "arc": "Signature prop under threat",
+  "outro_question": "Ano'ng pinaka-maliit na budget na pinag-awayan ninyo?",
+  "status": "script",
+  "script": "script/episode-003-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Notice board, Bruno nakatitig",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May bagong rule: isang kape lang bawat araw. Ako, biglang nagmahal sa sariling cup."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, may spreadsheet",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Cost optimization.' Sabi ko, 'Sir, ang tubig ni Steve, unlimited?' Sabi niya, 'Libre 'yon.' Parang sa sari-sari store — ang ikalawang kape, may 'dagdag' na."
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno hawak cup, parang kayamanan; hinawakan ni Kevin ang cup, tinignan ang init",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, tapos na ang iyong kape?' Sabi ko, 'Kevin, tapos na ang araw ko.' Kevin: 'Pero may ikalawa raw.' Sabi ko, 'Hintay. May note pa.' Kevin hinawakan ang cup. 'Bruno, mainit pa.' 'Kevin, 'yon ang pag-asa.'"
+        }
+      ],
+      "sfx": "Rimshot + sparkle 🥁✨"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, coffee + note",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, may note sa cup.' Sabi ko, 'Laging may note.' Note: 'Hintay ka. May ikalawa.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Steve, watering can, unlimited",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Steve, paulit-ulit ang tubig. Ako, isang kape. Sabi ko, 'Pwede na.' Pero… pwede na ba talaga?"
+        }
+      ],
+      "sfx": "Watering can SFX"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-alala sa kape. Nag-alala ako sa note na baka hindi na dumating."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "1 CUP LANG / ARAW ☕🚫"
+    },
+    {
+      "start_sec": 8,
+      "text": "TUBIG: LIBRE / KAPE: BAYAD 💧☕"
+    },
+    {
+      "start_sec": 18,
+      "text": "TAPOS NA ANG ARAW KO 😩"
+    },
+    {
+      "start_sec": 18,
+      "text": "MAINIT PA ANG PAG-ASA ☕💗"
+    },
+    {
+      "start_sec": 26,
+      "text": "MAY IKALAWANG NOTE 💌☕"
+    },
+    {
+      "start_sec": 34,
+      "text": "PWDE NA BA TALAGA? ☕😩"
+    },
+    {
+      "start_sec": 43,
+      "text": "ANG NOTE ANG MAHALAGA 💌"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-maliit na budget na pinag-awayan ninyo? 👇 COMMENT"
+    }
+  ]
+}

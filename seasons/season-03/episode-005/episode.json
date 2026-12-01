@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 3,
+  "episode": 5,
+  "type": "episode",
+  "title": "Ang Deadline",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "ms-leng"
+  ],
+  "locations": [],
+  "arc": "Fake urgency",
+  "outro_question": "Ano'ng pinaka-confusing na deadline ninyo?",
+  "status": "script",
+  "script": "script/episode-005-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, urgent email, Bruno calm",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'URGENT!' Sabi ko, 'Pwede na, Sir.' First time na hindi ako nagpanic."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, stapler, nag-aalala; huminga, nag-hiccup, nabitin ang stapler",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, bakit hindi ka nag-aalala?' Sabi ko, 'Kevin, huminga ka. May stapler ka na nga.' Kevin huminga, nag-hiccup. 'Bruno, tumaas ang stress ko.' 'Kevin, ibalik mo ang stapler. Yung lang ang alam mong i-staple.'"
+        }
+      ],
+      "sfx": "Exaggerated inhale + hiccup + rimshot 🥁"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, notice",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, hindi ka na nag-click.' Sabi ko, 'Hindi na. Natuto ako.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Email: \"EOD\"",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ni Sir, 'Deadline: EOD.' Sabi ko, 'Sir, EOD po ay end of day.' Sabi niya, 'End of other day.' Parang 'mamaya' — hindi mo alam kung kailan, pero alam mong darating."
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, ballpen, kape",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, ibig sabihin bukas pa?' Sabi ko, 'Oo, Kevin. At may note pa rin.'"
+        }
+      ],
+      "sfx": "Soft music"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-panic. Nag-EOD lang ako — end of O.T."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "URGENT → PWDE NA 😌"
+    },
+    {
+      "start_sec": 8,
+      "text": "HUMEGA KA, KEVIN 📎😌"
+    },
+    {
+      "start_sec": 8,
+      "text": "HICCUP ANG STRESS 😵‍💫😂"
+    },
+    {
+      "start_sec": 18,
+      "text": "NATUTO AKO 🖊️💗"
+    },
+    {
+      "start_sec": 26,
+      "text": "EOD = END OF OTHER DAY 🔁"
+    },
+    {
+      "start_sec": 34,
+      "text": "BUKAS PA + NOTE 💌"
+    },
+    {
+      "start_sec": 43,
+      "text": "END OF O.T. ☕😌"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-confusing na deadline ninyo? 👇 COMMENT"
+    }
+  ]
+}

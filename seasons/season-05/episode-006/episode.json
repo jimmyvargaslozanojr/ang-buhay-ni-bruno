@@ -1,0 +1,206 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 5,
+  "episode": 6,
+  "type": "episode",
+  "title": "Pwede Na, Branch",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "nanay",
+    "kevin",
+    "ms-leng",
+    "steve",
+    "chloe"
+  ],
+  "locations": [],
+  "arc": "Finale",
+  "outro_question": "Ano'ng gusto ninyong makita sa Season 6?",
+  "status": "script",
+  "script": "script/episode-006-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, mesa, ballpen, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Tapos na ang opening. Tapos na ang audit. Tanong ni Sir: 'Palalawakin ba natin?' Sabi ko, 'Pwede na.'"
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Nanay, Kevin, Oscar, Vince, Steve, Chloe; tinulad ni Kevin ang \"kumain ka,\" walang ulam",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Nanay: 'Kumain ka.' Kevin: 'Stapler ko.' Oscar: 'Chichirya ko!' Vince: 'Technically, snack.' Steve at Chloe: may tubig. Ako: may kape. Kevin: 'Bruno, pwede ba 'ko ring sabihing \"kumain ka\"?' Sabi ni Nanay, 'Sige, Kevin. Pero may ulam ka?' Kevin: 'Wala, Nanay.' 'Eh di hindi ka pa qualified.'"
+        }
+      ],
+      "sfx": "Rapid whoosh + rimshot 🥁"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, note, ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Pwede na talaga?' Sabi ko, 'Oo. Pero may note pa rin?' Sabi niya, 'Laging may note.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, folder",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'May bagong employee.' Sabi ko, 'Sino?' Sabi niya, 'Siya ang boss.'"
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, ballpen, hindi kiniclick",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ko na kiniclick ang ballpen. Hindi na ako nag-aalala. May sagot na ako sa lahat."
+        }
+      ],
+      "sfx": "Soft music"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-grow ng branch. Nag-grow lang ako ng pasensya. At ng kape — laging may note."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "PALALAWAKIN? PWDE NA 😌"
+    },
+    {
+      "start_sec": 8,
+      "text": "KUMAIN + STAPLER + CHICHIRYA + TUBIG + KAPE 🍱📎🍿💧☕"
+    },
+    {
+      "start_sec": 8,
+      "text": "HINDI PA QUALIFIED SI KEVIN 😩📎"
+    },
+    {
+      "start_sec": 18,
+      "text": "LAGING MAY NOTE 💌☕"
+    },
+    {
+      "start_sec": 26,
+      "text": "BAGONG BOSS 👀😳"
+    },
+    {
+      "start_sec": 34,
+      "text": "MAY SAGOT NA 🖊️😌"
+    },
+    {
+      "start_sec": 43,
+      "text": "NAG-GROW ANG PASENSYA 🌱💗"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng gusto ninyong makita sa Season 6? 👇 COMMENT"
+    }
+  ]
+}

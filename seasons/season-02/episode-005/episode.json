@@ -1,0 +1,204 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 2,
+  "episode": 5,
+  "type": "episode",
+  "title": "Meeting Para sa Workload",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "ms-leng",
+    "steve"
+  ],
+  "locations": [],
+  "arc": "Workload / corporate jargon",
+  "outro_question": "Ano'ng pinaka-magandang salita na ginamit para sa dagdag-trabaho?",
+  "status": "script",
+  "script": "script/episode-005-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, meeting invite, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May meeting para bawasan ang workload. Sabi ni Sir, 'Let's lighten the load.' Tapos nag-add ng tatlong slides."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Slide title: \"Workload Optimization\"",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Agenda: 'Workload Optimization.' Translation: mas maraming trabaho, mas magandang salita. Parang teleserye — magandang pamagat, nakakapagod na eksena."
+        }
+      ],
+      "sfx": "Record scratch"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, nakaupo, pagod; huminga nang malakas, parang nag-a-record",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Kevin: 'Bruno, anong o-optimize mo?' Sabi ko, 'Yung oras ko, Kevin. Wala na.' Kevin: 'Pero may template pa.' Sabi ko, 'Kevin, i-optimize mo na ang paghinga mo.' Kevin huminga nang malakas. 'Salamat. Na-optimize ko na.'"
+        }
+      ],
+      "sfx": "Sad trombone + exaggerated breath 🎺"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, Sir Ramos",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Pwede bang mag-day off si Bruno?' Sabi ni Sir, 'Pwede. Pero may transition document.'"
+        }
+      ],
+      "sfx": "Rimshot 🥁"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, Steve sa tabi",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ni Sir, 'I-delegate mo kay Steve.' Sabi ko, 'Sir, si Steve may budget pa sa tubig. Ako, wala.'"
+        }
+      ],
+      "sfx": "Watering can SFX"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi nila binabawasan ang workload. Binibigyan lang nila ng bagong pangalan."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "LIGHTEN THE LOAD +3 SLIDES 📊"
+    },
+    {
+      "start_sec": 8,
+      "text": "OPTIMIZATION = DAGDAG 😩"
+    },
+    {
+      "start_sec": 18,
+      "text": "ORAS KO: WALA NA ⏳"
+    },
+    {
+      "start_sec": 18,
+      "text": "HINGA NA LANG ANG NATIRA 😮‍💨😂"
+    },
+    {
+      "start_sec": 26,
+      "text": "DAY OFF = +DOC 📄"
+    },
+    {
+      "start_sec": 34,
+      "text": "STEVE: MAY BUDGET 💧 / AKO: WALA"
+    },
+    {
+      "start_sec": 43,
+      "text": "BAGONG PANGALAN LANG 🏷️"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-magandang salita na ginamit para sa dagdag-trabaho? 👇 COMMENT"
+    }
+  ]
+}

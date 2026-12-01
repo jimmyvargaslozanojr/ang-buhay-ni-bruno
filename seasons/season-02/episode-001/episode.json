@@ -1,0 +1,204 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 2,
+  "episode": 1,
+  "type": "episode",
+  "title": "Ang Team Building",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "sir-ramos",
+    "kevin",
+    "ms-leng",
+    "steve"
+  ],
+  "locations": [],
+  "arc": "Team building",
+  "outro_question": "Ano'ng pinaka-absurdong team building ninyo?",
+  "status": "script",
+  "script": "script/episode-001-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno, invite sa phone, deadpan",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Team building daw. Sabi ni Sir Ramos, 'walang work.' Eh may agenda pa rin."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Function room, 3rd floor; Bruno may ID pa rin",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Destination: function room sa 3rd floor. Dress code: 'smart casual, pero may ID pa rin.' May videoke pa rin after — si Sir ang unang kumanta."
+        }
+      ],
+      "sfx": "Camera click"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, trust fall; Sir Ramos ang nahulog; stapler ang hawak ni Kevin, hindi nakahawak",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "May 'trust fall.' Kay Sir Ramos. At siya ang nahulog. Si Kevin, hindi nakahawak — stapler ang hawak niya. Sabi ni Sir, 'Kevin, bakit stapler?' 'Eh di po para ma-staple ang tiwala.'"
+        }
+      ],
+      "sfx": "Rimshot + KA-CHUNK 🥁📎"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng beside Bruno, ngiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Bruno, mag-partner tayo.' Sabi ko… 'Mainit lang ang kape.'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, PowerPoint, lahat pagod",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "After games, sabi ni Sir, 'Quick recap lang.' Recap = dalawang oras. May PowerPoint pa rin."
+        }
+      ],
+      "sfx": "Sad trombone 🎺"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-team build. Nag-team build-up lang ako ng workload."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "WALANG WORK 📋"
+    },
+    {
+      "start_sec": 8,
+      "text": "SMART CASUAL + ID 🪪"
+    },
+    {
+      "start_sec": 18,
+      "text": "TRUST FALL → SIR 😬"
+    },
+    {
+      "start_sec": 18,
+      "text": "STAPLED ANG TIWALA 📎😬"
+    },
+    {
+      "start_sec": 26,
+      "text": "MAINIT LANG ANG KAPE ☕😳"
+    },
+    {
+      "start_sec": 34,
+      "text": "QUICK RECAP = 2 HRS ⏰"
+    },
+    {
+      "start_sec": 43,
+      "text": "TEAM BUILD-UP 📈😩"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-absurdong team building ninyo? 👇 COMMENT"
+    }
+  ]
+}

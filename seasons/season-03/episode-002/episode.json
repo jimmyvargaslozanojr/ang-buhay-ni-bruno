@@ -1,0 +1,203 @@
+{
+  "project": "Ang Buhay ni Bruno",
+  "season": 3,
+  "episode": 2,
+  "type": "episode",
+  "title": "Si Kevin",
+  "duration": 55,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "language": "Tagalog",
+  "characters": [
+    "bruno",
+    "kevin",
+    "ms-leng",
+    "sir-ramos"
+  ],
+  "locations": [],
+  "arc": "Kevin's promotion",
+  "outro_question": "Ano'ng pinaka-absurdong title na binigay sa inyo?",
+  "status": "script",
+  "script": "script/episode-002-script.md",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "",
+      "location": "",
+      "start_sec": 0,
+      "duration_sec": 3,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed intro: Bruno inaayos lanyard, tap-tap sa cup",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+        }
+      ],
+      "sfx": "2 taps + \"da-da\" sting"
+    },
+    {
+      "scene_id": 2,
+      "name": "",
+      "location": "",
+      "start_sec": 3,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, business card, nakangiti",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Na-promote si Kevin. Head of Staplers. May business card pa. May typo pa: 'Head of Staplrs.' Ipina-frame niya."
+        }
+      ],
+      "sfx": "Light sting"
+    },
+    {
+      "scene_id": 3,
+      "name": "",
+      "location": "",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin ipinapakita ang card; ni-staple ang lanyard ni Bruno",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sabi ni Kevin, 'Bruno, pwedeng i-staple ka?' Sabi ko, 'Kevin, ako nga Head of Everything.' Sabi niya, 'Eh di okay lang.' Ni-staple niya ang lanyard ko. 'Kevin, na-staple ako.' 'Congrats, Bruno. Permanent na.'"
+        }
+      ],
+      "sfx": "KA-CHUNK + rimshot 📎🥁"
+    },
+    {
+      "scene_id": 4,
+      "name": "",
+      "location": "",
+      "start_sec": 18,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Ms. Leng, congratulates Kevin",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Ms. Leng: 'Congrats, Kevin!' Kevin, first time na hindi nagpanic. Sabi niya, 'Salamat. May note ba 'ko?'"
+        }
+      ],
+      "sfx": "Sparkle + 1 heart 💗"
+    },
+    {
+      "scene_id": 5,
+      "name": "",
+      "location": "",
+      "start_sec": 26,
+      "duration_sec": 8,
+      "characters": [],
+      "camera": "",
+      "action": "Sir Ramos, photo op",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Sir Ramos: 'Team photo!' May t-shirt pa rin si Kevin. Ako, may lanyard."
+        }
+      ],
+      "sfx": "Camera shutter"
+    },
+    {
+      "scene_id": 6,
+      "name": "",
+      "location": "",
+      "start_sec": 34,
+      "duration_sec": 9,
+      "characters": [],
+      "camera": "",
+      "action": "Kevin, first decision",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "First decision ni Kevin: 'I-delegate ko sa'yo ang stapling, Bruno.' Sabi ko, 'Kevin, ikaw ang Head.' Sabi niya, 'Oo, pero ikaw ang Everything.'"
+        }
+      ],
+      "sfx": "Sad trombone 🎺"
+    },
+    {
+      "scene_id": 7,
+      "name": "",
+      "location": "",
+      "start_sec": 43,
+      "duration_sec": 7,
+      "characters": [],
+      "camera": "",
+      "action": "Bruno to camera",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "Hindi ako nag-ingit kay Kevin. Nag-ingit lang ako sa business card niya na may title."
+        }
+      ],
+      "sfx": "Music swell"
+    },
+    {
+      "scene_id": 8,
+      "name": "",
+      "location": "",
+      "start_sec": 50,
+      "duration_sec": 5,
+      "characters": [],
+      "camera": "",
+      "action": "Fixed outro: cup raised, shrug",
+      "dialogue": [
+        {
+          "character": "bruno",
+          "text": "If you know, you know."
+        }
+      ],
+      "sfx": "Cup tap + outro sting 🎵"
+    }
+  ],
+  "on_screen_text": [
+    {
+      "start_sec": 0,
+      "text": "ANG BUHAY NI BRUNO ☕"
+    },
+    {
+      "start_sec": 3,
+      "text": "HEAD OF STAPLERS 📎💳"
+    },
+    {
+      "start_sec": 8,
+      "text": "PWEDENG I-STAPLE KA? 📎😅"
+    },
+    {
+      "start_sec": 8,
+      "text": "PERMANENT NA SI BRUNO 🪪📎"
+    },
+    {
+      "start_sec": 18,
+      "text": "MAY NOTE BA 'KO? 💌"
+    },
+    {
+      "start_sec": 26,
+      "text": "TEAM PHOTO 📸🪪"
+    },
+    {
+      "start_sec": 34,
+      "text": "IKAW ANG EVERYTHING ♻️💀"
+    },
+    {
+      "start_sec": 43,
+      "text": "MAY TITLE, WALANG INCREASE 💳"
+    },
+    {
+      "start_sec": 50,
+      "text": "IF YOU KNOW, YOU KNOW ☕"
+    },
+    {
+      "start_sec": 50,
+      "text": "Ano'ng pinaka-absurdong title na binigay sa inyo? 👇 COMMENT"
+    }
+  ]
+}
