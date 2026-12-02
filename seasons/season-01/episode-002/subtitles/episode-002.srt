@@ -1,75 +1,75 @@
-1
-00:00:01,000 --> 00:00:04,814
-Ako si Bruno. 9-to-5… at may kape pa ako.
-
-2
-00:00:05,864 --> 00:00:09,922
-May "quick meeting" daw. Sabi ni Sir Ramos, "important."
-
-3
-00:00:10,872 --> 00:00:14,124
-Eh ang agenda… "maging importante."
-
-4
-00:00:15,274 --> 00:00:19,439
-Nakita ko ang invite: "Alignment Meeting. 1 hour."
-
-5
-00:00:20,089 --> 00:00:22,509
-Tinanong ko si Kevin, "Ano'ng a-alignin?"
-
-6
-00:00:22,559 --> 00:00:25,160
-Hindi ko alam. Pero may PowerPoint!
-
-7
-00:00:26,510 --> 00:00:30,830
-Isang oras kaming nag-"alignment." May slide about slides.
-
-8
-00:00:31,380 --> 00:00:33,237
-May discussion about the discussion.
-
-9
-00:00:33,787 --> 00:00:35,417
-Okay team, let's circle back.
-
-10
-00:00:35,767 --> 00:00:37,126
-Para saan pa ang bilog?
-
-11
-00:00:37,976 --> 00:00:42,834
-May pandesal pa sa mesa. Hindi nakakabusog… pero nakakapag-meeting.
-
-12
-00:00:44,884 --> 00:00:47,866
-Bruno, i-send mo na lang pala sa email 'yung summary.
-
-13
-00:00:48,416 --> 00:00:53,474
-Sir… 'yan po ang sinabi ko kanina. Bago mag-meeting.
-
-14
-00:00:54,724 --> 00:01:00,928
-Tahimik ang buong room. Si Kevin, nagtaas ng kamay. Tumayo pa sa upuan.
-
-15
-00:01:01,278 --> 00:01:04,182
-Sir! Pwede rin bang i-email ang nods namin?
-
-16
-00:01:04,832 --> 00:01:07,009
-Kevin, umupo ka bago ka ma-email.
-
-17
-00:01:09,159 --> 00:01:13,967
-Kaya bukas, kapag may meeting, tatanungin ko muna: "Pwede bang email na lang, Sir?"
-
-18
-00:01:14,317 --> 00:01:16,028
-Hindi na po ako nag-a-align.
-
-19
-00:01:16,978 --> 00:01:18,298
-If you know, you know.
+1
+00:00:01,000 --> 00:00:04,814
+Ako si Bruno. 9-to-5… at may kape pa ako.
+
+2
+00:00:05,864 --> 00:00:09,922
+May "quick meeting" daw. Sabi ni Sir Ramos, "important."
+
+3
+00:00:10,872 --> 00:00:14,124
+Eh ang agenda… "maging importante."
+
+4
+00:00:15,274 --> 00:00:19,439
+Nakita ko ang invite: "Alignment Meeting. 1 hour."
+
+5
+00:00:20,089 --> 00:00:22,509
+Tinanong ko si Kevin, "Ano'ng a-alignin?"
+
+6
+00:00:22,559 --> 00:00:25,160
+Hindi ko alam. Pero may PowerPoint!
+
+7
+00:00:26,510 --> 00:00:30,830
+Isang oras kaming nag-"alignment." May slide about slides.
+
+8
+00:00:31,380 --> 00:00:33,237
+May discussion about the discussion.
+
+9
+00:00:33,787 --> 00:00:35,417
+Okay team, let's circle back.
+
+10
+00:00:35,767 --> 00:00:37,126
+Para saan pa ang bilog?
+
+11
+00:00:37,976 --> 00:00:42,834
+May pandesal pa sa mesa. Hindi nakakabusog… pero nakakapag-meeting.
+
+12
+00:00:44,884 --> 00:00:47,866
+Bruno, i-send mo na lang pala sa email 'yung summary.
+
+13
+00:00:48,416 --> 00:00:53,474
+Sir… 'yan po ang sinabi ko kanina. Bago mag-meeting.
+
+14
+00:00:54,724 --> 00:01:00,928
+Tahimik ang buong room. Si Kevin, nagtaas ng kamay. Tumayo pa sa upuan.
+
+15
+00:01:01,278 --> 00:01:04,182
+Sir! Pwede rin bang i-email ang nods namin?
+
+16
+00:01:04,832 --> 00:01:07,009
+Kevin, umupo ka bago ka ma-email.
+
+17
+00:01:09,159 --> 00:01:13,967
+Kaya bukas, kapag may meeting, tatanungin ko muna: "Pwede bang email na lang, Sir?"
+
+18
+00:01:14,317 --> 00:01:16,028
+Hindi na po ako nag-a-align.
+
+19
+00:01:16,978 --> 00:01:18,298
+If you know, you know.

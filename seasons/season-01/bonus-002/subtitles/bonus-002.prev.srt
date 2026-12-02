@@ -1,67 +1,67 @@
-1
-00:00:01,000 --> 00:00:04,814
-Ako si Bruno. 9-to-5… at may kape pa ako.
-
-2
-00:00:06,064 --> 00:00:07,673
-Bruno, sino ang iboboto mo?
-
-3
-00:00:08,123 --> 00:00:09,790
-Oscar, kumakain ako.
-
-4
-00:00:10,440 --> 00:00:12,627
-May campaign jingle, LSS ako buong linggo!
-
-5
-00:00:12,977 --> 00:00:15,996
-Technically, campaign material 'yon, hindi music.
-
-6
-00:00:16,546 --> 00:00:17,366
-Pwede na.
-
-7
-00:00:18,416 --> 00:00:22,663
-May tarpaulin sa harap ng bahay namin. Hindi ko kilala, pero nakangiti.
-
-8
-00:00:23,013 --> 00:00:25,213
-Based sa poster, kandidato 'yan.
-
-9
-00:00:25,563 --> 00:00:26,974
-Eh di iboto natin ang ngiti!
-
-10
-00:00:27,424 --> 00:00:29,929
-Kevin, tanggalin mo 'yan bago ka ma-trapo.
-
-11
-00:00:31,079 --> 00:00:34,390
-Basta, huwag kayong mag-away. May kape.
-
-12
-00:00:34,840 --> 00:00:39,060
-Salamat, Ms. Leng. 'Yan ang tunay na public service.
-
-13
-00:00:40,110 --> 00:00:44,812
-Bilin ni Nanay: 'wag makipag-away sa group chat. Baka ma-screenshot.
-
-14
-00:00:45,462 --> 00:00:47,048
-Kaya "haha" lang ako.
-
-15
-00:00:47,898 --> 00:00:54,387
-Tuwing eleksyon, lahat may opinyon. Pero pagdating ng botohan: pila, pawis, at ballpen na may tali.
-
-16
-00:00:55,337 --> 00:00:59,626
-Hindi ako nag-politics. Nag-participate lang ako… sa pantry.
-
-17
-00:01:00,576 --> 00:01:01,896
-If you know, you know.
+1
+00:00:01,000 --> 00:00:04,814
+Ako si Bruno. 9-to-5… at may kape pa ako.
+
+2
+00:00:06,064 --> 00:00:07,673
+Bruno, sino ang iboboto mo?
+
+3
+00:00:08,123 --> 00:00:09,790
+Oscar, kumakain ako.
+
+4
+00:00:10,440 --> 00:00:12,627
+May campaign jingle, LSS ako buong linggo!
+
+5
+00:00:12,977 --> 00:00:15,996
+Technically, campaign material 'yon, hindi music.
+
+6
+00:00:16,546 --> 00:00:17,366
+Pwede na.
+
+7
+00:00:18,416 --> 00:00:22,663
+May tarpaulin sa harap ng bahay namin. Hindi ko kilala, pero nakangiti.
+
+8
+00:00:23,013 --> 00:00:25,213
+Based sa poster, kandidato 'yan.
+
+9
+00:00:25,563 --> 00:00:26,974
+Eh di iboto natin ang ngiti!
+
+10
+00:00:27,424 --> 00:00:29,929
+Kevin, tanggalin mo 'yan bago ka ma-trapo.
+
+11
+00:00:31,079 --> 00:00:34,390
+Basta, huwag kayong mag-away. May kape.
+
+12
+00:00:34,840 --> 00:00:39,060
+Salamat, Ms. Leng. 'Yan ang tunay na public service.
+
+13
+00:00:40,110 --> 00:00:44,812
+Bilin ni Nanay: 'wag makipag-away sa group chat. Baka ma-screenshot.
+
+14
+00:00:45,462 --> 00:00:47,048
+Kaya "haha" lang ako.
+
+15
+00:00:47,898 --> 00:00:54,387
+Tuwing eleksyon, lahat may opinyon. Pero pagdating ng botohan: pila, pawis, at ballpen na may tali.
+
+16
+00:00:55,337 --> 00:00:59,626
+Hindi ako nag-politics. Nag-participate lang ako… sa pantry.
+
+17
+00:01:00,576 --> 00:01:01,896
+If you know, you know.

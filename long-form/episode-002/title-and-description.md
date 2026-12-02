@@ -14,7 +14,7 @@
 
 ## Title options
 1. Sweldo vs. Grocery: Bakit Ang Mahal ng Lahat? (Inflation 7.8%) | Kapihan ni Bruno Ep. 2
-2. Bigas +20.7%, Inflation 7.8%: Saan Napupunta ang Sweldo? | Kapihan ni Bruno
+2. Bigas +20.7%, Inflation 7.8%: Saan Napupunta ang Sweldo? | Kapihan ni Bruno Ep. 2
 3. 13th Month, Noche Buena, at Inflation: Kaya Pa Ba? | Kapihan ni Bruno Ep. 2
 
 ## Description

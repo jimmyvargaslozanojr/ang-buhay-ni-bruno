@@ -1,71 +1,71 @@
-1
-00:00:01,000 --> 00:00:04,814
-Ako si Bruno. 9-to-5… at may kape pa ako.
-
-2
-00:00:06,064 --> 00:00:10,163
-Evaluation day. Sabi ni Sir Ramos, "Rate yourself."
-
-3
-00:00:10,713 --> 00:00:15,848
-Sinulat ko: "Exceeds expectations." Sarili kong expectations.
-
-4
-00:00:16,798 --> 00:00:18,529
-Bruno, ang taas ng rating mo!
-
-5
-00:00:18,879 --> 00:00:22,704
-Sa sarili lang, Kevin. Kay Sir, "meets" lang.
-
-6
-00:00:23,154 --> 00:00:26,320
-Pwede rin ba akong mag-self-rate? Exceeds din!
-
-7
-00:00:26,670 --> 00:00:28,561
-Kevin, Head of Stapler ka lang.
-
-8
-00:00:28,911 --> 00:00:30,176
-Eh di Head of Exceeds!
-
-9
-00:00:31,426 --> 00:00:33,689
-Bruno, ang rating mo: Recognition.
-
-10
-00:00:34,139 --> 00:00:35,896
-Sir, hindi po rating 'yan.
-
-11
-00:00:36,346 --> 00:00:37,520
-Pero may certificate!
-
-12
-00:00:38,670 --> 00:00:40,507
-Bruno, may note sa file mo.
-
-13
-00:00:40,857 --> 00:00:41,588
-Anong note?
-
-14
-00:00:42,538 --> 00:00:43,624
-"Please don't leave."
-
-15
-00:00:44,474 --> 00:00:45,912
-Mainit lang ang kape.
-
-16
-00:00:46,362 --> 00:00:47,769
-Bruno… hindi na kape 'yan.
-
-17
-00:00:48,719 --> 00:00:54,285
-Hindi ako na-promote. Hindi ako na-increase. Pero may note sa file ko.
-
-18
-00:00:55,235 --> 00:00:56,555
-If you know, you know.
+1
+00:00:01,000 --> 00:00:04,814
+Ako si Bruno. 9-to-5… at may kape pa ako.
+
+2
+00:00:06,064 --> 00:00:10,163
+Evaluation day. Sabi ni Sir Ramos, "Rate yourself."
+
+3
+00:00:10,713 --> 00:00:15,848
+Sinulat ko: "Exceeds expectations." Sarili kong expectations.
+
+4
+00:00:16,798 --> 00:00:18,529
+Bruno, ang taas ng rating mo!
+
+5
+00:00:18,879 --> 00:00:22,704
+Sa sarili lang, Kevin. Kay Sir, "meets" lang.
+
+6
+00:00:23,154 --> 00:00:26,320
+Pwede rin ba akong mag-self-rate? Exceeds din!
+
+7
+00:00:26,670 --> 00:00:28,561
+Kevin, Head of Stapler ka lang.
+
+8
+00:00:28,911 --> 00:00:30,176
+Eh di Head of Exceeds!
+
+9
+00:00:31,426 --> 00:00:33,689
+Bruno, ang rating mo: Recognition.
+
+10
+00:00:34,139 --> 00:00:35,896
+Sir, hindi po rating 'yan.
+
+11
+00:00:36,346 --> 00:00:37,520
+Pero may certificate!
+
+12
+00:00:38,670 --> 00:00:40,507
+Bruno, may note sa file mo.
+
+13
+00:00:40,857 --> 00:00:41,588
+Anong note?
+
+14
+00:00:42,538 --> 00:00:43,624
+"Please don't leave."
+
+15
+00:00:44,474 --> 00:00:45,912
+Mainit lang ang kape.
+
+16
+00:00:46,362 --> 00:00:47,769
+Bruno… hindi na kape 'yan.
+
+17
+00:00:48,719 --> 00:00:54,285
+Hindi ako na-promote. Hindi ako na-increase. Pero may note sa file ko.
+
+18
+00:00:55,235 --> 00:00:56,555
+If you know, you know.

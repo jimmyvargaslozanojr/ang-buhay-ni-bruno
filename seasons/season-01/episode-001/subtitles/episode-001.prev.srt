@@ -1,75 +1,75 @@
-1
-00:00:01,000 --> 00:00:05,267
-Ako si Bruno. 9-to-5… at may kape pa ako.
-
-2
-00:00:05,517 --> 00:00:09,930
-Akala ko promotion na ako… eh dagdag-trabaho lang pala.
-
-3
-00:00:10,380 --> 00:00:12,724
-Tinawag ako ni Sir Ramos.
-
-4
-00:00:12,774 --> 00:00:16,275
-Congratulations! Ikaw na ang Head of Everything!
-
-5
-00:00:16,575 --> 00:00:18,237
-Sir, may budget po ba?
-
-6
-00:00:18,787 --> 00:00:21,226
-Wala… pero may recognition.
-
-7
-00:00:21,776 --> 00:00:26,726
-Dito sa Pinoy opisina, ang recognition ang pambayad sa dagdag-trabaho.
-
-8
-00:00:27,676 --> 00:00:30,657
-Umuwi akong proud. May text si Nanay.
-
-9
-00:00:32,607 --> 00:00:34,826
-Sabi ko, "Wala, Nanay."
-
-10
-00:00:37,976 --> 00:00:41,644
-Kinaumagahan, nasa board na ang pangalan ko.
-
-11
-00:00:41,794 --> 00:00:45,836
-Sa ilalim: "For accepting extra work without complaining."
-
-12
-00:00:46,386 --> 00:00:48,086
-Sinubukan kong i-frame…
-
-13
-00:00:49,736 --> 00:00:53,667
-Basag ang frame. Pati salamin, ayaw makisabay.
-
-14
-00:00:54,717 --> 00:00:58,891
-Since Head of Everything ka na, ikaw na rin ang mag-aalaga kay Steve.
-
-15
-00:00:59,241 --> 00:01:02,874
-Sir, kahit ang halaman, may tubig araw-araw.
-
-16
-00:01:03,324 --> 00:01:06,141
-Ako? Kahit weekend, O.T. na.
-
-17
-00:01:07,491 --> 00:01:10,527
-Kaya oo… hindi ako midlife crisis.
-
-18
-00:01:10,777 --> 00:01:14,822
-Hindi ko pa nga naabot ang midlife… pero O.T. na ako.
-
-19
-00:01:15,772 --> 00:01:17,062
-If you know, you know.
+1
+00:00:01,000 --> 00:00:05,267
+Ako si Bruno. 9-to-5… at may kape pa ako.
+
+2
+00:00:05,517 --> 00:00:09,930
+Akala ko promotion na ako… eh dagdag-trabaho lang pala.
+
+3
+00:00:10,380 --> 00:00:12,724
+Tinawag ako ni Sir Ramos.
+
+4
+00:00:12,774 --> 00:00:16,275
+Congratulations! Ikaw na ang Head of Everything!
+
+5
+00:00:16,575 --> 00:00:18,237
+Sir, may budget po ba?
+
+6
+00:00:18,787 --> 00:00:21,226
+Wala… pero may recognition.
+
+7
+00:00:21,776 --> 00:00:26,726
+Dito sa Pinoy opisina, ang recognition ang pambayad sa dagdag-trabaho.
+
+8
+00:00:27,676 --> 00:00:30,657
+Umuwi akong proud. May text si Nanay.
+
+9
+00:00:32,607 --> 00:00:34,826
+Sabi ko, "Wala, Nanay."
+
+10
+00:00:37,976 --> 00:00:41,644
+Kinaumagahan, nasa board na ang pangalan ko.
+
+11
+00:00:41,794 --> 00:00:45,836
+Sa ilalim: "For accepting extra work without complaining."
+
+12
+00:00:46,386 --> 00:00:48,086
+Sinubukan kong i-frame…
+
+13
+00:00:49,736 --> 00:00:53,667
+Basag ang frame. Pati salamin, ayaw makisabay.
+
+14
+00:00:54,717 --> 00:00:58,891
+Since Head of Everything ka na, ikaw na rin ang mag-aalaga kay Steve.
+
+15
+00:00:59,241 --> 00:01:02,874
+Sir, kahit ang halaman, may tubig araw-araw.
+
+16
+00:01:03,324 --> 00:01:06,141
+Ako? Kahit weekend, O.T. na.
+
+17
+00:01:07,491 --> 00:01:10,527
+Kaya oo… hindi ako midlife crisis.
+
+18
+00:01:10,777 --> 00:01:14,822
+Hindi ko pa nga naabot ang midlife… pero O.T. na ako.
+
+19
+00:01:15,772 --> 00:01:17,062
+If you know, you know.

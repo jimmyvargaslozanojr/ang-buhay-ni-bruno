@@ -1,87 +1,87 @@
-1
-00:00:01,000 --> 00:00:04,814
-Ako si Bruno. 9-to-5… at may kape pa ako.
-
-2
-00:00:05,464 --> 00:00:11,344
-May bagong manager sa opisina. Hindi siya tao. Hindi si Sir Ramos.
-
-3
-00:00:11,894 --> 00:00:13,067
-Siya ay… halaman.
-
-4
-00:00:13,917 --> 00:00:17,112
-May nameplate si Steve: "Steve, Operations Manager."
-
-5
-00:00:17,562 --> 00:00:21,873
-Ako? "Head of Everything." Walang budget.
-
-6
-00:00:22,323 --> 00:00:26,497
-'Yung nameplate niya, galing Divisoria. May tape pa sa likod.
-
-7
-00:00:27,347 --> 00:00:29,804
-Bruno, si Steve na ang bahala sa morale.
-
-8
-00:00:30,154 --> 00:00:32,200
-Sir, ako nga, wala pang morale.
-
-9
-00:00:32,550 --> 00:00:35,722
-Kaya nga. Ikaw ang assistant ng morale.
-
-10
-00:00:36,572 --> 00:00:38,107
-Dumaan si Ms. Leng.
-
-11
-00:00:38,457 --> 00:00:39,880
-Good morning, Manager!
-
-12
-00:00:40,530 --> 00:00:41,937
-Good morning, Bruno.
-
-13
-00:00:42,487 --> 00:00:43,925
-Mainit lang ang kape.
-
-14
-00:00:44,775 --> 00:00:46,680
-Si Kevin, nag-salute kay Steve.
-
-15
-00:00:46,930 --> 00:00:49,406
-Sir! Ano po ang priority ninyo?
-
-16
-00:00:50,056 --> 00:00:56,110
-Walang sagot si Steve. Umuga lang. Tumalsik ang tubig sa mukha ni Kevin.
-
-17
-00:00:56,460 --> 00:00:57,808
-Sagot na po 'yon, Sir!
-
-18
-00:00:58,958 --> 00:01:02,027
-Unang desisyon ni Steve: Bruno, full-time plant care.
-
-19
-00:01:02,377 --> 00:01:04,971
-Sir, promoted po ba ako, o demoted?
-
-20
-00:01:05,421 --> 00:01:07,821
-Both. Recognition lang.
-
-21
-00:01:08,971 --> 00:01:13,910
-Hindi ako naiinggit. Naiinggit lang ako sa halaman na may budget sa tubig.
-
-22
-00:01:14,860 --> 00:01:16,180
-If you know, you know.
+1
+00:00:01,000 --> 00:00:04,814
+Ako si Bruno. 9-to-5… at may kape pa ako.
+
+2
+00:00:05,464 --> 00:00:11,344
+May bagong manager sa opisina. Hindi siya tao. Hindi si Sir Ramos.
+
+3
+00:00:11,894 --> 00:00:13,067
+Siya ay… halaman.
+
+4
+00:00:13,917 --> 00:00:17,112
+May nameplate si Steve: "Steve, Operations Manager."
+
+5
+00:00:17,562 --> 00:00:21,873
+Ako? "Head of Everything." Walang budget.
+
+6
+00:00:22,323 --> 00:00:26,497
+'Yung nameplate niya, galing Divisoria. May tape pa sa likod.
+
+7
+00:00:27,347 --> 00:00:29,804
+Bruno, si Steve na ang bahala sa morale.
+
+8
+00:00:30,154 --> 00:00:32,200
+Sir, ako nga, wala pang morale.
+
+9
+00:00:32,550 --> 00:00:35,722
+Kaya nga. Ikaw ang assistant ng morale.
+
+10
+00:00:36,572 --> 00:00:38,107
+Dumaan si Ms. Leng.
+
+11
+00:00:38,457 --> 00:00:39,880
+Good morning, Manager!
+
+12
+00:00:40,530 --> 00:00:41,937
+Good morning, Bruno.
+
+13
+00:00:42,487 --> 00:00:43,925
+Mainit lang ang kape.
+
+14
+00:00:44,775 --> 00:00:46,680
+Si Kevin, nag-salute kay Steve.
+
+15
+00:00:46,930 --> 00:00:49,406
+Sir! Ano po ang priority ninyo?
+
+16
+00:00:50,056 --> 00:00:56,110
+Walang sagot si Steve. Umuga lang. Tumalsik ang tubig sa mukha ni Kevin.
+
+17
+00:00:56,460 --> 00:00:57,808
+Sagot na po 'yon, Sir!
+
+18
+00:00:58,958 --> 00:01:02,027
+Unang desisyon ni Steve: Bruno, full-time plant care.
+
+19
+00:01:02,377 --> 00:01:04,971
+Sir, promoted po ba ako, o demoted?
+
+20
+00:01:05,421 --> 00:01:07,821
+Both. Recognition lang.
+
+21
+00:01:08,971 --> 00:01:13,910
+Hindi ako naiinggit. Naiinggit lang ako sa halaman na may budget sa tubig.
+
+22
+00:01:14,860 --> 00:01:16,180
+If you know, you know.

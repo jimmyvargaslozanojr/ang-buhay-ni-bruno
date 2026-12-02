@@ -1,63 +1,63 @@
-1
-00:00:01,000 --> 00:00:04,814
-Ako si Bruno. 9-to-5… at may kape pa ako.
-
-2
-00:00:05,664 --> 00:00:09,576
-May extra ulam sa baon ko. Hindi ako ang naglagay.
-
-3
-00:00:10,026 --> 00:00:11,388
-At hindi rin si Nanay.
-
-4
-00:00:12,638 --> 00:00:15,926
-Ginawan kita ng extra. Adobo 'yan.
-
-5
-00:00:16,476 --> 00:00:21,467
-Adobo, kanin, at isang sachet ng sinigang. Baon na baon talaga.
-
-6
-00:00:22,117 --> 00:00:23,469
-Bruno, you're blushing!
-
-7
-00:00:23,719 --> 00:00:26,502
-Hindi. Mainit lang ang… ulam.
-
-8
-00:00:26,852 --> 00:00:28,443
-Room temp na 'yan, Bruno.
-
-9
-00:00:28,993 --> 00:00:30,212
-Ano 'yang tinatago mo?
-
-10
-00:00:30,662 --> 00:00:33,568
-Sinigang, Kevin. Pang-kilig.
-
-11
-00:00:34,418 --> 00:00:35,674
-May text si Nanay.
-
-12
-00:00:38,324 --> 00:00:40,418
-Sagot niya: "Hindi ako 'yan, anak."
-
-13
-00:00:41,468 --> 00:00:44,907
-Ako 'yon. Sorry, nag-overthink lang.
-
-14
-00:00:45,657 --> 00:00:48,652
-Okay lang. Pwede bang araw-araw?
-
-15
-00:00:49,702 --> 00:00:53,891
-Dati, ang baon ko, ulam lang. Ngayon… ulam plus kilig.
-
-16
-00:00:54,841 --> 00:00:56,161
-If you know, you know.
+1
+00:00:01,000 --> 00:00:04,814
+Ako si Bruno. 9-to-5… at may kape pa ako.
+
+2
+00:00:05,664 --> 00:00:09,576
+May extra ulam sa baon ko. Hindi ako ang naglagay.
+
+3
+00:00:10,026 --> 00:00:11,388
+At hindi rin si Nanay.
+
+4
+00:00:12,638 --> 00:00:15,926
+Ginawan kita ng extra. Adobo 'yan.
+
+5
+00:00:16,476 --> 00:00:21,467
+Adobo, kanin, at isang sachet ng sinigang. Baon na baon talaga.
+
+6
+00:00:22,117 --> 00:00:23,469
+Bruno, you're blushing!
+
+7
+00:00:23,719 --> 00:00:26,502
+Hindi. Mainit lang ang… ulam.
+
+8
+00:00:26,852 --> 00:00:28,443
+Room temp na 'yan, Bruno.
+
+9
+00:00:28,993 --> 00:00:30,212
+Ano 'yang tinatago mo?
+
+10
+00:00:30,662 --> 00:00:33,568
+Sinigang, Kevin. Pang-kilig.
+
+11
+00:00:34,418 --> 00:00:35,674
+May text si Nanay.
+
+12
+00:00:38,324 --> 00:00:40,418
+Sagot niya: "Hindi ako 'yan, anak."
+
+13
+00:00:41,468 --> 00:00:44,907
+Ako 'yon. Sorry, nag-overthink lang.
+
+14
+00:00:45,657 --> 00:00:48,652
+Okay lang. Pwede bang araw-araw?
+
+15
+00:00:49,702 --> 00:00:53,891
+Dati, ang baon ko, ulam lang. Ngayon… ulam plus kilig.
+
+16
+00:00:54,841 --> 00:00:56,161
+If you know, you know.

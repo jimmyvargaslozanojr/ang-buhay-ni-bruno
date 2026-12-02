@@ -1,91 +1,91 @@
-1
-00:00:01,000 --> 00:00:04,814
-Ako si Bruno. 9-to-5… at may kape pa ako.
-
-2
-00:00:06,264 --> 00:00:10,707
-Christmas party. Secret Santa, budget: fifty pesos.
-
-3
-00:00:11,157 --> 00:00:13,138
-Pwede pang mag-increase… ang attachment.
-
-4
-00:00:13,788 --> 00:00:17,482
-May parol pa sa harap. Gawa sa papel ni Kevin.
-
-5
-00:00:18,332 --> 00:00:23,256
-Nabunot ko si Ms. Leng. Coffee sachet at sticky note ang regalo ko.
-
-6
-00:00:23,706 --> 00:00:25,537
-Fifty pesos lang, nag-wrap ka pa?
-
-7
-00:00:25,887 --> 00:00:26,996
-May note pa 'yan.
-
-8
-00:00:27,846 --> 00:00:32,331
-Si Ms. Leng naman, binigyan ako ng mug. "Head of Everything."
-
-9
-00:00:32,781 --> 00:00:33,989
-Basahin mo 'yung note.
-
-10
-00:00:34,739 --> 00:00:36,493
-"Pwede mo nang sabihing pwede na."
-
-11
-00:00:37,143 --> 00:00:38,765
-Bruno, ang pula ng mukha mo!
-
-12
-00:00:39,115 --> 00:00:40,553
-Mainit lang ang kape.
-
-13
-00:00:40,903 --> 00:00:42,203
-Eh mug 'yan, hindi kape!
-
-14
-00:00:43,253 --> 00:00:46,402
-Intermission number! Bruno, sayaw ka.
-
-15
-00:00:46,752 --> 00:00:48,436
-Sir, hindi po ako dancer.
-
-16
-00:00:48,786 --> 00:00:51,851
-Pwede na 'yan. Lanyard lang ang galaw.
-
-17
-00:00:55,301 --> 00:00:56,617
-Sir, may sequel po ba?
-
-18
-00:00:57,467 --> 00:01:01,768
-Hindi ako sumayaw. Nag-intermission lang ako… nang sapilitan.
-
-19
-00:01:03,018 --> 00:01:06,306
-And the Best Gift award goes to… Steve!
-
-20
-00:01:06,756 --> 00:01:08,565
-Tubig lang ang binigay sa kanya.
-
-21
-00:01:09,015 --> 00:01:10,036
-He's more than that.
-
-22
-00:01:10,986 --> 00:01:15,762
-Hindi ako nakatanggap ng regalo. Nakatanggap ako ng note na may pangalan.
-
-23
-00:01:16,712 --> 00:01:18,032
-If you know, you know.
+1
+00:00:01,000 --> 00:00:04,814
+Ako si Bruno. 9-to-5… at may kape pa ako.
+
+2
+00:00:06,264 --> 00:00:10,707
+Christmas party. Secret Santa, budget: fifty pesos.
+
+3
+00:00:11,157 --> 00:00:13,138
+Pwede pang mag-increase… ang attachment.
+
+4
+00:00:13,788 --> 00:00:17,482
+May parol pa sa harap. Gawa sa papel ni Kevin.
+
+5
+00:00:18,332 --> 00:00:23,256
+Nabunot ko si Ms. Leng. Coffee sachet at sticky note ang regalo ko.
+
+6
+00:00:23,706 --> 00:00:25,537
+Fifty pesos lang, nag-wrap ka pa?
+
+7
+00:00:25,887 --> 00:00:26,996
+May note pa 'yan.
+
+8
+00:00:27,846 --> 00:00:32,331
+Si Ms. Leng naman, binigyan ako ng mug. "Head of Everything."
+
+9
+00:00:32,781 --> 00:00:33,989
+Basahin mo 'yung note.
+
+10
+00:00:34,739 --> 00:00:36,493
+"Pwede mo nang sabihing pwede na."
+
+11
+00:00:37,143 --> 00:00:38,765
+Bruno, ang pula ng mukha mo!
+
+12
+00:00:39,115 --> 00:00:40,553
+Mainit lang ang kape.
+
+13
+00:00:40,903 --> 00:00:42,203
+Eh mug 'yan, hindi kape!
+
+14
+00:00:43,253 --> 00:00:46,402
+Intermission number! Bruno, sayaw ka.
+
+15
+00:00:46,752 --> 00:00:48,436
+Sir, hindi po ako dancer.
+
+16
+00:00:48,786 --> 00:00:51,851
+Pwede na 'yan. Lanyard lang ang galaw.
+
+17
+00:00:55,301 --> 00:00:56,617
+Sir, may sequel po ba?
+
+18
+00:00:57,467 --> 00:01:01,768
+Hindi ako sumayaw. Nag-intermission lang ako… nang sapilitan.
+
+19
+00:01:03,018 --> 00:01:06,306
+And the Best Gift award goes to… Steve!
+
+20
+00:01:06,756 --> 00:01:08,565
+Tubig lang ang binigay sa kanya.
+
+21
+00:01:09,015 --> 00:01:10,036
+He's more than that.
+
+22
+00:01:10,986 --> 00:01:15,762
+Hindi ako nakatanggap ng regalo. Nakatanggap ako ng note na may pangalan.
+
+23
+00:01:16,712 --> 00:01:18,032
+If you know, you know.
