@@ -7,6 +7,8 @@
 //   await createPodcast({ code: 'bp02', ep: 2, chapters, hold, act, react, cards, recap, phone, snd, music });
 //
 // cards: { 's.n': html } shows a card when line n of scene s starts (class via cardClass: { 's.n': 'dark' }).
+// calls: [{ at: 's.n', until: 's.n', name: 'NANAY ❤️' }] puts a phone call on the wall TV, ringing just before line `at` and hanging up
+//   after line `until`. Speakers without a seat (e.g. 'nanay') are heard through it: the TV shows a voice meter and the panel looks up at it.
 // Inside a card, <b class="count" data-to="7.8" data-dec="1" data-pre="" data-suf="%"></b> counts up.
 import { ease, prog, clamp, actor, el, apply, scheduler, PROJECT } from '/studio/engine.js';
 import { lipSyncFromText, mouthAt, blinkAt, idleBob } from '/studio/puppet-kit/puppet.js';
@@ -116,7 +118,8 @@ export async function createPodcast(cfg) {
     }
   }
   const MOUTH = Object.fromEntries(NAMES.map(n => [n, []]));
-  for (const c of cues) MOUTH[c.character].push(...lipSyncFromText(c.text, c.start, c.end));
+  for (const c of cues) if (MOUTH[c.character]) MOUTH[c.character].push(...lipSyncFromText(c.text, c.start, c.end));
+  const TVX = 960, seatX = n => SEAT[n] ?? TVX;
   for (const m of Object.values(MOUTH)) m.sort((a, b) => a.t - b.t);
   const speaking = t => cues.find(c => t >= c.start - 0.05 && t < c.end + 0.1);
   const lastSpeaker = t => { let c = null; for (const x of cues) { if (x.start - 0.05 <= t) c = x; else break; } return c; };
@@ -153,9 +156,13 @@ export async function createPodcast(cfg) {
     cardList.push({ e: NP, k: p.at, a: NPW.a, b: NPW.b, speaker: L(p.at).character });
   }
   for (const c of cardList) c.counts = [...c.e.querySelectorAll('.count')];
+  const CALLS = (cfg.calls || []).map(c => ({ ...c, a: at(c.at, -1.6), b: L(c.until).end + 0.5 }));
+  const callEl = el('div', 'tv-call', $('tv'), `<div class="av">👩</div><div class="nm"></div><div class="st"></div><div class="wave">${'<i></i>'.repeat(9)}</div>`);
+  const waveBars = [...callEl.querySelectorAll('.wave i')];
 
   // ---------- camera ----------
-  const shotPos = s => s === 'wide' ? [960, 540, 1] : s.startsWith('two:') ? (([a, b]) => [(SEAT[a] + SEAT[b]) / 2, 520, 1.3])(s.slice(4).split(',')) : [SEAT[s], HEAD_Y, 1.75];
+  const shotPos = s => s === 'wide' ? [960, 540, 1] : s.startsWith('two:') ? (([a, b]) => [(SEAT[a] + SEAT[b]) / 2, 520, 1.3])(s.slice(4).split(','))
+    : SEAT[s] ? [SEAT[s], HEAD_Y, 1.75] : [TVX, 390, 1.3];
   const RECAPK = new Set((cfg.recap?.items || []).map(x => x[0]));
   const camKeys = [];
   let prev = null;
@@ -164,7 +171,7 @@ export async function createPodcast(cfg) {
     let shot;
     if (n === 1 && c.scene_id !== 1) shot = 'wide';
     else if (CARDS[k] || k === cfg.phone?.at || RECAPK.has(k) || words <= 5) shot = c.character;
-    else if (prev && prev !== c.character && Math.abs(NAMES.indexOf(prev) - NAMES.indexOf(c.character)) === 1 && i % 2) shot = `two:${prev},${c.character}`;
+    else if (prev && prev !== c.character && SEAT[prev] && SEAT[c.character] && Math.abs(NAMES.indexOf(prev) - NAMES.indexOf(c.character)) === 1 && i % 2) shot = `two:${prev},${c.character}`;
     else if (i % 4 === 0) shot = 'wide';
     else shot = c.character;
     if (k === '1.1') shot = 'bruno';
@@ -216,7 +223,7 @@ export async function createPodcast(cfg) {
     for (const [i, n] of NAMES.entries()) {
       A[n].place(SEAT[n], SEAT_Y, SEAT_K);
       const st = charState(n, t, 3 + i * 4);
-      const dir = n === talker ? [0, 0] : [Math.sign(SEAT[talker] - SEAT[n]) * 0.7, 0];
+      const dir = n === talker ? [0, 0] : SEAT[talker] ? [Math.sign(SEAT[talker] - SEAT[n]) * 0.7, 0] : [clamp((TVX - SEAT[n]) / 700, -0.8, 0.8), -0.7];
       A[n].p.apply({ ...st, y: idleBob(t + i * 0.7) * 0.6, look: dir });
     }
     let s = 1; for (let k = 1; k <= NS; k++) if (t >= T.sc[k]) s = k;
@@ -224,7 +231,7 @@ export async function createPodcast(cfg) {
     for (const c of cardList) {
       const o = t < c.a || t > c.b ? 0 : Math.min(prog(t, c.a, 0.3), 1 - prog(t, c.b - 0.3, 0.3));
       if (o <= 0) { c.e.style.opacity = 0; continue; }
-      const left = toScreenX(SEAT[c.speaker]) > W / 2 + 40;
+      const left = SEAT[c.speaker] ? toScreenX(SEAT[c.speaker]) > W / 2 + 40 : false;
       const k = ease.back(prog(t, c.a, 0.4));
       if (c.e.classList.contains('nphone')) c.e.style.left = (left ? 120 : 1330) + 'px';
       else { c.e.classList.toggle('L', left); c.e.classList.toggle('R', !left); }
@@ -234,6 +241,16 @@ export async function createPodcast(cfg) {
         const d = n.dataset, v = +d.to * ease.out(prog(t, c.a + 0.3, +(d.dur || 1.8)));
         n.textContent = (d.pre || '') + v.toLocaleString('en-US', { minimumFractionDigits: +(d.dec || 0), maximumFractionDigits: +(d.dec || 0) }) + (d.suf || '');
       }
+    }
+    const call = CALLS.find(c => t >= c.a && t <= c.b);
+    $('tv').classList.toggle('calling', !!call);
+    if (call) {
+      callEl.querySelector('.nm').textContent = call.name || 'NANAY ❤️';
+      const ringing = t < at(call.at, 0.6);
+      callEl.querySelector('.st').textContent = ringing ? 'tumatawag…' : `voice call · ${Math.floor((t - call.a) / 60)}:${String(Math.floor(t - call.a) % 60).padStart(2, '0')}`;
+      callEl.style.transform = ringing ? `rotate(${Math.sin(t * 40) * 1.2}deg)` : '';
+      const live = cue && !SEAT[cue.character];
+      waveBars.forEach((b, i) => { b.style.height = (live ? 10 + 46 * Math.abs(Math.sin(t * (7 + i * 1.3) + i)) * (0.5 + 0.5 * Math.sin(t * 3.1 + i * 0.7) ** 2) : 6) + 'px'; });
     }
     if (NP) [...NP.querySelectorAll('.msg')].forEach((m, i) => { const q = prog(t, NPW.a + 0.5 + i * 1.6, 0.3); m.style.opacity = q; m.style.transform = `scale(${0.8 + 0.2 * ease.back(q)})`; });
     const tk = Math.min(prog(t, at('1.1', 0.3), 0.4), 1 - prog(t, at('1.2', 2.2), 0.4));
@@ -253,6 +270,7 @@ export async function createPodcast(cfg) {
   for (const [k, d, name] of cfg.snd || []) sfx.push({ t: at(k, d), name });
   for (const c of cardList) if (!c.sticky && !c.e.classList.contains('nphone')) sfx.push({ t: c.a, name: 'pop' });
   if (cfg.recap) for (const [k] of cfg.recap.items) sfx.push({ t: at(k, 0.1), name: 'ping' });
+  for (const c of CALLS) sfx.push({ t: c.a + 0.1, name: 'buzz' }, { t: c.a + 0.2, name: 'ping' }, { t: c.a + 0.9, name: 'ping' }, { t: c.b - 0.3, name: 'tap' });
   const music = (cfg.music || [[1, 'warm']]).map(([s, mood]) => ({ t: +(T.sc[s] + INTRO).toFixed(3), mood }));
   const marks = Object.fromEntries(CHAPTERS.map((c, i) => [`${c[0]} · ${c[1]}`, +(T.sc[i + 1] + INTRO).toFixed(2)]));
   window.__ep = {

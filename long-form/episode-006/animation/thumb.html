@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tl">
+<head><meta charset="utf-8"><title>Kapihan ni Bruno Ep. 6 · thumbnail</title>
+<style>
+  /* Variant F, "December roundup": deep green with a parol, four news tiles in a 2x2 grid on the left, title right, cast bottom-right. */
+  html, body { margin: 0; background: #000; }
+  #t { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "Segoe UI Black", "Arial Black", Arial, sans-serif;
+       background: radial-gradient(80% 90% at 75% 30%, #2E8A5A 0%, #17573A 45%, #0B2A1C 100%); }
+  .lights { position: absolute; left: 0; top: 0; width: 1280px; height: 60px; }
+  .parol { position: absolute; right: 60px; top: 70px; width: 170px; transform: rotate(8deg); filter: drop-shadow(0 0 26px #FFD66B); }
+  #cast { position: absolute; inset: 0; }
+  .grid { position: absolute; left: 40px; top: 120px; display: grid; grid-template-columns: 220px 220px; gap: 18px; transform: rotate(-3deg); }
+  .tile { height: 190px; border-radius: 22px; border: 7px solid #1A1210; background: #FFF8EC; color: #1A1210; display: flex; flex-direction: column; align-items: center; justify-content: center;
+          box-shadow: 10px 12px 0 rgba(0,0,0,.35); text-align: center; }
+  .tile i { font-style: normal; font-size: 86px; line-height: 1; }
+  .tile b { font-size: 30px; margin-top: 8px; letter-spacing: 1px; }
+  .tile.r { background: #FFD9D3; } .tile.y { background: #FFF1C4; } .tile.b { background: #D6E6F7; } .tile.g { background: #D8F0DE; }
+  .h1 { position: absolute; right: 40px; top: 230px; width: 700px; text-align: right; font-size: 90px; line-height: .95; color: #FFF8EC;
+        -webkit-text-stroke: 15px #1A1210; paint-order: stroke fill; transform: rotate(-2deg); }
+  .h1 em { font-style: normal; color: #FFD66B; }
+  .show { position: absolute; left: 40px; top: 30px; background: #FFD66B; color: #1A1210; font-size: 24px; padding: 4px 12px; border: 5px solid #1A1210; border-radius: 10px; transform: rotate(-2deg); z-index: 2; }
+  .ep { position: absolute; left: 50px; bottom: 26px; color: #FFF8EC; font-size: 28px; -webkit-text-stroke: 6px #1A1210; paint-order: stroke fill; }
+</style></head>
+<body>
+<div id="t">
+  <svg class="lights" viewBox="0 0 1280 60"><path d="M0 10 Q 160 50 320 12 T 640 12 T 960 12 T 1280 10" fill="none" stroke="#0B2A1C" stroke-width="4"/>
+    <g>${''}</g></svg>
+  <svg class="parol" viewBox="-100 -100 200 260"><g stroke="#1A1210" stroke-width="6" stroke-linejoin="round">
+    <path d="M0 -90 L22 -30 L86 -28 L36 10 L54 72 L0 36 L-54 72 L-36 10 L-86 -28 L-22 -30 Z" fill="#FFD66B"/>
+    <circle r="26" fill="#E0503F"/>
+    <path d="M-40 70 q-6 50 -20 80 M0 40 q0 60 -4 110 M40 70 q6 50 20 80" fill="none" stroke="#E0503F" stroke-width="10"/></g></svg>
+  <div id="cast"></div>
+  <div class="grid">
+    <div class="tile y"><i>₱</i><b>PISO</b></div>
+    <div class="tile r"><i>📣</i><b>RALLY</b></div>
+    <div class="tile b"><i>🌧️</i><b>BAHA</b></div>
+    <div class="tile g"><i>🎁</i><b>PASKO</b></div>
+  </div>
+  <div class="h1">PAANO <em>MAKAKARAOS</em><br>NGAYONG<br>DISYEMBRE?</div>
+  <div class="show">KAPIHAN NI BRUNO · PODCAST</div>
+  <div class="ep">EP. 6 · 4 BALITA · MAY FACT-CHECK</div>
+</div>
+<script type="module">
+import { actor } from '/studio/engine.js';
+// string lights along the top
+const g = document.querySelector('.lights g'), cols = ['#E0503F', '#FFD66B', '#6FD3FF', '#8FE07A'];
+g.innerHTML = [...Array(16)].map((_, i) => { const x = 40 + i * 80, y = 12 + 26 * Math.abs(Math.sin((x / 320) * Math.PI)) * 0.9;
+  return `<circle cx="${x}" cy="${y + 12}" r="11" fill="${cols[i % 4]}" stroke="#0B2A1C" stroke-width="3"/>`; }).join('');
+const cast = document.getElementById('cast');
+const bruno = await actor(cast, 'bruno', { anchor: [0, 500] });
+bruno.place(545, 1150, 0.9); bruno.p.apply({ expression: 'worried', pose: 'cup', look: [-0.5, -0.2] });
+window.__ep = { duration: 1, fps: 30, seek() { return true; } };
+document.title = 'ready';
+</script>
+</body>
+</html>

@@ -1,0 +1,1516 @@
+{
+  "code": "bp06",
+  "music_gain": 0.26,
+  "duration": 807.3699999999994,
+  "intro": 0,
+  "outro_start": 804.17,
+  "cues": [
+    {
+      "id": "bp06_scene01_line01",
+      "character": "bruno",
+      "start": 0.4,
+      "end": 3.964,
+      "wav": "audio/dialogue/temp/bp06_scene01_line01_bruno.wav",
+      "text": "Ako si Bruno. 9-to-5… at may kape pa ako."
+    },
+    {
+      "id": "bp06_scene01_line02",
+      "character": "bruno",
+      "start": 5.144,
+      "end": 14.136,
+      "wav": "audio/dialogue/temp/bp06_scene01_line02_bruno.wav",
+      "text": "Ito ang Kapihan ni Bruno, Episode 6. Ngayong linggo, iba ang format natin. Apat na balita. Isang tanong."
+    },
+    {
+      "id": "bp06_scene01_line03",
+      "character": "kevin",
+      "start": 14.516,
+      "end": 21.25,
+      "wav": "audio/dialogue/temp/bp06_scene01_line03_kevin.wav",
+      "text": "Kevin here! Head of Staplers. Ready na ang stapler ko. Apat na balita, apat na staple."
+    },
+    {
+      "id": "bp06_scene01_line04",
+      "character": "oscar",
+      "start": 21.63,
+      "end": 26.47,
+      "wav": "audio/dialogue/temp/bp06_scene01_line04_oscar.wav",
+      "text": "Oscar. Ako, ready na ang chichirya. Apat na balita, apat na supot."
+    },
+    {
+      "id": "bp06_scene01_line05",
+      "character": "vince",
+      "start": 26.85,
+      "end": 33.098,
+      "wav": "audio/dialogue/temp/bp06_scene01_line05_vince.wav",
+      "text": "Vince. Ako, ready na ang mga source. Apat na balita… mga labing-anim na link."
+    },
+    {
+      "id": "bp06_scene01_line06",
+      "character": "oscar",
+      "start": 33.478,
+      "end": 33.938,
+      "wav": "audio/dialogue/temp/bp06_scene01_line06_oscar.wav",
+      "text": "Ang dami."
+    },
+    {
+      "id": "bp06_scene01_line07",
+      "character": "vince",
+      "start": 34.318,
+      "end": 34.997,
+      "wav": "audio/dialogue/temp/bp06_scene01_line07_vince.wav",
+      "text": "Kulang pa nga."
+    },
+    {
+      "id": "bp06_scene01_line08",
+      "character": "bruno",
+      "start": 35.877,
+      "end": 39.396,
+      "wav": "audio/dialogue/temp/bp06_scene01_line08_bruno.wav",
+      "text": "Ang tanong natin ngayong linggo: paano ba makakaraos ngayong Disyembre?"
+    },
+    {
+      "id": "bp06_scene01_line09",
+      "character": "bruno",
+      "start": 39.776,
+      "end": 49.007,
+      "wav": "audio/dialogue/temp/bp06_scene01_line09_bruno.wav",
+      "text": "Pag-uusapan natin ang piso at presyo. Ang rally sa December 9. Ang baha, at ang El Niño. At siyempre, ang Pasko."
+    },
+    {
+      "id": "bp06_scene01_line10",
+      "character": "kevin",
+      "start": 49.387,
+      "end": 51.799,
+      "wav": "audio/dialogue/temp/bp06_scene01_line10_kevin.wav",
+      "text": "Tara na. Lumalamig na ang kape ko."
+    },
+    {
+      "id": "bp06_scene01_line11",
+      "character": "bruno",
+      "start": 52.179,
+      "end": 55.759,
+      "wav": "audio/dialogue/temp/bp06_scene01_line11_bruno.wav",
+      "text": "Hindi lumalamig ang kape ko. Mainit lang ang kape."
+    },
+    {
+      "id": "bp06_scene02_line01",
+      "character": "oscar",
+      "start": 58.639,
+      "end": 66,
+      "wav": "audio/dialogue/temp/bp06_scene02_line01_oscar.wav",
+      "text": "Uy, good news muna! Bumaba ang gasolina! Pagdating ng December 2, mga dalawa hanggang apat na piso kada litro ang bawas!"
+    },
+    {
+      "id": "bp06_scene02_line02",
+      "character": "vince",
+      "start": 66.38,
+      "end": 73.007,
+      "wav": "audio/dialogue/temp/bp06_scene02_line02_vince.wav",
+      "text": "Totoo 'yan. Ayon sa oil price watch, dos-kuwarenta hanggang tres-nobenta ang bawas sa gasolina."
+    },
+    {
+      "id": "bp06_scene02_line03",
+      "character": "oscar",
+      "start": 73.387,
+      "end": 75.458,
+      "wav": "audio/dialogue/temp/bp06_scene02_line03_oscar.wav",
+      "text": "O, 'di ba? Pasko na talaga!"
+    },
+    {
+      "id": "bp06_scene02_line04",
+      "character": "vince",
+      "start": 75.838,
+      "end": 77.425,
+      "wav": "audio/dialogue/temp/bp06_scene02_line04_vince.wav",
+      "text": "Technically… mahina rin ang piso."
+    },
+    {
+      "id": "bp06_scene02_line05",
+      "character": "oscar",
+      "start": 77.805,
+      "end": 79.921,
+      "wav": "audio/dialogue/temp/bp06_scene02_line05_oscar.wav",
+      "text": "Ayan na. Ayan na naman siya."
+    },
+    {
+      "id": "bp06_scene02_line06",
+      "character": "vince",
+      "start": 80.701,
+      "end": 87.649,
+      "wav": "audio/dialogue/temp/bp06_scene02_line06_vince.wav",
+      "text": "Noong Lunes, nagsara ang piso sa 63.79 kada dolyar. Mas mahina kaysa noong Biyernes."
+    },
+    {
+      "id": "bp06_scene02_line07",
+      "character": "kevin",
+      "start": 88.029,
+      "end": 88.86,
+      "wav": "audio/dialogue/temp/bp06_scene02_line07_kevin.wav",
+      "text": "Bakit naman humina?"
+    },
+    {
+      "id": "bp06_scene02_line08",
+      "character": "vince",
+      "start": 89.24,
+      "end": 97.622,
+      "wav": "audio/dialogue/temp/bp06_scene02_line08_vince.wav",
+      "text": "Ayon sa mga analyst, lumakas ang dolyar. Inaasahan kasi ng merkado na magtataas pa ng interes ang Federal Reserve ng Amerika."
+    },
+    {
+      "id": "bp06_scene02_line09",
+      "character": "bruno",
+      "start": 98.002,
+      "end": 102.126,
+      "wav": "audio/dialogue/temp/bp06_scene02_line09_bruno.wav",
+      "text": "Ano'ng ibig sabihin niyan sa akin? Wala naman akong dolyar."
+    },
+    {
+      "id": "bp06_scene02_line10",
+      "character": "vince",
+      "start": 102.506,
+      "end": 113.315,
+      "wav": "audio/dialogue/temp/bp06_scene02_line10_vince.wav",
+      "text": "Kapag mahina ang piso, mas mahal ang mga inaangkat. Langis, ilang pagkain, gadget. Kaya kahit bumaba ang gasolina ngayon, may tulak pa rin pataas ang presyo."
+    },
+    {
+      "id": "bp06_scene02_line11",
+      "character": "kevin",
+      "start": 113.695,
+      "end": 114.494,
+      "wav": "audio/dialogue/temp/bp06_scene02_line11_kevin.wav",
+      "text": "At ang inflation?"
+    },
+    {
+      "id": "bp06_scene02_line12",
+      "character": "vince",
+      "start": 114.874,
+      "end": 128.314,
+      "wav": "audio/dialogue/temp/bp06_scene02_line12_vince.wav",
+      "text": "Noong Oktubre, 7.8 percent ang inflation. Pinakamabilis sa mga apat na taon. Ang core inflation, 5.4 percent. Pinakamataas mula Setyembre 2023."
+    },
+    {
+      "id": "bp06_scene02_line13",
+      "character": "vince",
+      "start": 128.694,
+      "end": 133.68,
+      "wav": "audio/dialogue/temp/bp06_scene02_line13_vince.wav",
+      "text": "At ang bigas noong Oktubre, mga 20.7 percent ang itinaas, taon-taon."
+    },
+    {
+      "id": "bp06_scene02_line14",
+      "character": "bruno",
+      "start": 134.06,
+      "end": 136.267,
+      "wav": "audio/dialogue/temp/bp06_scene02_line14_bruno.wav",
+      "text": "Kaya pala parang lumiliit ang sinaing ko."
+    },
+    {
+      "id": "bp06_scene02_line15",
+      "character": "vince",
+      "start": 137.147,
+      "end": 152.656,
+      "wav": "audio/dialogue/temp/bp06_scene02_line15_vince.wav",
+      "text": "Dahil diyan, apat na beses nang nagtaas ng interes ang Bangko Sentral ngayong taon. Nasa 5.50 percent na. At may meeting ulit sila sa December 17. Sabi ng ilang analyst, baka mas maliit na pagtaas na lang."
+    },
+    {
+      "id": "bp06_scene02_line16",
+      "character": "oscar",
+      "start": 153.036,
+      "end": 156.681,
+      "wav": "audio/dialogue/temp/bp06_scene02_line16_oscar.wav",
+      "text": "Teka, ano'ng pakialam ko sa interes? Wala naman akong utang."
+    },
+    {
+      "id": "bp06_scene02_line17",
+      "character": "kevin",
+      "start": 157.061,
+      "end": 159.27,
+      "wav": "audio/dialogue/temp/bp06_scene02_line17_kevin.wav",
+      "text": "Oscar. Yung credit card mo."
+    },
+    {
+      "id": "bp06_scene02_line18",
+      "character": "oscar",
+      "start": 159.65,
+      "end": 161.029,
+      "wav": "audio/dialogue/temp/bp06_scene02_line18_oscar.wav",
+      "text": "…Ay. Oo nga."
+    },
+    {
+      "id": "bp06_scene02_line19",
+      "character": "vince",
+      "start": 161.909,
+      "end": 171.58,
+      "wav": "audio/dialogue/temp/bp06_scene02_line19_vince.wav",
+      "text": "Kapag tumaas ang interes, mas mahal mangutang. Car loan, housing loan, credit card. Pero ang ipon mo sa bangko, puwedeng tumubo nang kaunti."
+    },
+    {
+      "id": "bp06_scene02_line20",
+      "character": "bruno",
+      "start": 171.96,
+      "end": 177.137,
+      "wav": "audio/dialogue/temp/bp06_scene02_line20_bruno.wav",
+      "text": "So ang aral: bawasan ang utang, damihan ang ipon. Madali lang sabihin."
+    },
+    {
+      "id": "bp06_scene02_line21",
+      "character": "bruno",
+      "start": 179.117,
+      "end": 182.934,
+      "wav": "audio/dialogue/temp/bp06_scene02_line21_bruno.wav",
+      "text": "Saglit. Si Nanay. Hello, 'Nay?"
+    },
+    {
+      "id": "bp06_scene02_line22",
+      "character": "nanay",
+      "start": 183.314,
+      "end": 190.462,
+      "wav": "audio/dialogue/temp/bp06_scene02_line22_nanay.wav",
+      "text": "Anak! Sabi ng Tita mo, mas malaki raw ang padala niya ngayon. Pareho lang naman ang dolyar na pinadala niya!"
+    },
+    {
+      "id": "bp06_scene02_line23",
+      "character": "bruno",
+      "start": 190.842,
+      "end": 196.026,
+      "wav": "audio/dialogue/temp/bp06_scene02_line23_bruno.wav",
+      "text": "Kasi po, 'Nay, mahina ang piso. Mas maraming piso ang katapat ng bawat dolyar."
+    },
+    {
+      "id": "bp06_scene02_line24",
+      "character": "nanay",
+      "start": 196.406,
+      "end": 198.279,
+      "wav": "audio/dialogue/temp/bp06_scene02_line24_nanay.wav",
+      "text": "Ay, maganda pala ang mahinang piso!"
+    },
+    {
+      "id": "bp06_scene02_line25",
+      "character": "vince",
+      "start": 198.659,
+      "end": 202.063,
+      "wav": "audio/dialogue/temp/bp06_scene02_line25_vince.wav",
+      "text": "Para sa may padala, oo. Para sa namamalengke… hindi."
+    },
+    {
+      "id": "bp06_scene02_line26",
+      "character": "nanay",
+      "start": 202.443,
+      "end": 206.926,
+      "wav": "audio/dialogue/temp/bp06_scene02_line26_nanay.wav",
+      "text": "Sino 'yon? Si Vince? Pakisabi, kumain siya."
+    },
+    {
+      "id": "bp06_scene02_line27",
+      "character": "vince",
+      "start": 207.306,
+      "end": 208.753,
+      "wav": "audio/dialogue/temp/bp06_scene02_line27_vince.wav",
+      "text": "Kumain na po ako, Tita."
+    },
+    {
+      "id": "bp06_scene02_line28",
+      "character": "nanay",
+      "start": 209.133,
+      "end": 213.87,
+      "wav": "audio/dialogue/temp/bp06_scene02_line28_nanay.wav",
+      "text": "Hindi lang kape ang merienda, ha. Sige, anak. Bye!"
+    },
+    {
+      "id": "bp06_scene02_line29",
+      "character": "bruno",
+      "start": 214.25,
+      "end": 214.954,
+      "wav": "audio/dialogue/temp/bp06_scene02_line29_bruno.wav",
+      "text": "Bye, 'Nay."
+    },
+    {
+      "id": "bp06_scene02_line30",
+      "character": "bruno",
+      "start": 215.834,
+      "end": 226.761,
+      "wav": "audio/dialogue/temp/bp06_scene02_line30_bruno.wav",
+      "text": "Sa bulsa ni Bruno: mas mahal ang inaangkat, mas mahal mangutang, pero mas malaki ang padala. Kaya kung may OFW sa pamilya, ngayon ang panahon para mag-ipon, hindi para mag-shopping."
+    },
+    {
+      "id": "bp06_scene03_line01",
+      "character": "kevin",
+      "start": 229.641,
+      "end": 235.387,
+      "wav": "audio/dialogue/temp/bp06_scene03_line01_kevin.wav",
+      "text": "Next topic. Guys, may nagtanong sa group chat. Pupunta raw ba tayo sa rally sa December 9?"
+    },
+    {
+      "id": "bp06_scene03_line02",
+      "character": "oscar",
+      "start": 235.767,
+      "end": 236.267,
+      "wav": "audio/dialogue/temp/bp06_scene03_line02_oscar.wav",
+      "text": "Anong rally?"
+    },
+    {
+      "id": "bp06_scene03_line03",
+      "character": "vince",
+      "start": 236.647,
+      "end": 249.927,
+      "wav": "audio/dialogue/temp/bp06_scene03_line03_vince.wav",
+      "text": "Ayon sa mga ulat, nanawagan ang CBCP, ang samahan ng mga obispong Katoliko, sa mga mananampalataya na sumama sa isang rally laban sa korapsyon sa December 9. International Anti-Corruption Day 'yon."
+    },
+    {
+      "id": "bp06_scene03_line04",
+      "character": "vince",
+      "start": 250.307,
+      "end": 263.229,
+      "wav": "audio/dialogue/temp/bp06_scene03_line04_vince.wav",
+      "text": "Ang mga organizer: ang Inter-Religious Leaders' Council for National Transformation at ang White Ribbon Movement. Magsisimula sa misa sa EDSA Shrine, tapos lalakad papunta sa People Power Monument."
+    },
+    {
+      "id": "bp06_scene03_line05",
+      "character": "vince",
+      "start": 263.609,
+      "end": 274.564,
+      "wav": "audio/dialogue/temp/bp06_scene03_line05_vince.wav",
+      "text": "Ang hinihingi nila: ituloy at bilisan ang imbestigasyon sa korapsyon sa flood control, at ibalik ang pera. Wala pa kaming nakitang pahayag ng Malacañang tungkol sa rally na ito."
+    },
+    {
+      "id": "bp06_scene03_line06",
+      "character": "bruno",
+      "start": 274.944,
+      "end": 285.716,
+      "wav": "audio/dialogue/temp/bp06_scene03_line06_bruno.wav",
+      "text": "Bago tayo magtuloy, linawin natin. Hindi namin sasabihin kung dapat kang pumunta o hindi. Ikaw ang bahala diyan. Ang gagawin namin: ipaliwanag."
+    },
+    {
+      "id": "bp06_scene03_line07",
+      "character": "kevin",
+      "start": 286.096,
+      "end": 289.895,
+      "wav": "audio/dialogue/temp/bp06_scene03_line07_kevin.wav",
+      "text": "Okay. Legal ba 'yon? Puwede ba talagang mag-rally?"
+    },
+    {
+      "id": "bp06_scene03_line08",
+      "character": "vince",
+      "start": 290.275,
+      "end": 299.015,
+      "wav": "audio/dialogue/temp/bp06_scene03_line08_vince.wav",
+      "text": "Ayon sa Konstitusyon, may karapatan ang mamamayan na mapayapang magtipon at magpahayag ng hinaing sa gobyerno. Nasa Bill of Rights 'yan."
+    },
+    {
+      "id": "bp06_scene03_line09",
+      "character": "vince",
+      "start": 299.395,
+      "end": 311.585,
+      "wav": "audio/dialogue/temp/bp06_scene03_line09_vince.wav",
+      "text": "Pero may batas din, ang Public Assembly Act. Karaniwan, kailangan ng permit para sa rally sa pampublikong lugar. Maliban sa mga freedom park, at sa ilang pribadong lugar o campus."
+    },
+    {
+      "id": "bp06_scene03_line10",
+      "character": "oscar",
+      "start": 311.965,
+      "end": 313.914,
+      "wav": "audio/dialogue/temp/bp06_scene03_line10_oscar.wav",
+      "text": "Kailangan ko rin ba ng permit kung pupunta ako?"
+    },
+    {
+      "id": "bp06_scene03_line11",
+      "character": "vince",
+      "start": 314.294,
+      "end": 317.645,
+      "wav": "audio/dialogue/temp/bp06_scene03_line11_vince.wav",
+      "text": "Hindi ikaw. Ang organizer ang kumukuha."
+    },
+    {
+      "id": "bp06_scene03_line12",
+      "character": "oscar",
+      "start": 318.025,
+      "end": 320.825,
+      "wav": "audio/dialogue/temp/bp06_scene03_line12_oscar.wav",
+      "text": "Buti na lang. Wala akong permit sa kahit ano."
+    },
+    {
+      "id": "bp06_scene03_line13",
+      "character": "kevin",
+      "start": 321.605,
+      "end": 323.538,
+      "wav": "audio/dialogue/temp/bp06_scene03_line13_kevin.wav",
+      "text": "At kung pupunta ka, ano'ng dapat dalhin?"
+    },
+    {
+      "id": "bp06_scene03_line14",
+      "character": "bruno",
+      "start": 323.918,
+      "end": 334.472,
+      "wav": "audio/dialogue/temp/bp06_scene03_line14_bruno.wav",
+      "text": "Tubig. Payong o sombrero. Charged na cellphone. Konting pamasahe. At kasama. Huwag pumunta nang mag-isa."
+    },
+    {
+      "id": "bp06_scene03_line15",
+      "character": "vince",
+      "start": 334.852,
+      "end": 341.723,
+      "wav": "audio/dialogue/temp/bp06_scene03_line15_vince.wav",
+      "text": "Alamin ang daan pauwi. Lumayo sa gulo kung may gulo. At sundin ang mga marshal at awtoridad."
+    },
+    {
+      "id": "bp06_scene03_line16",
+      "character": "oscar",
+      "start": 342.103,
+      "end": 342.746,
+      "wav": "audio/dialogue/temp/bp06_scene03_line16_oscar.wav",
+      "text": "At chichirya."
+    },
+    {
+      "id": "bp06_scene03_line17",
+      "character": "bruno",
+      "start": 343.126,
+      "end": 344.588,
+      "wav": "audio/dialogue/temp/bp06_scene03_line17_bruno.wav",
+      "text": "Hindi 'yan required, Oscar."
+    },
+    {
+      "id": "bp06_scene03_line18",
+      "character": "oscar",
+      "start": 344.968,
+      "end": 346.075,
+      "wav": "audio/dialogue/temp/bp06_scene03_line18_oscar.wav",
+      "text": "Para sa akin, required."
+    },
+    {
+      "id": "bp06_scene03_line19",
+      "character": "kevin",
+      "start": 346.955,
+      "end": 349.453,
+      "wav": "audio/dialogue/temp/bp06_scene03_line19_kevin.wav",
+      "text": "Paano kung hindi ka pupunta, pero may pakialam ka pa rin?"
+    },
+    {
+      "id": "bp06_scene03_line20",
+      "character": "vince",
+      "start": 349.833,
+      "end": 362.592,
+      "wav": "audio/dialogue/temp/bp06_scene03_line20_vince.wav",
+      "text": "Marami pang paraan. Basahin ang budget ng bayan, nasa website ng DBM. Sumulat o tumawag sa kinatawan mo sa Kongreso. At i-report ang anomalya sa tamang ahensya, gaya ng Ombudsman."
+    },
+    {
+      "id": "bp06_scene03_line21",
+      "character": "kevin",
+      "start": 362.972,
+      "end": 365.048,
+      "wav": "audio/dialogue/temp/bp06_scene03_line21_kevin.wav",
+      "text": "At may update tayo sa Episode 3, 'di ba?"
+    },
+    {
+      "id": "bp06_scene03_line22",
+      "character": "vince",
+      "start": 365.428,
+      "end": 371.933,
+      "wav": "audio/dialogue/temp/bp06_scene03_line22_vince.wav",
+      "text": "Oo. Ayon sa ulat, sinuspinde ng korte ang apat na opisyal ng DPWH na may kaugnayan sa graft case ni Zaldy Co."
+    },
+    {
+      "id": "bp06_scene03_line23",
+      "character": "vince",
+      "start": 372.313,
+      "end": 380.504,
+      "wav": "audio/dialogue/temp/bp06_scene03_line23_vince.wav",
+      "text": "Pero tandaan. Ang suspension, hindi pa hatol. Inaakusahan pa lang sila. Tuloy pa ang kaso."
+    },
+    {
+      "id": "bp06_scene03_line24",
+      "character": "bruno",
+      "start": 380.884,
+      "end": 388.5,
+      "wav": "audio/dialogue/temp/bp06_scene03_line24_bruno.wav",
+      "text": "Sa bulsa ni Bruno: kahit saan ka tumayo, pera natin ang pinag-uusapan. Kaya dapat alam natin kung saan ito napupunta."
+    },
+    {
+      "id": "bp06_scene04_line01",
+      "character": "bruno",
+      "start": 391.38,
+      "end": 392.524,
+      "wav": "audio/dialogue/temp/bp06_scene04_line01_bruno.wav",
+      "text": "Seryoso muna tayo."
+    },
+    {
+      "id": "bp06_scene04_line02",
+      "character": "bruno",
+      "start": 393.704,
+      "end": 402.862,
+      "wav": "audio/dialogue/temp/bp06_scene04_line02_bruno.wav",
+      "text": "Sa Catanduanes, apat ang nasawi dahil sa landslide at baha. Sa Rizal naman, tumaas ang ilog, at may mga residente at turistang na-stranded."
+    },
+    {
+      "id": "bp06_scene04_line03",
+      "character": "bruno",
+      "start": 403.242,
+      "end": 406.772,
+      "wav": "audio/dialogue/temp/bp06_scene04_line03_bruno.wav",
+      "text": "Sa mga pamilya ng nasawi, pakikiramay po mula sa aming apat."
+    },
+    {
+      "id": "bp06_scene04_line04",
+      "character": "kevin",
+      "start": 407.752,
+      "end": 408.533,
+      "wav": "audio/dialogue/temp/bp06_scene04_line04_kevin.wav",
+      "text": "Pakikiramay po."
+    },
+    {
+      "id": "bp06_scene04_line05",
+      "character": "oscar",
+      "start": 408.913,
+      "end": 409.666,
+      "wav": "audio/dialogue/temp/bp06_scene04_line05_oscar.wav",
+      "text": "Pakikiramay po."
+    },
+    {
+      "id": "bp06_scene04_line06",
+      "character": "vince",
+      "start": 410.046,
+      "end": 410.976,
+      "wav": "audio/dialogue/temp/bp06_scene04_line06_vince.wav",
+      "text": "Pakikiramay po."
+    },
+    {
+      "id": "bp06_scene04_line07",
+      "character": "bruno",
+      "start": 412.156,
+      "end": 413.956,
+      "wav": "audio/dialogue/temp/bp06_scene04_line07_bruno.wav",
+      "text": "Wala munang biruan sa part na 'to."
+    },
+    {
+      "id": "bp06_scene04_line08",
+      "character": "kevin",
+      "start": 414.936,
+      "end": 418.86,
+      "wav": "audio/dialogue/temp/bp06_scene04_line08_kevin.wav",
+      "text": "Pero Vince, nakakalito. Baha ngayon, pero El Niño raw ang susunod?"
+    },
+    {
+      "id": "bp06_scene04_line09",
+      "character": "vince",
+      "start": 419.24,
+      "end": 429.476,
+      "wav": "audio/dialogue/temp/bp06_scene04_line09_vince.wav",
+      "text": "Oo. Ayon sa mga ulat, dahil sa inaasahang El Niño, uunahin ng gobyerno ang mga infrastructure project na nagkakahalaga ng mga 437 bilyong piso."
+    },
+    {
+      "id": "bp06_scene04_line10",
+      "character": "vince",
+      "start": 429.856,
+      "end": 438.391,
+      "wav": "audio/dialogue/temp/bp06_scene04_line10_vince.wav",
+      "text": "Ayon sa PAGASA, pinakamalakas ang El Niño ngayong Nobyembre hanggang Disyembre, at tatagal ito hanggang unang kalahati ng 2027."
+    },
+    {
+      "id": "bp06_scene04_line11",
+      "character": "vince",
+      "start": 438.771,
+      "end": 443.913,
+      "wav": "audio/dialogue/temp/bp06_scene04_line11_vince.wav",
+      "text": "Mula Disyembre hanggang Abril, mas kaunti sa karaniwan ang ulan na inaasahan sa buong bansa."
+    },
+    {
+      "id": "bp06_scene04_line12",
+      "character": "oscar",
+      "start": 444.293,
+      "end": 446.662,
+      "wav": "audio/dialogue/temp/bp06_scene04_line12_oscar.wav",
+      "text": "Ano'ng ibig sabihin ng El Niño sa ordinaryong tao?"
+    },
+    {
+      "id": "bp06_scene04_line13",
+      "character": "vince",
+      "start": 447.042,
+      "end": 457.394,
+      "wav": "audio/dialogue/temp/bp06_scene04_line13_vince.wav",
+      "text": "Karaniwan, mas kaunting ulan. Puwedeng tamaan ang ani, kaya puwedeng maapektuhan ang presyo ng bigas at gulay. Puwede ring kumonti ang tubig sa mga dam."
+    },
+    {
+      "id": "bp06_scene04_line14",
+      "character": "bruno",
+      "start": 457.774,
+      "end": 463.919,
+      "wav": "audio/dialogue/temp/bp06_scene04_line14_bruno.wav",
+      "text": "Kaya habang may ulan pa, mag-ipon ng tubig nang tama. At magtipid na sa kuryente, ngayon pa lang."
+    },
+    {
+      "id": "bp06_scene04_line15",
+      "character": "kevin",
+      "start": 464.299,
+      "end": 465.516,
+      "wav": "audio/dialogue/temp/bp06_scene04_line15_kevin.wav",
+      "text": "At yung disaster insurance?"
+    },
+    {
+      "id": "bp06_scene04_line16",
+      "character": "vince",
+      "start": 465.896,
+      "end": 471.551,
+      "wav": "audio/dialogue/temp/bp06_scene04_line16_vince.wav",
+      "text": "Ayon sa ulat, nakakuha ang gobyerno ng tatlong taong disaster insurance para sa buong bansa."
+    },
+    {
+      "id": "bp06_scene04_line17",
+      "character": "vince",
+      "start": 471.931,
+      "end": 484.552,
+      "wav": "audio/dialogue/temp/bp06_scene04_line17_vince.wav",
+      "text": "Nagbabayad ito kapag marami ang naapektuhan ng sakuna, o kapag malaki ang pinsala ng bagyo o lindol. Pondo ito para mabilis makatulong ang gobyerno. Hindi ito insurance ng bawat pamilya."
+    },
+    {
+      "id": "bp06_scene04_line18",
+      "character": "bruno",
+      "start": 484.932,
+      "end": 488.001,
+      "wav": "audio/dialogue/temp/bp06_scene04_line18_bruno.wav",
+      "text": "Kaya ang bawat pamilya, kailangan pa rin ng sariling plano."
+    },
+    {
+      "id": "bp06_scene04_line19",
+      "character": "bruno",
+      "start": 489.981,
+      "end": 490.278,
+      "wav": "audio/dialogue/temp/bp06_scene04_line19_bruno.wav",
+      "text": "'Nay?"
+    },
+    {
+      "id": "bp06_scene04_line20",
+      "character": "nanay",
+      "start": 490.658,
+      "end": 496.141,
+      "wav": "audio/dialogue/temp/bp06_scene04_line20_nanay.wav",
+      "text": "Anak, napanood ko sa balita ang Catanduanes. Tingnan mo 'to. Ito ang go-bag ko."
+    },
+    {
+      "id": "bp06_scene04_line21",
+      "character": "kevin",
+      "start": 496.521,
+      "end": 498.611,
+      "wav": "audio/dialogue/temp/bp06_scene04_line21_kevin.wav",
+      "text": "Wow, Tita. Kumpleto."
+    },
+    {
+      "id": "bp06_scene04_line22",
+      "character": "nanay",
+      "start": 498.991,
+      "end": 507.721,
+      "wav": "audio/dialogue/temp/bp06_scene04_line22_nanay.wav",
+      "text": "Siyempre. Tubig, de-lata, flashlight, baterya, gamot, at kopya ng mga ID at papeles, nasa plastik para hindi mabasa."
+    },
+    {
+      "id": "bp06_scene04_line23",
+      "character": "vince",
+      "start": 508.101,
+      "end": 515.421,
+      "wav": "audio/dialogue/temp/bp06_scene04_line23_vince.wav",
+      "text": "Tama po, Tita. Idagdag lang po ang powerbank, pito, konting cash, at listahan ng mga emergency number."
+    },
+    {
+      "id": "bp06_scene04_line24",
+      "character": "nanay",
+      "start": 515.801,
+      "end": 518.242,
+      "wav": "audio/dialogue/temp/bp06_scene04_line24_nanay.wav",
+      "text": "Ikaw, anak? May go-bag ka?"
+    },
+    {
+      "id": "bp06_scene04_line25",
+      "character": "bruno",
+      "start": 518.622,
+      "end": 519.832,
+      "wav": "audio/dialogue/temp/bp06_scene04_line25_bruno.wav",
+      "text": "…May lanyard ako, 'Nay."
+    },
+    {
+      "id": "bp06_scene04_line26",
+      "character": "nanay",
+      "start": 520.812,
+      "end": 524.486,
+      "wav": "audio/dialogue/temp/bp06_scene04_line26_nanay.wav",
+      "text": "Hindi 'yan go-bag. Ayusin mo 'yan ngayong weekend. Bye!"
+    },
+    {
+      "id": "bp06_scene04_line27",
+      "character": "bruno",
+      "start": 524.866,
+      "end": 525.269,
+      "wav": "audio/dialogue/temp/bp06_scene04_line27_bruno.wav",
+      "text": "Opo."
+    },
+    {
+      "id": "bp06_scene04_line28",
+      "character": "oscar",
+      "start": 526.149,
+      "end": 528.803,
+      "wav": "audio/dialogue/temp/bp06_scene04_line28_oscar.wav",
+      "text": "Gagawa rin ako ng go-bag. Una kong ilalagay, chichirya."
+    },
+    {
+      "id": "bp06_scene04_line29",
+      "character": "vince",
+      "start": 529.183,
+      "end": 533.14,
+      "wav": "audio/dialogue/temp/bp06_scene04_line29_vince.wav",
+      "text": "Technically… puwede 'yan. Pagkaing hindi kailangang lutuin."
+    },
+    {
+      "id": "bp06_scene04_line30",
+      "character": "oscar",
+      "start": 533.52,
+      "end": 535.51,
+      "wav": "audio/dialogue/temp/bp06_scene04_line30_oscar.wav",
+      "text": "Sa wakas! Tama rin ako!"
+    },
+    {
+      "id": "bp06_scene04_line31",
+      "character": "bruno",
+      "start": 536.29,
+      "end": 543.183,
+      "wav": "audio/dialogue/temp/bp06_scene04_line31_bruno.wav",
+      "text": "Sa bulsa ni Bruno: mas mura ang maghanda kaysa makabangon. Isang go-bag, isang family plan, ngayong buwan."
+    },
+    {
+      "id": "bp06_scene05_line01",
+      "character": "bruno",
+      "start": 546.063,
+      "end": 548.431,
+      "wav": "audio/dialogue/temp/bp06_scene05_line01_bruno.wav",
+      "text": "Okay. Pasko naman tayo."
+    },
+    {
+      "id": "bp06_scene05_line02",
+      "character": "kevin",
+      "start": 548.811,
+      "end": 550.967,
+      "wav": "audio/dialogue/temp/bp06_scene05_line02_kevin.wav",
+      "text": "Bruno, gaano katagal ang biyahe mo kahapon?"
+    },
+    {
+      "id": "bp06_scene05_line03",
+      "character": "bruno",
+      "start": 551.347,
+      "end": 554.626,
+      "wav": "audio/dialogue/temp/bp06_scene05_line03_bruno.wav",
+      "text": "Dalawang oras. Para sa walong kilometro."
+    },
+    {
+      "id": "bp06_scene05_line04",
+      "character": "oscar",
+      "start": 555.006,
+      "end": 556.422,
+      "wav": "audio/dialogue/temp/bp06_scene05_line04_oscar.wav",
+      "text": "Mas mabilis pa sigurong maglakad."
+    },
+    {
+      "id": "bp06_scene05_line05",
+      "character": "bruno",
+      "start": 556.802,
+      "end": 559.231,
+      "wav": "audio/dialogue/temp/bp06_scene05_line05_bruno.wav",
+      "text": "Naglakad ako. Sa dulo."
+    },
+    {
+      "id": "bp06_scene05_line06",
+      "character": "vince",
+      "start": 560.111,
+      "end": 570.358,
+      "wav": "audio/dialogue/temp/bp06_scene05_line06_vince.wav",
+      "text": "May konting good news. Ayon sa DPWH, itinigil muna nila ang re-blocking sa EDSA mula December 1 hanggang 24, para gumaan ang traffic ngayong Pasko."
+    },
+    {
+      "id": "bp06_scene05_line07",
+      "character": "vince",
+      "start": 570.738,
+      "end": 575.275,
+      "wav": "audio/dialogue/temp/bp06_scene05_line07_vince.wav",
+      "text": "At ayon sa Malacañang, may mga hakbang na ang gobyerno para sa ligtas na Pasko."
+    },
+    {
+      "id": "bp06_scene05_line08",
+      "character": "kevin",
+      "start": 575.655,
+      "end": 579.952,
+      "wav": "audio/dialogue/temp/bp06_scene05_line08_kevin.wav",
+      "text": "Next. Online shopping. Kasi doon talaga ako nauubos."
+    },
+    {
+      "id": "bp06_scene05_line09",
+      "character": "vince",
+      "start": 580.332,
+      "end": 582.333,
+      "wav": "audio/dialogue/temp/bp06_scene05_line09_vince.wav",
+      "text": "Tatlong red flag ng holiday scam."
+    },
+    {
+      "id": "bp06_scene05_line10",
+      "character": "vince",
+      "start": 582.713,
+      "end": 592.931,
+      "wav": "audio/dialogue/temp/bp06_scene05_line10_vince.wav",
+      "text": "Number one. Sobrang laking discount sa link na galing sa text o chat. Huwag i-click. Puntahan mismo ang official na app o website."
+    },
+    {
+      "id": "bp06_scene05_line11",
+      "character": "vince",
+      "start": 593.311,
+      "end": 600.879,
+      "wav": "audio/dialogue/temp/bp06_scene05_line11_vince.wav",
+      "text": "Number two. Seller na ayaw ng cash on delivery o ng official na checkout, at pinapabayad ka sa personal na account."
+    },
+    {
+      "id": "bp06_scene05_line12",
+      "character": "vince",
+      "start": 601.259,
+      "end": 609.647,
+      "wav": "audio/dialogue/temp/bp06_scene05_line12_vince.wav",
+      "text": "Number three. Text na may \"problema\" raw ang parcel mo, at may link para magbayad. Kung wala kang inorder, scam 'yan."
+    },
+    {
+      "id": "bp06_scene05_line13",
+      "character": "kevin",
+      "start": 610.027,
+      "end": 612.955,
+      "wav": "audio/dialogue/temp/bp06_scene05_line13_kevin.wav",
+      "text": "Na-receive ko 'yang number three. Tatlong beses."
+    },
+    {
+      "id": "bp06_scene05_line14",
+      "character": "bruno",
+      "start": 613.335,
+      "end": 614.178,
+      "wav": "audio/dialogue/temp/bp06_scene05_line14_bruno.wav",
+      "text": "Nag-order ka ba?"
+    },
+    {
+      "id": "bp06_scene05_line15",
+      "character": "kevin",
+      "start": 614.558,
+      "end": 615.008,
+      "wav": "audio/dialogue/temp/bp06_scene05_line15_kevin.wav",
+      "text": "Oo. Stapler."
+    },
+    {
+      "id": "bp06_scene05_line16",
+      "character": "bruno",
+      "start": 615.388,
+      "end": 615.886,
+      "wav": "audio/dialogue/temp/bp06_scene05_line16_bruno.wav",
+      "text": "Siyempre."
+    },
+    {
+      "id": "bp06_scene05_line17",
+      "character": "oscar",
+      "start": 616.866,
+      "end": 620.04,
+      "wav": "audio/dialogue/temp/bp06_scene05_line17_oscar.wav",
+      "text": "At ang pinakamahalaga sa lahat. Ang 13th month pay!"
+    },
+    {
+      "id": "bp06_scene05_line18",
+      "character": "vince",
+      "start": 620.42,
+      "end": 628.774,
+      "wav": "audio/dialogue/temp/bp06_scene05_line18_vince.wav",
+      "text": "Ayon sa batas, ang mga rank-and-file employee sa pribadong sektor ay dapat makatanggap ng 13th month pay sa o bago ang December 24."
+    },
+    {
+      "id": "bp06_scene05_line19",
+      "character": "vince",
+      "start": 629.154,
+      "end": 637.033,
+      "wav": "audio/dialogue/temp/bp06_scene05_line19_vince.wav",
+      "text": "Pinaalala ulit ito ng DOLE ngayong taon. Kasama rin ang mga nag-resign o natanggal, basta nakapagtrabaho ng kahit isang buwan."
+    },
+    {
+      "id": "bp06_scene05_line20",
+      "character": "bruno",
+      "start": 637.413,
+      "end": 647.504,
+      "wav": "audio/dialogue/temp/bp06_scene05_line20_bruno.wav",
+      "text": "At bago dumating, may plano na dapat. Bayaran muna ang utang na may mataas na interes. Ipon kahit kaunti. Tapos saka Noche Buena."
+    },
+    {
+      "id": "bp06_scene05_line21",
+      "character": "oscar",
+      "start": 647.884,
+      "end": 648.702,
+      "wav": "audio/dialogue/temp/bp06_scene05_line21_oscar.wav",
+      "text": "At saka chichirya."
+    },
+    {
+      "id": "bp06_scene05_line22",
+      "character": "bruno",
+      "start": 649.082,
+      "end": 651.418,
+      "wav": "audio/dialogue/temp/bp06_scene05_line22_bruno.wav",
+      "text": "Kasama na 'yon sa Noche Buena mo, Oscar."
+    },
+    {
+      "id": "bp06_scene05_line23",
+      "character": "kevin",
+      "start": 652.198,
+      "end": 655.546,
+      "wav": "audio/dialogue/temp/bp06_scene05_line23_kevin.wav",
+      "text": "At may isa pang good news. May bagong National Artists!"
+    },
+    {
+      "id": "bp06_scene05_line24",
+      "character": "vince",
+      "start": 655.926,
+      "end": 660.595,
+      "wav": "audio/dialogue/temp/bp06_scene05_line24_vince.wav",
+      "text": "Oo. Ayon sa ulat, pinarangalan ni Pangulong Marcos ang sampung bagong National Artist."
+    },
+    {
+      "id": "bp06_scene05_line25",
+      "character": "oscar",
+      "start": 660.975,
+      "end": 663.95,
+      "wav": "audio/dialogue/temp/bp06_scene05_line25_oscar.wav",
+      "text": "Hulaan ko. Yung nag-compose ng \"Jingle Bells\"?"
+    },
+    {
+      "id": "bp06_scene05_line26",
+      "character": "vince",
+      "start": 664.33,
+      "end": 668.172,
+      "wav": "audio/dialogue/temp/bp06_scene05_line26_vince.wav",
+      "text": "Hindi Pilipino 'yon, Oscar. At hindi ngayong taon."
+    },
+    {
+      "id": "bp06_scene05_line27",
+      "character": "vince",
+      "start": 668.952,
+      "end": 681.132,
+      "wav": "audio/dialogue/temp/bp06_scene05_line27_vince.wav",
+      "text": "Sa visual arts, sina Nunelucio Alvarado at Imelda Cajipe-Endaya. Sa literatura, sina Gregorio Brillantes at Nicanor Tiongson. Sa musika, si Alfredo Buenaventura."
+    },
+    {
+      "id": "bp06_scene05_line28",
+      "character": "vince",
+      "start": 681.512,
+      "end": 695.843,
+      "wav": "audio/dialogue/temp/bp06_scene05_line28_vince.wav",
+      "text": "Sa arkitektura, si Gabriel Formoso. Sa sayaw, si Nonoy Froilan. Sa teatro, si Teodoro Hilado. Sa pelikula at broadcast arts, si Bing Lao. At sa disenyo, si Patis Tesoro."
+    },
+    {
+      "id": "bp06_scene05_line29",
+      "character": "vince",
+      "start": 696.223,
+      "end": 701.939,
+      "wav": "audio/dialogue/temp/bp06_scene05_line29_vince.wav",
+      "text": "Apat sa kanila ang pinarangalan nang posthumous. Pumanaw na sila bago natanggap ang parangal."
+    },
+    {
+      "id": "bp06_scene05_line30",
+      "character": "bruno",
+      "start": 702.319,
+      "end": 708.447,
+      "wav": "audio/dialogue/temp/bp06_scene05_line30_bruno.wav",
+      "text": "Mabuhay ang mga alagad ng sining. Sila ang nagpapaalala na hindi lang presyo ang laman ng Pasko."
+    },
+    {
+      "id": "bp06_scene06_line01",
+      "character": "vince",
+      "start": 711.327,
+      "end": 714.054,
+      "wav": "audio/dialogue/temp/bp06_scene06_line01_vince.wav",
+      "text": "Mabilis na update sa mga napag-usapan natin dati."
+    },
+    {
+      "id": "bp06_scene06_line02",
+      "character": "vince",
+      "start": 714.434,
+      "end": 730.785,
+      "wav": "audio/dialogue/temp/bp06_scene06_line02_vince.wav",
+      "text": "Episode 4. Nagsimula na ang paglilitis kay dating Pangulong Rodrigo Duterte sa ICC. Nag-plead siya ng not guilty. At sa Senado, nakatakdang tumestigo si Vice President Sara Duterte sa December 4, sa kanyang impeachment trial."
+    },
+    {
+      "id": "bp06_scene06_line03",
+      "character": "vince",
+      "start": 731.165,
+      "end": 735.811,
+      "wav": "audio/dialogue/temp/bp06_scene06_line03_vince.wav",
+      "text": "Babalikan natin 'yan sa susunod na episode, kapag lumabas na ang opisyal na balita."
+    },
+    {
+      "id": "bp06_scene06_line04",
+      "character": "vince",
+      "start": 736.191,
+      "end": 745.078,
+      "wav": "audio/dialogue/temp/bp06_scene06_line04_vince.wav",
+      "text": "Episode 5. Ayon sa mga ulat, nakikipag-ugnayan ang gobyerno sa Russia para maibalik ang mga Pilipinong na-recruit sa kanilang militar."
+    },
+    {
+      "id": "bp06_scene06_line05",
+      "character": "bruno",
+      "start": 745.458,
+      "end": 749.972,
+      "wav": "audio/dialogue/temp/bp06_scene06_line05_bruno.wav",
+      "text": "Babantayan natin ang lahat ng 'yan. Facts muna, bago opinyon."
+    },
+    {
+      "id": "bp06_scene07_line01",
+      "character": "bruno",
+      "start": 752.852,
+      "end": 756.018,
+      "wav": "audio/dialogue/temp/bp06_scene07_line01_bruno.wav",
+      "text": "Okay, recap. Isang tip bawat isa."
+    },
+    {
+      "id": "bp06_scene07_line02",
+      "character": "vince",
+      "start": 756.398,
+      "end": 763.663,
+      "wav": "audio/dialogue/temp/bp06_scene07_line02_vince.wav",
+      "text": "Ako. Hintayin ang official na numero bago mag-panic. At basahin ang source, hindi lang ang headline."
+    },
+    {
+      "id": "bp06_scene07_line03",
+      "character": "kevin",
+      "start": 764.043,
+      "end": 768.997,
+      "wav": "audio/dialogue/temp/bp06_scene07_line03_kevin.wav",
+      "text": "Ako. I-double check ang link bago mag-checkout. Lalo na kung stapler."
+    },
+    {
+      "id": "bp06_scene07_line04",
+      "character": "oscar",
+      "start": 769.377,
+      "end": 771.829,
+      "wav": "audio/dialogue/temp/bp06_scene07_line04_oscar.wav",
+      "text": "Ako. Go-bag muna bago chichirya."
+    },
+    {
+      "id": "bp06_scene07_line05",
+      "character": "oscar",
+      "start": 772.209,
+      "end": 773.286,
+      "wav": "audio/dialogue/temp/bp06_scene07_line05_oscar.wav",
+      "text": "…Pero puwede namang pareho."
+    },
+    {
+      "id": "bp06_scene07_line06",
+      "character": "bruno",
+      "start": 774.266,
+      "end": 780.988,
+      "wav": "audio/dialogue/temp/bp06_scene07_line06_bruno.wav",
+      "text": "At ako. Ang 13th month, dapat may plano bago dumating. Hindi pagkatapos maubos."
+    },
+    {
+      "id": "bp06_scene07_line07",
+      "character": "vince",
+      "start": 781.368,
+      "end": 788.154,
+      "wav": "audio/dialogue/temp/bp06_scene07_line07_vince.wav",
+      "text": "Lahat ng source, nasa description. At dahil mabilis magbago ang balita, i-check ang pinakabagong update."
+    },
+    {
+      "id": "bp06_scene07_line08",
+      "character": "bruno",
+      "start": 788.534,
+      "end": 793.056,
+      "wav": "audio/dialogue/temp/bp06_scene07_line08_bruno.wav",
+      "text": "Ikaw, saan mapupunta ang 13th month mo? I-share mo sa comments."
+    },
+    {
+      "id": "bp06_scene07_line09",
+      "character": "kevin",
+      "start": 793.436,
+      "end": 796.595,
+      "wav": "audio/dialogue/temp/bp06_scene07_line09_kevin.wav",
+      "text": "Salamat sa pakikinig! Hanggang sa susunod na kwentuhan!"
+    },
+    {
+      "id": "bp06_scene07_line10",
+      "character": "bruno",
+      "start": 796.975,
+      "end": 802.09,
+      "wav": "audio/dialogue/temp/bp06_scene07_line10_bruno.wav",
+      "text": "Ako si Bruno. Ito ang Kapihan ni Bruno. If you know, you know."
+    }
+  ],
+  "sfx": [
+    {
+      "t": 57.139,
+      "name": "whoosh"
+    },
+    {
+      "t": 228.141,
+      "name": "whoosh"
+    },
+    {
+      "t": 389.88,
+      "name": "whoosh"
+    },
+    {
+      "t": 544.563,
+      "name": "whoosh"
+    },
+    {
+      "t": 709.827,
+      "name": "whoosh"
+    },
+    {
+      "t": 751.352,
+      "name": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "name": "tap"
+    },
+    {
+      "t": 15.716,
+      "name": "chunk"
+    },
+    {
+      "t": 22.63,
+      "name": "crinkle"
+    },
+    {
+      "t": 34.618,
+      "name": "rimshot"
+    },
+    {
+      "t": 53.979,
+      "name": "rimshot"
+    },
+    {
+      "t": 58.939,
+      "name": "coins"
+    },
+    {
+      "t": 76.038,
+      "name": "drop"
+    },
+    {
+      "t": 135.66,
+      "name": "rimshot"
+    },
+    {
+      "t": 159.85,
+      "name": "trombone"
+    },
+    {
+      "t": 210.633,
+      "name": "rimshot"
+    },
+    {
+      "t": 319.425,
+      "name": "rimshot"
+    },
+    {
+      "t": 345.768,
+      "name": "crunch"
+    },
+    {
+      "t": 519.622,
+      "name": "rimshot"
+    },
+    {
+      "t": 527.349,
+      "name": "crinkle"
+    },
+    {
+      "t": 533.92,
+      "name": "sparkle"
+    },
+    {
+      "t": 557.602,
+      "name": "rimshot"
+    },
+    {
+      "t": 582.713,
+      "name": "buzz"
+    },
+    {
+      "t": 614.958,
+      "name": "chunk"
+    },
+    {
+      "t": 617.166,
+      "name": "coins"
+    },
+    {
+      "t": 650.082,
+      "name": "rimshot"
+    },
+    {
+      "t": 652.498,
+      "name": "applause"
+    },
+    {
+      "t": 665.13,
+      "name": "rimshot"
+    },
+    {
+      "t": 772.609,
+      "name": "crinkle"
+    },
+    {
+      "t": 799.375,
+      "name": "sparkle"
+    },
+    {
+      "t": 39.926,
+      "name": "pop"
+    },
+    {
+      "t": 66.53,
+      "name": "pop"
+    },
+    {
+      "t": 80.851,
+      "name": "pop"
+    },
+    {
+      "t": 115.024,
+      "name": "pop"
+    },
+    {
+      "t": 128.844,
+      "name": "pop"
+    },
+    {
+      "t": 137.297,
+      "name": "pop"
+    },
+    {
+      "t": 162.059,
+      "name": "pop"
+    },
+    {
+      "t": 215.984,
+      "name": "pop"
+    },
+    {
+      "t": 236.797,
+      "name": "pop"
+    },
+    {
+      "t": 250.457,
+      "name": "pop"
+    },
+    {
+      "t": 263.759,
+      "name": "pop"
+    },
+    {
+      "t": 275.094,
+      "name": "pop"
+    },
+    {
+      "t": 290.425,
+      "name": "pop"
+    },
+    {
+      "t": 299.545,
+      "name": "pop"
+    },
+    {
+      "t": 324.068,
+      "name": "pop"
+    },
+    {
+      "t": 349.983,
+      "name": "pop"
+    },
+    {
+      "t": 365.578,
+      "name": "pop"
+    },
+    {
+      "t": 393.854,
+      "name": "pop"
+    },
+    {
+      "t": 419.39,
+      "name": "pop"
+    },
+    {
+      "t": 430.006,
+      "name": "pop"
+    },
+    {
+      "t": 438.921,
+      "name": "pop"
+    },
+    {
+      "t": 466.046,
+      "name": "pop"
+    },
+    {
+      "t": 472.081,
+      "name": "pop"
+    },
+    {
+      "t": 499.141,
+      "name": "pop"
+    },
+    {
+      "t": 508.251,
+      "name": "pop"
+    },
+    {
+      "t": 536.44,
+      "name": "pop"
+    },
+    {
+      "t": 560.261,
+      "name": "pop"
+    },
+    {
+      "t": 582.863,
+      "name": "pop"
+    },
+    {
+      "t": 593.461,
+      "name": "pop"
+    },
+    {
+      "t": 601.409,
+      "name": "pop"
+    },
+    {
+      "t": 620.57,
+      "name": "pop"
+    },
+    {
+      "t": 629.304,
+      "name": "pop"
+    },
+    {
+      "t": 637.563,
+      "name": "pop"
+    },
+    {
+      "t": 656.076,
+      "name": "pop"
+    },
+    {
+      "t": 669.102,
+      "name": "pop"
+    },
+    {
+      "t": 681.662,
+      "name": "pop"
+    },
+    {
+      "t": 714.584,
+      "name": "pop"
+    },
+    {
+      "t": 736.341,
+      "name": "pop"
+    },
+    {
+      "t": 788.684,
+      "name": "pop"
+    },
+    {
+      "t": 756.498,
+      "name": "ping"
+    },
+    {
+      "t": 764.143,
+      "name": "ping"
+    },
+    {
+      "t": 769.477,
+      "name": "ping"
+    },
+    {
+      "t": 774.366,
+      "name": "ping"
+    },
+    {
+      "t": 177.617,
+      "name": "buzz"
+    },
+    {
+      "t": 177.717,
+      "name": "ping"
+    },
+    {
+      "t": 178.417,
+      "name": "ping"
+    },
+    {
+      "t": 215.154,
+      "name": "tap"
+    },
+    {
+      "t": 488.481,
+      "name": "buzz"
+    },
+    {
+      "t": 488.581,
+      "name": "ping"
+    },
+    {
+      "t": 489.281,
+      "name": "ping"
+    },
+    {
+      "t": 525.469,
+      "name": "tap"
+    }
+  ],
+  "music": [
+    {
+      "t": 0,
+      "mood": "none"
+    },
+    {
+      "t": 0,
+      "mood": "warm"
+    },
+    {
+      "t": 57.039,
+      "mood": "playful"
+    },
+    {
+      "t": 228.041,
+      "mood": "dip"
+    },
+    {
+      "t": 389.78,
+      "mood": "none"
+    },
+    {
+      "t": 544.463,
+      "mood": "warm"
+    },
+    {
+      "t": 709.727,
+      "mood": "dip"
+    },
+    {
+      "t": 751.252,
+      "mood": "playful"
+    },
+    {
+      "t": 804.17,
+      "mood": "none"
+    }
+  ],
+  "stems": [
+    {
+      "t": 804.17,
+      "wav": "/projects/ang-buhay-ni-bruno/brand/kit/audio/outro.wav"
+    }
+  ],
+  "marks": {
+    "NGAYONG EPISODE · Balita ng Linggo": 0,
+    "BALITA 1 · Piso at Presyo": 57.04,
+    "BALITA 2 · Rally sa Dec. 9": 228.04,
+    "BALITA 3 · Baha Ngayon, Tagtuyot Bukas": 389.78,
+    "BALITA 4 · Paskong Pinoy": 544.46,
+    "UPDATE · Balitang Bitin": 709.73,
+    "RECAP · Ang natutunan natin": 751.25
+  }
+}

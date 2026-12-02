@@ -126,6 +126,10 @@ const CARDS = {
     bubble: 'If you know, you know.', question: 'Paano kayo nag-uusap tungkol sa balita?' },
   bp05: { n: 5, label: 'Kapihan ni Bruno Ep.', title: 'Trabaho Ba o Bitag?', kicker: 'FACT-CHECK NG BARKADA', head: 'Trabaho sa abroad…<em>o bitag?</em>',
     bubble: 'If you know, you know.', question: 'May natanggap ka bang kahina-hinalang offer?' },
+  bp06: { n: 6, label: 'Kapihan ni Bruno Ep.', title: 'Balita ng Linggo', kicker: 'FACT-CHECK NG BARKADA', head: 'Paano makakaraos…<em>ngayong Disyembre?</em>',
+    memo: { title: 'DISYEMBRE CHECKLIST', note: 'Kapihan ni Bruno · Ep. 6 · Dec 2026', stamp: 'NA-CHECK NA',
+      rows: [['Gasolina', 'BUMABA', 'y'], ['Piso', 'MAHINA PA', 'n'], ['Go-bag', 'NGAYONG WEEKEND', 'm'], ['13th month', 'SA O BAGO ANG DEC 24', 'y'], ['Link sa text', 'HUWAG I-CLICK', 'n']] },
+    bubble: 'If you know, you know.', question: 'Saan mapupunta ang 13th month mo?' },
 };
 
 // Ep. 3 onward: each card picks a style and colour theme so the feed doesn't repeat (Ep. 1-2 keep the memo).
@@ -162,6 +166,7 @@ const STYLES = {
       ["Nasa korte pa po. Inosente hangga't hindi napapatunayan. Kape muna tayo.", 1, 'Bruno']] } },
   bp05: { style: 'poll', theme: { bg: 'linear-gradient(170deg,#FF9A4D,#E0503F 60%,#7B2D5C)', ink: '#FFF8EC', accent: '#FFE08A', sub: '#FFE1DC' }, bruno: { pose: 'cup', expression: 'worried' },
     poll: { title: 'QUICK QUIZ · JOB OFFER SA ABROAD', q: 'Alin ang red flag?', opts: ['Hindi dumaan sa DMW', 'Bayad muna sa GCash ng recruiter', 'Tourist visa, pero para magtrabaho', 'Lahat ng nasa itaas'], pick: 3, fill: [0, 0, 0, 100], tag: 'TAMA' } },
+  bp06: { style: 'memo', theme: { bg: 'linear-gradient(165deg,#1F6B45,#0E3322)', ink: '#FFF8EC', accent: '#FFD66B', sub: '#CDEBD8' }, bruno: { pose: 'raise-cup', expression: 'happy' } },
 };
 const KEY = new URLSearchParams(location.search).get('ep') || 's01e01';
 const C = { style: 'memo', ...CARDS[KEY], ...(STYLES[KEY] || {}) };
